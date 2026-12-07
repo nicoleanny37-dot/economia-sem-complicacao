@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="description" content="Economia Sem Complicação — Jornalismo econômico auditável e visual para jovens e para todos que desejam saber mais sobre economia.">
+    <meta name="theme-color" content="#5B2EFF">
+    <title>Economia Sem Complicação — Jornalismo Econômico Auditável e Visual</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Pixelify+Sans:wght@500;600;700&family=JetBrains+Mono:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        headline: ['"Pixelify Sans"', '"Archivo Black"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        'gum-bg': '#FFFFFF',
+                        'gum-dark': '#EDE8FF',
+                        'gum-black': '#000000',
+                        'gum-pink': '#FF9BD2',
+                        'gum-yellow': '#E4FF1A',
+                        'gum-periwinkle': '#D9CFFF',
+                        'gum-mint': '#E4FF1A',
+                        'gum-cyan': '#D9CFFF',
+                        'gum-orange': '#FF9BD2',
+                        'gum-lime': '#E4FF1A',
+                        'gum-magenta': '#FF9BD2',
+                        'gum-coral': '#FF9BD2',
+                        'gum-violet': '#D9CFFF',
+                        'gum-teal': '#E4FF1A',
+                    },
+                    boxShadow: {
+                        'gum-sm': '3px 3px 0px #000000',
+                        'gum': '6px 6px 0px #000000',
+                        'gum-lg': '9px 9px 0px #000000',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #5B2EFF; color: #000000; font-family: "Plus Jakarta Sans", sans-serif; overflow-x: hidden; }
+        .border-gum { border: 2px solid #000000; }
+        .border-gum-b { border-bottom: 2px solid #000000; }
+        .border-gum-r { border-right: 2px solid #000000; }
+        .border-gum-t { border-top: 2px solid #000000; }
+        .border-gum-l { border-left: 2px solid #000000; }
+        @keyframes ticker-anim { 0% { transform: translateX(0%); } 100% { transform: translateX(-50%); } }
+        .ticker-scroll { display: flex; width: max-content; animation: ticker-anim 44s linear infinite; }
+        .ticker-scroll:hover { animation-play-state: paused; }
+        @keyframes float-coin { 0%, 100% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(-7px) rotate(-1.5deg); } }
+        .coin-float-1 { animation: float-coin 4.5s ease-in-out infinite; }
+        .econ-term { cursor: pointer; text-decoration: underline; text-decoration-style: dotted; text-decoration-thickness: 2px; text-underline-offset: 3px; font-weight: 700; transition: background-color 0.15s ease; }
+        .econ-term:hover { background-color: #E4FF1A; color: #000000; padding: 0 2px; }
+        .exemplo-badge { font-size: 9px; letter-spacing: 0.03em; }
+
+        /* ===== NOVO VISUAL: roxo + lima + janelas pixel ===== */
+        :root { --roxo: #5B2EFF; --lima: #E4FF1A; }
+        body { background-color: var(--roxo); }
+        .econ-term:hover { background-color: var(--lima); }
+        ::-webkit-scrollbar-track { background: var(--roxo); border-left: 2px solid #000; }
+        ::-webkit-scrollbar-thumb { background: var(--lima); border: 2px solid #000; }
+        :focus-visible { outline: 3px solid #000; box-shadow: 0 0 0 6px var(--lima); }
+
+        /* seções claras viram roxo com grade de pixels */
+        .sec, .hero-bg {
+            background-color: var(--roxo) !important;
+            background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+        .sec { border-bottom-color: #000; }
+        .sec h2 { color: #fff; }
+        .sec > div > div.border-gum-b:first-child { border-bottom-color: #fff !important; }
+        .sec > div > div.border-gum-b:first-child div.font-mono, .sec > div > div.border-gum-b:first-child div.font-mono div { color: #E9E2FF !important; }
+        .sec > div > p, .sec > div > div.text-neutral-500 { color: #F1ECFF !important; }
+        .sec > div > div.flex.flex-wrap.gap-3 a { box-shadow: 3px 3px 0 #000; }
+
+        /* cabeçalho preto, navegação em caixas, botão lima */
+        header.sticky { background: #000 !important; box-shadow: none; }
+        header .bg-white { background: #000 !important; }
+        header a, header button, header .font-headline { color: #fff; }
+        header a:hover, header button:hover { color: #000; }
+        header .border-gum-r, header .border-gum-l { border-color: #fff !important; }
+        header .bg-gum-dark { background: #141414 !important; }
+        header .text-neutral-600 { color: #BDB0FF; }
+        header .bg-gum-black { background: var(--lima) !important; color: #000 !important; }
+        #mobile-menu { background: var(--roxo) !important; border-color: #fff !important; }
+        #mobile-menu a { color: #000; }
+        .logo-mark { display: inline-grid; place-items: center; width: 28px; height: 28px; background: var(--roxo); color: var(--lima); border: 2px solid #fff; font: 700 18px/1 'Pixelify Sans', monospace; }
+        a:hover .logo-mark { background: #000; border-color: #000; }
+
+        /* janelas: barra lima com controles, como nas referências */
+        .win, article.border-gum { position: relative; padding-top: 3.4rem !important; }
+        .win::before, article.border-gum::before {
+            content: "○  □  ✕    " attr(data-title);
+            position: absolute; top: 0; left: 0; right: 0; height: 34px; padding: 0 44px 0 12px;
+            background: var(--lima); border-bottom: 2px solid #000; color: #000;
+            font: 700 11px/32px 'JetBrains Mono', monospace; letter-spacing: .04em; text-transform: uppercase;
+            white-space: pre; overflow: hidden; text-overflow: ellipsis;
+        }
+        .win::after, article.border-gum::after { content: "⤢"; position: absolute; top: 0; right: 12px; font: 700 15px/32px 'JetBrains Mono', monospace; color: #000; }
+
+        /* hero */
+        .hero-title { font-weight: 700; text-transform: uppercase; color: #fff; line-height: 1.04; letter-spacing: -.01em; }
+        .hl-box { display: inline-block; background: #000; color: #fff; padding: 0 .16em; margin: .05em 0; }
+        .hero-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .85rem 1.4rem; border: 2px solid #000; box-shadow: 6px 6px 0 #000; font: 800 13px 'JetBrains Mono', monospace; transition: transform .12s, box-shadow .12s; }
+        .hero-btn:hover { transform: translate(3px, 3px); box-shadow: 3px 3px 0 #000; }
+        .hero-stat { border: 2px solid #000; padding: .8rem .9rem; min-width: 0; }
+        .hero-stat .k { font: 700 10px 'JetBrains Mono', monospace; color: #555; }
+        .hero-stat .v { font: 700 1.35rem/1.15 'Pixelify Sans', monospace; overflow-wrap: anywhere; }
+        .sticker { position: absolute; top: -34px; right: -22px; z-index: 2; width: 104px; height: 104px; display: grid; place-items: center; text-align: center; background: var(--pink, #FF9BD2); color: #000; font: 800 10px/1.2 'JetBrains Mono', monospace; transform: rotate(10deg); clip-path: polygon(100.0% 50.0%, 84.8% 59.3%, 93.3% 75.0%, 75.5% 75.5%, 75.0% 93.3%, 59.3% 84.8%, 50.0% 100.0%, 40.7% 84.8%, 25.0% 93.3%, 24.5% 75.5%, 6.7% 75.0%, 15.2% 59.3%, 0.0% 50.0%, 15.2% 40.7%, 6.7% 25.0%, 24.5% 24.5%, 25.0% 6.7%, 40.7% 15.2%, 50.0% 0.0%, 59.3% 15.2%, 75.0% 6.7%, 75.5% 24.5%, 93.3% 25.0%, 84.8% 40.7%); }
+
+        /* faixa preta inclinada */
+        .band-wrap { position: relative; height: 96px; overflow: hidden; background: linear-gradient(var(--roxo) 50%, #000 50%); border-bottom: 2px solid #000; }
+        .band { position: absolute; left: -4%; width: 108%; top: 22px; transform: rotate(-1.6deg); background: #000; border-block: 2px solid #fff; padding: 14px 0; color: #fff; overflow: hidden; }
+        .band-track { display: flex; width: max-content; animation: ticker-anim 38s linear infinite; font: 700 15px 'Pixelify Sans', monospace; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+        .band-track span { padding: 0 1.1rem; }
+        .band-track .st { color: #FF9BD2; padding: 0; }
+        @media (prefers-reduced-motion: reduce) { .ticker-scroll, .band-track { animation: none; } }
+
+
+        /* ===== GRÁFICOS no estilo "Market Overview" ===== */
+        .chart-body { border: 2px solid #000 !important; background: #fff !important; background-image: none; padding: .6rem .7rem !important; }
+        .chart-stats { display: grid; border: 2px solid #000; border-top: 0; background: #fff; }
+        .chart-stats > div { padding: .55rem .75rem; border-left: 2px solid #000; min-width: 0; }
+        .chart-stats > div:first-child { border-left: 0; }
+        .chart-stats .k { display: block; font: 700 9px 'JetBrains Mono', monospace; color: #555; letter-spacing: .04em; }
+        .chart-stats .v { display: block; font: 700 1.2rem/1.2 'Pixelify Sans', monospace; overflow-wrap: anywhere; }
+        .chart-stats .v.roxo { color: #5B2EFF; }
+        .chart-fonte { display: flex; align-items: stretch; margin-top: .6rem; border: 2px dashed #000; background: #F5F1FF; font: 700 10px/1.4 'JetBrains Mono', monospace; }
+        .chart-fonte .lbl { background: #000; color: #E4FF1A; padding: .35rem .6rem; display: flex; align-items: center; }
+        .chart-fonte .txt { padding: .35rem .7rem; color: #222; display: flex; align-items: center; }
+
+        /* ===== Referência "designops": pílulas, selo giratório, tiles ===== */
+        .font-headline { font-weight: 700; }
+        .hl-pink { color: #FF9BD2; }
+        .pill { display: none; align-items: center; justify-content: center; width: 1.7em; height: .72em; border-radius: 999px; vertical-align: .05em; margin: 0 .16em; border: 0; }
+        .pill svg { width: 58%; height: 56%; }
+        .pill-pink { background: #FF9BD2; }
+        .pill-white { background: #fff; }
+        @media (min-width: 640px) { .pill { display: inline-flex; } }
+        .badge-spin { position: absolute; bottom: -54px; right: -12px; z-index: 3; width: 96px; height: 96px; border-radius: 50%; background: #E4FF1A; border: 2px solid #000; box-shadow: 4px 4px 0 #000; }
+        .badge-spin svg { width: 100%; height: 100%; display: block; }
+        .badge-spin text { font-family: 'JetBrains Mono', monospace; font-weight: 800; }
+        .badge-spin .spin { transform-origin: 60px 60px; animation: giro 22s linear infinite; }
+        @keyframes giro { to { transform: rotate(360deg); } }
+        @media (prefers-reduced-motion: reduce) { .badge-spin .spin { animation: none; } }
+        .hero-btn { border-radius: 999px; }
+        .sec > div > div:first-child span.border-gum.font-mono { border-radius: 999px; padding-left: .8rem; padding-right: .8rem; }
+
+        /* "Seu dia": abas viram tiles pastel empilháveis */
+        #impacto-dia .flex.flex-wrap.gap-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+        #impacto-dia .tab-bolso-btn { text-align: left; padding: 1.1rem 1.2rem !important; font-size: 13px; font-weight: 800; border-width: 2px; box-shadow: 4px 4px 0 #000; }
+        #impacto-dia .tab-bolso-btn.bg-white:nth-child(1) { background: #FF9BD2 !important; }
+        #impacto-dia .tab-bolso-btn.bg-white:nth-child(2) { background: #D9CFFF !important; }
+        #impacto-dia .tab-bolso-btn.bg-white:nth-child(3) { background: #E4FF1A !important; }
+        #impacto-dia .tab-bolso-btn.bg-white:nth-child(4) { background: #fff !important; }
+        #impacto-dia .tab-bolso-btn.bg-white:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #000; }
+
+        /* gráfico: cabeçalho com valor grande, como "Total volume" */
+        .chart-top { display: flex; flex-wrap: wrap; align-items: flex-end; gap: .35rem .9rem; margin-bottom: .7rem; }
+        .chart-top .lbl { display: block; width: 100%; font: 700 10px 'JetBrains Mono', monospace; color: #555; letter-spacing: .04em; }
+        .chart-top .big { font: 700 2.1rem/1 'Pixelify Sans', monospace; }
+        .chart-top .badge { background: #5B2EFF; color: #fff; font: 700 11px 'JetBrains Mono', monospace; padding: 3px 9px; align-self: center; }
+        .chart-top .sub { width: 100%; font: 600 10px 'JetBrains Mono', monospace; color: #555; }
+
+        /* ===== Cores alternadas: nunca a mesma cor colada (rosa, lilás, lima, branco) ===== */
+        #mobile-menu { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+        @media (min-width: 480px) { #mobile-menu { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+        #mobile-menu a { min-width: 0; overflow-wrap: anywhere; line-height: 1.25; padding: .85rem .5rem !important; font-size: 11.5px; display: flex; align-items: center; justify-content: center; }
+        #mobile-menu a:nth-child(4n+1) { background: #FF9BD2 !important; }
+        #mobile-menu a:nth-child(4n+2) { background: #D9CFFF !important; }
+        #mobile-menu a:nth-child(4n+3) { background: #E4FF1A !important; }
+        #mobile-menu a:nth-child(4n)   { background: #FFFFFF !important; }
+
+        #manchetes .grid > a > span:first-child { color: #000; }
+        #manchetes .grid > a:nth-child(4n+1) > span:first-child { background: #FF9BD2 !important; }
+        #manchetes .grid > a:nth-child(4n+2) > span:first-child { background: #D9CFFF !important; }
+        #manchetes .grid > a:nth-child(4n+3) > span:first-child { background: #E4FF1A !important; }
+        #manchetes .grid > a:nth-child(4n)   > span:first-child { background: #FFFFFF !important; }
+
+        #noticias-economicas > div > div:first-child span.border-gum.font-mono { background: #E4FF1A !important; }
+        #brasil > div > div:first-child span.border-gum.font-mono { background: #FF9BD2 !important; }
+        #mundo > div > div:first-child span.border-gum.font-mono { background: #D9CFFF !important; }
+        #cambio > div > div:first-child span.border-gum.font-mono { background: #FFFFFF !important; }
+        #mundo-brasil > div > div:first-child span.border-gum.font-mono { background: #E4FF1A !important; }
+        #bolsas span.border-gum.font-mono.text-xs { background: #FF9BD2; }
+        #geopolitica > div > div:first-child span.border-gum.font-mono { background: #D9CFFF !important; }
+        #impacto-dia > div > div:first-child span.border-gum.font-mono { background: #FFFFFF !important; }
+
+        #onu > div > div:first-child span.border-gum.font-mono { background: #FF9BD2 !important; }
+        .chart-fonte .txt { flex-wrap: wrap; gap: .2rem .7rem; }
+        .chart-fonte .txt a { text-decoration: underline; }
+        ::-webkit-scrollbar { width: 8px; height: 8px; }
+        ::-webkit-scrollbar-track { background: #5B2EFF; border-left: 2px solid #000000; }
+        ::-webkit-scrollbar-thumb { background: #000000; }
+    </style>
+</head>
+<body class="min-h-screen text-gum-black flex flex-col selection:bg-gum-pink selection:text-gum-black antialiased">
+
+    <!-- CABEÇALHO -->
+    <header class="w-full bg-white border-gum-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-[1440px] mx-auto flex items-stretch justify-between text-xs font-mono font-bold flex-wrap">
+            <a href="#inicio" class="flex items-center gap-2 px-3 sm:px-5 py-3 bg-white hover:bg-gum-yellow transition-colors border-gum-r" aria-label="Início do Jornal">
+                <span class="logo-mark" aria-hidden="true">E</span><span class="font-headline text-base sm:text-xl tracking-tight uppercase">ECONOMIA SEM COMPLICAÇÃO</span>
+            </a>
+            <nav class="hidden xl:flex items-stretch flex-1 justify-center flex-wrap" aria-label="Navegação Principal">
+                <a href="#noticias-economicas" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-yellow transition-colors">HOJE</a>
+                <a href="#brasil" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-mint transition-colors">BRASIL</a>
+                <a href="#mundo" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-teal transition-colors">MUNDO</a>
+                <a href="#cambio" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-violet transition-colors">CÂMBIO</a>
+                <a href="#mundo-brasil" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-periwinkle transition-colors">MUNDO + BRASIL</a>
+                <a href="#mundo-brasil" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-magenta transition-colors">POLÍTICA + ECONOMIA</a>
+                <a href="#bolsas" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-cyan transition-colors">BOLSAS HOJE</a>
+                <a href="#geopolitica" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-orange transition-colors">GEOPOLÍTICA</a>
+                <a href="#onu" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-violet transition-colors">ONU</a>
+                <a href="#impacto-dia" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-coral transition-colors">SEU DIA</a>
+                <a href="#simulador" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-pink transition-colors">SIMULADOR</a>
+                <a href="#economes" class="flex items-center px-2.5 py-3 border-gum-r hover:bg-gum-lime transition-colors">ECONOMÊS</a>
+            </nav>
+            <div class="flex items-stretch">
+                <div class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 bg-gum-yellow border-gum-l border-gum-r text-[11px] font-black" title="Horário local do seu dispositivo">
+                    <span id="header-timestamp" class="tabular-nums font-mono font-bold">--:--:--</span>
+                </div>
+                <div class="hidden md:flex items-center gap-1.5 px-3 py-2 bg-gum-dark border-gum-r text-[11px] font-mono font-bold" title="Fontes usadas neste jornal">
+                    <span class="text-neutral-600">FONTES:</span>
+                    <span class="bg-gum-black text-white px-1.5 py-0.5 font-black">BCB · IBGE · B3</span>
+                </div>
+                <button onclick="toggleMobileMenu()" class="xl:hidden flex items-center px-4 py-2 bg-white hover:bg-gum-dark border-gum-l text-base font-bold" aria-label="Abrir Menu">MENU</button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden xl:hidden border-gum-t bg-gum-bg p-4 grid grid-cols-3 gap-2 text-xs font-mono font-bold">
+            <a href="#noticias-economicas" onclick="toggleMobileMenu()" class="p-3 bg-gum-yellow border-gum text-center shadow-gum-sm">HOJE</a>
+            <a href="#brasil" onclick="toggleMobileMenu()" class="p-3 bg-gum-mint border-gum text-center shadow-gum-sm">BRASIL</a>
+            <a href="#mundo" onclick="toggleMobileMenu()" class="p-3 bg-gum-teal border-gum text-center shadow-gum-sm">MUNDO</a>
+            <a href="#cambio" onclick="toggleMobileMenu()" class="p-3 bg-gum-violet border-gum text-center shadow-gum-sm">CÂMBIO</a>
+            <a href="#mundo-brasil" onclick="toggleMobileMenu()" class="p-3 bg-gum-periwinkle border-gum text-center shadow-gum-sm">MUNDO+BR</a>
+            <a href="#mundo-brasil" onclick="toggleMobileMenu()" class="p-3 bg-gum-magenta border-gum text-center shadow-gum-sm">POLÍTICA+ECO</a>
+            <a href="#bolsas" onclick="toggleMobileMenu()" class="p-3 bg-gum-cyan border-gum text-center shadow-gum-sm">BOLSAS</a>
+            <a href="#geopolitica" onclick="toggleMobileMenu()" class="p-3 bg-gum-orange border-gum text-center shadow-gum-sm">GEOPOLÍTICA</a>
+            <a href="#onu" onclick="toggleMobileMenu()" class="p-3 bg-gum-violet border-gum text-center shadow-gum-sm">ONU</a>
+            <a href="#impacto-dia" onclick="toggleMobileMenu()" class="p-3 bg-gum-coral border-gum text-center shadow-gum-sm">SEU DIA</a>
+            <a href="#simulador" onclick="toggleMobileMenu()" class="p-3 bg-gum-pink border-gum text-center shadow-gum-sm">SIMULADOR</a>
+            <a href="#economes" onclick="toggleMobileMenu()" class="p-3 bg-gum-lime border-gum text-center shadow-gum-sm">ECONOMÊS</a>
+        </div>
+    </header>
+
+    <!-- TICKER — DADOS OFICIAIS BCB -->
+    <div class="bg-gum-yellow border-gum-b overflow-hidden select-none py-2 text-xs font-mono font-bold">
+        <div class="ticker-scroll flex items-center gap-8 px-4">
+            <div class="flex items-center gap-6">
+                <span class="bg-gum-black text-white px-2 py-0.5 text-[11px] font-black">DADOS OFICIAIS (BANCO CENTRAL):</span>
+                <span><strong>DÓLAR PTAX:</strong> <span id="ticker-usd">carregando...</span></span>
+                <span>•</span>
+                <span><strong>SELIC META (BCB):</strong> <span id="ticker-selic">carregando...</span></span>
+                <span>•</span>
+                <span><strong>IPCA 12M (IBGE):</strong> <span id="ticker-ipca">carregando...</span></span>
+                <span>•</span>
+                <span class="exemplo-badge bg-white px-1 border border-black">IBOVESPA E AÇÕES: ATUALIZAR MANUALMENTE (SEM API PÚBLICA OFICIAL GRATUITA)</span>
+            </div>
+            <div class="flex items-center gap-6">
+                <span class="bg-gum-black text-white px-2 py-0.5 text-[11px] font-black">DADOS OFICIAIS (BANCO CENTRAL):</span>
+                <span><strong>DÓLAR PTAX:</strong> <span id="ticker-usd-2">carregando...</span></span>
+                <span>•</span>
+                <span><strong>SELIC META (BCB):</strong> <span id="ticker-selic-2">carregando...</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero-bg w-full border-gum-b">
+        <div class="max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-12 pt-10 pb-14 lg:pt-16 lg:pb-20 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-7">
+                <span id="hero-live-date" class="inline-block bg-gum-yellow text-gum-black border-gum shadow-gum-sm font-mono font-bold text-xs px-2.5 py-1">CARREGANDO DATA...</span>
+                <h1 class="hero-title font-headline text-[2.1rem] sm:text-6xl lg:text-7xl">
+                    Entenda o que <span class="pill pill-pink"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M3 15 L11 5 L19 15 L27 5 L35 15" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span><br><span class="hl-pink">aconteceu.</span><br><span class="pill pill-white"><svg viewBox="0 0 40 20" aria-hidden="true"><path d="M3 15 L11 5 L19 15 L27 5 L35 15" fill="none" stroke="#000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Descubra por<br><span class="hl-pink">que importa.</span>
+                </h1>
+                <p class="font-sans text-base sm:text-lg text-white font-semibold max-w-xl leading-relaxed">
+                    Economia explicada de um jeito fácil, pensada para jovens e para qualquer pessoa que queira entender o que está acontecendo — com fontes oficiais, sem dado inventado, para você se manter atualizado sobre tudo.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-1">
+                    <a href="#noticias-economicas" class="hero-btn bg-gum-yellow text-gum-black"><span>VER NOTÍCIAS DE HOJE</span><span>↓</span></a>
+                    <a href="#bolsas" class="hero-btn bg-white text-gum-black"><span>BOLSA DE VALORES HOJE</span><span>↗</span></a>
+                </div>
+            </div>
+            <div class="lg:col-span-5 relative">
+                <div class="badge-spin" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><g class="spin"><text font-size="9.5" fill="#000"><textPath href="#circ" textLength="270" lengthAdjust="spacing">FONTES OFICIAIS ✸ SEM DADO INVENTADO ✸ </textPath></text></g><text x="60" y="70" text-anchor="middle" font-size="26" fill="#000">✸</text></svg></div>
+                <div class="win bg-white border-gum shadow-gum-lg" data-title="Hoje no Brasil">
+                    <div class="p-5 space-y-4">
+                        <div class="hero-stat">
+                            <div class="k">DÓLAR PTAX</div>
+                            <div class="v" id="m-usd">carregando...</div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="hero-stat"><div class="k">SELIC META</div><div class="v" id="m-selic">carregando...</div></div>
+                            <div class="hero-stat"><div class="k">IPCA 12 MESES</div><div class="v" id="m-ipca">carregando...</div></div>
+                        </div>
+                        <div class="text-[10px] font-mono font-bold text-neutral-600">Banco Central do Brasil · IBGE</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAIXA INCLINADA -->
+    <div class="band-wrap" aria-hidden="true">
+        <div class="band"><div class="band-track"><span>Economia sem complicação</span><span class="st" aria-hidden="true">✸</span><span>Juros</span><span class="st" aria-hidden="true">✸</span><span>Câmbio</span><span class="st" aria-hidden="true">✸</span><span>Inflação</span><span class="st" aria-hidden="true">✸</span><span>Bolsa</span><span class="st" aria-hidden="true">✸</span><span>Geopolítica</span><span class="st" aria-hidden="true">✸</span><span>Sem dado inventado</span><span class="st" aria-hidden="true">✸</span><span>Economia sem complicação</span><span class="st" aria-hidden="true">✸</span><span>Juros</span><span class="st" aria-hidden="true">✸</span><span>Câmbio</span><span class="st" aria-hidden="true">✸</span><span>Inflação</span><span class="st" aria-hidden="true">✸</span><span>Bolsa</span><span class="st" aria-hidden="true">✸</span><span>Geopolítica</span><span class="st" aria-hidden="true">✸</span><span>Sem dado inventado</span><span class="st" aria-hidden="true">✸</span><span>Economia sem complicação</span><span class="st" aria-hidden="true">✸</span><span>Juros</span><span class="st" aria-hidden="true">✸</span><span>Câmbio</span><span class="st" aria-hidden="true">✸</span><span>Inflação</span><span class="st" aria-hidden="true">✸</span><span>Bolsa</span><span class="st" aria-hidden="true">✸</span><span>Geopolítica</span><span class="st" aria-hidden="true">✸</span><span>Sem dado inventado</span><span class="st" aria-hidden="true">✸</span><span>Economia sem complicação</span><span class="st" aria-hidden="true">✸</span><span>Juros</span><span class="st" aria-hidden="true">✸</span><span>Câmbio</span><span class="st" aria-hidden="true">✸</span><span>Inflação</span><span class="st" aria-hidden="true">✸</span><span>Bolsa</span><span class="st" aria-hidden="true">✸</span><span>Geopolítica</span><span class="st" aria-hidden="true">✸</span><span>Sem dado inventado</span><span class="st" aria-hidden="true">✸</span></div></div>
+    </div>
+
+    <!-- MANCHETES DO DIA -->
+    <section id="manchetes" class="w-full bg-gum-black text-white border-gum-b p-6 sm:p-10 lg:py-14 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-700 pb-5">
+                <div class="flex items-center gap-3">
+                    <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                        <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                            <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                            <ellipse cx="100" cy="109" rx="85" ry="50" fill="#A99AE6" />
+                            <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                            <ellipse cx="100" cy="93" rx="81" ry="46" fill="#D9CFFF" />
+                            <rect x="62" y="88" width="16" height="32" fill="#000000" />
+                            <rect x="92" y="66" width="16" height="54" fill="#000000" />
+                            <rect x="122" y="98" width="16" height="22" fill="#000000" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h2 class="font-headline text-2xl sm:text-3xl uppercase">As Principais Notícias</h2>
+                    </div>
+                </div>
+                <span class="text-[11px] font-mono text-neutral-400 font-bold">Referência: 04-06/12/2026</span>
+            </div>
+
+            <!-- DESTAQUE PRINCIPAL -->
+            <a href="#noticias-economicas" id="manchete-link" class="block bg-gum-yellow text-gum-black border-gum shadow-gum hover:bg-white transition-colors overflow-hidden">
+                <div class="foto-wrap-manchete" id="manchete-foto-wrap">
+                    <div class="w-full bg-gum-dark overflow-hidden" style="height:260px;">
+                        <img id="manchete-imagem" src="https://upload.wikimedia.org/wikipedia/commons/8/87/Central_Bank_of_Brazil.jpg"
+                             alt="Sede do Banco Central do Brasil"
+                             class="w-full h-full object-cover"
+                             onerror="this.closest('.foto-wrap-manchete').style.display='none';">
+                    </div>
+                    <div class="text-[10px] font-mono text-neutral-600 bg-white px-2 py-1 border-b-2 border-black" id="manchete-credito">Foto: Wikimedia Commons</div>
+                </div>
+                <div class="p-5 sm:p-7">
+                    <h3 id="manchete-titulo" class="font-headline text-2xl sm:text-4xl uppercase leading-tight">PIB cai 0,4% no 3º trimestre, primeira queda desde 2021</h3>
+                    <p id="manchete-resumo" class="font-sans text-sm sm:text-base font-semibold mt-2 max-w-3xl">A economia brasileira recuou entre julho e setembro, puxada pelos serviços. Em 2026, até setembro, o PIB acumula alta de 1,9%, segundo o IBGE.</p>
+                    <span class="inline-block mt-3 font-mono text-xs font-black underline">LER MATÉRIA COMPLETA ↓</span>
+                </div>
+            </a>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-3 font-mono text-xs">
+                <a href="#bolsas" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">BOLSA</span>
+                    <span>Ibovespa cai pelo 4º dia seguido e perde 3,56% na semana; dólar fecha a R$ 5,708</span>
+                </a>
+                <a href="#brasil" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">FISCAL</span>
+                    <span>Trabuco, novo ministro da Fazenda, defende metas fiscais; texto do ajuste fica para segunda (7)</span>
+                </a>
+                <a href="#noticias-economicas" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">JUROS</span>
+                    <span>Selic segue em 13,75%; Copom e Fed decidem juros na quarta-feira (9)</span>
+                </a>
+                <a href="#noticias-economicas" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">INFLAÇÃO</span>
+                    <span>IPCA de outubro fica em 0,14% e inflação em 12 meses sobe a 4,63%</span>
+                </a>
+                <a href="#mundo" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">MUNDO</span>
+                    <span>EUA fecham 6 mil vagas em novembro; mercado aposta em alta de juros do Fed</span>
+                </a>
+                <a href="#geopolitica" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">PETRÓLEO</span>
+                    <span>Petróleo cai mais de 20% em novembro; ouro no menor preço em 52 semanas</span>
+                </a>
+                <a href="#brasil" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">PREÇOS</span>
+                    <span>Alimentação acumula alta de 5,73% em 12 meses, acima da inflação geral</span>
+                </a>
+                <a href="#onu" class="flex items-start gap-3 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 p-3 transition-colors">
+                    <span class="bg-gum-pink text-black px-1.5 py-0.5 font-black shrink-0">ONU</span>
+                    <span>COP31 termina sem acordo político final; índice de alimentos da FAO cai 1,3% em novembro</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÚLTIMAS NOTÍCIAS — DINÂMICO, VEM DO dados.json GERADO PELO ROBÔ -->
+    <section id="ultimas-dinamicas" class="w-full bg-gum-black border-gum-b p-6 sm:p-10 scroll-mt-16" style="display:none;">
+        <div class="max-w-[1440px] mx-auto space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-neutral-700 pb-4">
+                <div class="flex items-center gap-2">
+                    <span class="bg-gum-lime text-black px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">AO VIVO</span>
+                    <h2 class="text-white font-headline text-2xl sm:text-3xl uppercase">Últimas Notícias</h2>
+                </div>
+                <div id="ultimas-dinamicas-timestamp" class="text-neutral-400 font-mono text-[11px]"></div>
+            </div>
+            <div id="ultimas-dinamicas-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+            <p class="text-[11px] font-mono text-neutral-500">Essas notícias são buscadas automaticamente a cada hora por um robô (GitHub Actions + Gemini), sem edição manual.</p>
+        </div>
+    </section>
+
+    <!-- 1. O QUE MOVE HOJE -->
+    <section id="noticias-economicas" class="sec w-full bg-white border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between border-gum-b pb-4 gap-2">
+                <div>
+                    <span class="bg-gum-yellow px-2 py-0.5 border-gum font-mono text-xs font-black uppercase">O QUE MOVE HOJE</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase mt-1">Notícias Econômicas</h2>
+                </div>
+                <div class="font-mono text-xs text-neutral-600 font-bold sm:text-right">
+                    <div>Notícias com base no último pregão/divulgação oficial</div>
+                    <div id="news-updated-label" class="text-[11px] text-neutral-500">Referência: sexta-feira, 04/12/2026</div>
+                </div>
+            </div>
+
+            <div id="hoje-fixas" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">JUROS & COPOM</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Copom mantém a Selic em 13,75% e interrompe a sequência de cortes</h3>
+                        <div class="chart-top" data-for="chart-selic"></div>
+<div class="border-gum bg-white p-3 chart-body" style="height:180px;"><canvas id="chart-selic"></canvas></div>
+<div class="chart-stats" data-for="chart-selic"></div>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O Copom, grupo do Banco Central que decide os juros do país, manteve a Selic em 13,75% ao ano na quarta-feira (4/11). A decisão foi unânime e quebrou uma sequência de cinco cortes seguidos. Antes disso, a taxa ficou em 15% ao ano de junho de 2025 a março de 2026, o maior nível em quase 20 anos.</p><p>No comunicado, o comitê disse que o ambiente interno e o externo pioraram desde a reunião de setembro. O mercado estava dividido: de 75 casas consultadas, 39 esperavam corte para 13,50% e 36 esperavam manutenção.</p><p>A Selic é a taxa-mãe do crédito brasileiro: é a partir dela que os bancos definem os juros de financiamento e cartão, e também o rendimento de aplicações como o Tesouro Selic. A próxima reunião do Copom será nos dias 8 e 9 de dezembro.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> com a Selic parada, o crédito não fica mais barato por enquanto; quem tem dinheiro em Tesouro Selic ou CDB segue com o mesmo rendimento.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://amanha.com.br/economia-negocios/copom-mantem-a-taxa-selic-em-13-75-por-cento-ao-ano" target="_blank" rel="noopener noreferrer" class="underline">Grupo AMANHÃ</a> · <a href="https://www.oliberal.com/economia/bc-copom-interrompe-ciclo-de-calibracao-e-mantem-taxa-selic-em-13-75-ao-ano-1.1190560" target="_blank" rel="noopener noreferrer" class="underline">Estadão Conteúdo / O Liberal</a> · <a href="https://www.metropoles.com/brasil/copom-mantem-taxa-selic-e-juros-ficam-em-1375-ao-ano" target="_blank" rel="noopener noreferrer" class="underline">Metrópoles</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Decisão de 04/11/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://www.bcb.gov.br/content/copom/atascopom/Copom282-not20261104282.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A ATA DO COPOM (BANCO CENTRAL) ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">INFLAÇÃO & ALIMENTOS</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Inflação de outubro desacelera a 0,14%, mas em 12 meses sobe a 4,63%, acima do teto da meta</h3>
+                        <div class="chart-top" data-for="chart-ipca"></div>
+<div class="border-gum bg-white p-3 chart-body" style="height:180px;"><canvas id="chart-ipca"></canvas></div>
+<div class="chart-stats" data-for="chart-ipca"></div>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O IPCA, índice oficial de inflação, subiu 0,14% em outubro, bem menos que os 0,82% de setembro. A queda da conta de luz residencial e das passagens aéreas ajudou a segurar o resultado. No ano, a alta é de 4,10%.</p><p>Em 12 meses, porém, a inflação chegou a 4,63%, acima dos 4,58% de setembro e do teto de 4,5% da meta definida pelo Conselho Monetário Nacional. Isso acontece porque a inflação de outubro de 2026 (0,14%) foi maior que a de outubro de 2025 (0,09%), mês que saiu da conta.</p><p>Os alimentos seguem pesando: o grupo Alimentação e bebidas acumula alta de 5,73% em 12 meses.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> o preço do supermercado ainda sobe mais do que a média, e inflação acima do teto é um dos motivos para o Banco Central ir devagar na queda dos juros.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://www.jornaldocomercio.com/economia/2026/11/1270245-ipca-de-outubro-sobe-014-ante-alta-de-082-em-setembro-revela-ibge.html" target="_blank" rel="noopener noreferrer" class="underline">Jornal do Comércio</a> · <a href="https://bpmoney.com.br/?p=435965" target="_blank" rel="noopener noreferrer" class="underline">BP Money</a> · <a href="https://cnabrasil.org.br/storage/arquivos/files/Ed.20-CT-CNA-IPCA-23.nov.2026.pdf" target="_blank" rel="noopener noreferrer" class="underline">CNA</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Divulgado em: 12/11/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://ftp.ibge.gov.br/Precos_Indices_de_Precos_ao_Consumidor/INPC/Fasciculo_Indicadores_IBGE/ipca-inpc_202610caderno.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER O RELATÓRIO DO IBGE ↗</a>
+                    </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. BRASIL -->
+    <section id="brasil" class="sec w-full bg-gum-bg border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex items-center gap-3 border-gum-b pb-4">
+                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                        <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="109" rx="85" ry="50" fill="#B5CC00" />
+                        <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="93" rx="81" ry="46" fill="#E4FF1A" />
+                        <text x="100" y="112" font-family="'Archivo Black', sans-serif" font-size="50" font-weight="900" fill="#000000" text-anchor="middle">%</text>
+                    </svg>
+                </div>
+                <div>
+                    <span class="bg-gum-mint px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">NACIONAL</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase">Economia do Brasil</h2>
+                </div>
+            </div>
+            <div id="brasil-fixas" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">ATIVIDADE · PIB</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">PIB cai 0,4% no 3º trimestre, a primeira queda desde 2021</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O PIB, que é a soma de tudo o que o país produz, recuou 0,4% entre julho e setembro na comparação com o trimestre anterior, segundo o IBGE. O resultado ficou abaixo da projeção dos economistas, que esperavam queda de 0,3%. Foi a primeira queda nessa comparação desde o segundo trimestre de 2021.</p><p>O setor de serviços, o maior da economia, caiu 0,4%. A indústria cresceu 1% e a agropecuária, 0,6%. O consumo das famílias recuou 0,1%. Na comparação com o terceiro trimestre de 2025, a economia ainda cresceu 1,1%; no acumulado de 2026 até setembro, a alta é de 1,9%.</p><p>Na mesma divulgação, o IBGE revisou o crescimento de 2025 de 2,3% para 2,5%. A taxa de investimento ficou em 16,8% do PIB, abaixo dos 17,1% de um ano antes.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> quando a economia perde força, as empresas contratam e investem menos, e os juros altos, que encarecem o crédito, estão entre os fatores citados para o resultado.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro" target="_blank" rel="noopener noreferrer" class="underline">Agência Gov / IBGE</a> · <a href="https://istoedinheiro.com.br/pib-brasil-terceiro-trimestre-2026-queda" target="_blank" rel="noopener noreferrer" class="underline">IstoÉ Dinheiro</a> · <a href="https://mais.opovo.com.br/jornal/economia/2026/12/03/juros-altos-pesam-e-pib-brasileiro-tem-queda-de-04-no-3-trimestre.html" target="_blank" rel="noopener noreferrer" class="underline">O Povo</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Divulgado em: 02/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://agenciagov.ebc.com.br/noticias/202612/pib-avanca-1-9-no-acumulado-do-ano-ate-setembro" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">FISCAL · GOVERNO</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Novo ministro da Fazenda defende metas fiscais, e governo prepara novo ajuste</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>Luiz Carlos Trabuco Cappi, presidente do conselho do Bradesco, aceitou o convite de Lula para comandar a Fazenda no quarto mandato do presidente. Em sua primeira fala pública, em 1º de dezembro, ele defendeu cumprir as metas fiscais, controlar os gastos e estabilizar a dívida do governo. Também falou em reduzir os juros e implementar a reforma tributária.</p><p>O ministro do Planejamento, Bruno Moretti, disse que uma PEC (proposta de emenda à Constituição) com novas medidas de ajuste fiscal está sendo preparada. A apresentação do texto, esperada para sexta-feira (4), não aconteceu e passou a ser aguardada para segunda-feira (7). O governo terá de negociar com um Congresso de maioria adversa.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> ajuste fiscal é o esforço para o governo gastar menos ou arrecadar mais; quando o mercado confia nele, o dólar tende a cair e os juros têm mais espaço para baixar.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://www.gazetadopovo.com.br/republica/luiz-carlos-trabuco-assume-ministerio-da-fazenda-para-liderar-ajuste-fiscal/" target="_blank" rel="noopener noreferrer" class="underline">Gazeta do Povo</a> · <a href="https://gazetadopovo.com.br/economia/trabuco-defende-metas-fiscais-promete-conter-gastos-estabilizar-divida" target="_blank" rel="noopener noreferrer" class="underline">Gazeta do Povo (1ª fala)</a> · <a href="https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-025-com-indefinicao-fiscal-e-fecha-semana-com-perda-de-356/" target="_blank" rel="noopener noreferrer" class="underline">Times Brasil</a> · <a href="https://www.jornalopcao.com.br/ultimas-noticias/dolar-despenca-mais-de-4-apos-anuncio-de-trabuco-para-o-ministerio-da-fazenda-900485/" target="_blank" rel="noopener noreferrer" class="underline">Jornal Opção</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Dados de 26/11 a 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://gazetadopovo.com.br/economia/trabuco-defende-metas-fiscais-promete-conter-gastos-estabilizar-divida" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">ALIMENTOS · PREÇOS</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Comida ainda pesa no bolso: alimentação sobe 5,73% em 12 meses</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>Entre os grupos do IPCA, Alimentação e bebidas acumula alta de 5,73% em 12 meses até outubro, acima da inflação geral de 4,63%. A alimentação no domicílio, que é a comida comprada no mercado, subiu 5,75% no mesmo período.</p><p>Lá fora, o índice de preços de alimentos da FAO, agência da ONU, caiu 1,3% em novembro, mas segue 5,4% acima do nível de um ano atrás. A leitura detalhada está na seção sobre a ONU.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> o aumento da comida atinge mais quem ganha menos, porque uma parte maior da renda vai para o supermercado.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://cnabrasil.org.br/storage/arquivos/files/Ed.20-CT-CNA-IPCA-23.nov.2026.pdf" target="_blank" rel="noopener noreferrer" class="underline">CNA (dados do IBGE)</a> · <a href="https://forbes.com.br/forbes-agro/2026/12/precos-globais-dos-alimentos-recuam-13-em-novembro-diz-fao/" target="_blank" rel="noopener noreferrer" class="underline">Forbes Agro</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Dado de outubro/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://cnabrasil.org.br/storage/arquivos/files/Ed.20-CT-CNA-IPCA-23.nov.2026.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">VER OS DADOS ↗</a>
+                    </article>
+            </div>
+            <div id="dinamico-brasil" class="grid grid-cols-1 lg:grid-cols-3 gap-6" style="display:none;"></div>
+        </div>
+    </section>
+
+    <!-- NOTÍCIAS DO MUNDO -->
+    <section id="mundo" class="sec w-full bg-white border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex items-center gap-3 border-gum-b pb-4">
+                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                        <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="109" rx="85" ry="50" fill="#B5CC00" />
+                        <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="93" rx="81" ry="46" fill="#E4FF1A" />
+                        <circle cx="100" cy="93" r="30" fill="none" stroke="#000000" stroke-width="6" />
+                        <path d="M70 93 Q100 70 130 93 Q100 116 70 93 Z" fill="none" stroke="#000000" stroke-width="5" />
+                        <line x1="100" y1="63" x2="100" y2="123" stroke="#000000" stroke-width="5" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="bg-gum-teal px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">INTERNACIONAL</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase">Notícias do Mundo</h2>
+                </div>
+            </div>
+            <div id="mundo-fixas" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">EUA · FEDERAL RESERVE</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Mercado vê 100% de chance de alta de juros do Fed na quarta-feira (9)</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O Federal Reserve (Fed), banco central dos Estados Unidos, termina na quarta-feira (9) a última reunião do ano. A taxa básica está na faixa de 3,75% a 4% ao ano, e o mercado dá 100% de chance de alta, segundo a ferramenta CME FedWatch. Dirigentes do Fed defendem novo aperto para levar a inflação à meta.</p><p>O Fed é comandado por Kevin Warsh. O economista Robin Brooks, do Brookings, argumenta que subir os juros agora reage a um dado antigo de inflação, já que o petróleo despencou depois dele.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> juros maiores nos EUA atraem dinheiro para lá e tendem a fortalecer o dólar em relação ao real, o que encarece importados e viagens.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://brapi.dev/news/aposta-em-novo-aperto-do-fed-chega-a-100-para-a-reuniao-be2d3be5" target="_blank" rel="noopener noreferrer" class="underline">Brapi</a> · <a href="https://forbes.com.br/forbes-money/2026/10/fed-mantem-juros-estados-unidos-pressao/" target="_blank" rel="noopener noreferrer" class="underline">Forbes Money</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Reunião em: 08 e 09/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://brapi.dev/news/aposta-em-novo-aperto-do-fed-chega-a-100-para-a-reuniao-be2d3be5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">EUA · EMPREGO</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Estados Unidos fecham 6 mil vagas em novembro; desemprego cai a 4%</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O relatório mensal de emprego dos EUA, chamado payroll, mostrou o fechamento de 6 mil vagas em novembro. A taxa de desemprego recuou de 4,1% em outubro para 4,0%.</p><p>O dado foi o último indicador importante da economia americana antes da reunião do Fed e pesou nos mercados na sexta-feira (4).</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> emprego fraco nos EUA pode mudar a aposta sobre os juros americanos, e isso se reflete no dólar e na bolsa daqui.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://investalk.bb.com.br/noticias/mercado/mercado-agora-04-12-26" target="_blank" rel="noopener noreferrer" class="underline">BB Investimentos (Broadcast)</a> · <a href="https://forbes.com.br/forbes-money/2026/12/pre-mercado-ultimo-numero-antes-do-fed-no-brasil-incerteza-na-parte-fiscal/" target="_blank" rel="noopener noreferrer" class="underline">Forbes Money</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Divulgado em: 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://investalk.bb.com.br/noticias/mercado/mercado-agora-04-12-26" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    
+            </div>
+            <div id="dinamico-mundo" class="grid grid-cols-1 lg:grid-cols-3 gap-6" style="display:none;"></div>
+            <div class="bg-white border-gum p-3 text-[11px] font-mono font-bold text-neutral-600">Referência: sexta-feira, 04/12/2026. Os fatos internacionais são atualizados todos os dias.</div>
+        </div>
+    </section>
+    <section id="cambio" class="sec w-full bg-white border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex flex-col md:flex-row md:items-center justify-between border-gum-b pb-4 gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                        <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                            <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                            <ellipse cx="100" cy="109" rx="85" ry="50" fill="#A99AE6" />
+                            <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                            <ellipse cx="100" cy="93" rx="81" ry="46" fill="#D9CFFF" />
+                            <path d="M65 85 L120 85 M105 72 L120 85 L105 98" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                            <path d="M135 105 L80 105 M95 92 L80 105 L95 118" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="bg-gum-violet px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">MERCADO CAMBIAL</span>
+                        <h2 class="font-headline text-3xl sm:text-4xl uppercase mt-1">Câmbio Hoje</h2>
+                    </div>
+                </div>
+                <div class="text-xs font-mono text-neutral-600 font-bold md:text-right">
+                    Fonte oficial: <a href="https://www.bcb.gov.br" target="_blank" rel="noopener noreferrer" class="underline hover:text-black font-black">Banco Central do Brasil ↗</a>
+                </div>
+            </div>
+
+            <div id="cambio-fixas" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">DÓLAR · SEMANA</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Dólar sobe 3,5% na semana e fecha sexta-feira a R$ 5,708</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O dólar comercial fechou a sexta-feira (4) em alta de 0,40%, cotado a R$ 5,708. Na semana, a moeda americana subiu 3,5%. Com isso, o câmbio devolveu quase todo o alívio provocado pela confirmação de Luiz Carlos Trabuco como futuro ministro da Fazenda, quando o dólar chegou a cair mais de 4% em um dia.</p><p>Os investidores seguem atentos à indefinição sobre o novo pacote de ajuste fiscal do governo, que passou a ser aguardado para a segunda-feira (7), e às decisões de juros de Brasil e Estados Unidos na quarta-feira (9). Nos EUA, o relatório de emprego mostrou o fechamento de 6 mil vagas em novembro.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> dólar mais alto deixa importados, eletrônicos, viagens ao exterior e combustíveis mais caros; quem exporta, por outro lado, recebe mais reais.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-a-r-5-71-e-ibovespa-perde-3-55-na-semana" target="_blank" rel="noopener noreferrer" class="underline">SBT News</a> · <a href="https://investalk.bb.com.br/noticias/mercado/mercado-agora-04-12-26" target="_blank" rel="noopener noreferrer" class="underline">BB Investimentos (Broadcast)</a> · <a href="https://www.jornalopcao.com.br/ultimas-noticias/dolar-despenca-mais-de-4-apos-anuncio-de-trabuco-para-o-ministerio-da-fazenda-900485/" target="_blank" rel="noopener noreferrer" class="underline">Jornal Opção</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Fechamento de 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-a-r-5-71-e-ibovespa-perde-3-55-na-semana" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">CÂMBIO · POR QUÊ</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">O que está movendo o dólar: ajuste fiscal e juros nos EUA</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>Dois fatores se misturam: a confiança do mercado no ajuste das contas públicas e a aposta de alta de juros do Fed nos Estados Unidos, que tende a fortalecer o dólar no mundo.</p><p>O presidente do Banco Central, Gabriel Galípolo, disse que o comportamento do real melhorou depois da nomeação de Trabuco. Na semana seguinte, porém, o câmbio devolveu quase todo esse alívio, em meio à indefinição sobre o ajuste fiscal.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> quando o dólar sobe, a inflação tende a subir junto, e isso pode atrasar a queda dos juros.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://neofeed.com.br/economia/os-tres-compromissos-de-trabuco-e-o-que-os-banqueiros-e-o-banco-central-esperam/" target="_blank" rel="noopener noreferrer" class="underline">NeoFeed</a> · <a href="https://brapi.dev/news/aposta-em-novo-aperto-do-fed-chega-a-100-para-a-reuniao-be2d3be5" target="_blank" rel="noopener noreferrer" class="underline">Brapi</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Referência: 27/11 a 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://neofeed.com.br/economia/os-tres-compromissos-de-trabuco-e-o-que-os-banqueiros-e-o-banco-central-esperam/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+            </div>
+            <div class="bg-gum-bg border-gum p-6 shadow-gum space-y-4">
+                <h3 class="font-headline text-xl sm:text-2xl uppercase">Impacto do câmbio hoje: pessoa física x empresas</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed">
+                    <div class="bg-white border-gum p-4 space-y-1"><strong class="font-mono text-xs block">PESSOA FÍSICA</strong>Com o dólar perto de R$ 5,70, viagem ao exterior, eletrônicos importados e compras em sites internacionais ficam mais caros. O efeito nos preços do mercado é mais lento e gradual.</div>
+                    <div class="bg-white border-gum p-4 space-y-1"><strong class="font-mono text-xs block">EMPRESAS</strong>Quem compra insumos e máquinas de fora paga mais caro. Já as exportadoras, como as de grãos, carnes e minério, recebem mais reais por cada dólar vendido.</div>
+                </div>
+                <div id="cambio-afeta-voce" class="bg-gum-yellow border-gum p-5 shadow-gum-sm space-y-1">
+                    <span class="text-[10px] font-mono font-black text-neutral-800 block">COMO ISSO AFETA VOCÊ</span>
+                    <p id="cambio-afeta-texto" class="text-xs font-sans font-bold text-neutral-900">Calculando com base na cotação de hoje...</p>
+                </div>
+            </div>
+            <div class="bg-white border-gum p-6 shadow-gum-sm space-y-3">
+                <h3 class="font-headline text-base uppercase text-neutral-700">Entenda o que costuma mexer com o dólar (isso é educativo, não é a explicação de hoje)</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans text-neutral-700">
+                    <div>
+                        <strong class="text-red-700 block mb-1">Fatores que costumam pressionar pra cima:</strong>
+                        <ul class="list-disc pl-4 space-y-0.5">
+                            <li>Juros dos EUA (Fed) mais altos atraem capital pra lá</li>
+                            <li>Crise política ou fiscal no Brasil</li>
+                            <li>Aversão a risco global (guerras, incerteza)</li>
+                            <li>Saída de investidores estrangeiros da Bolsa</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <strong class="text-emerald-700 block mb-1">Fatores que costumam pressionar pra baixo:</strong>
+                        <ul class="list-disc pl-4 space-y-0.5">
+                            <li>Selic mais alta no Brasil atraindo capital</li>
+                            <li>Boas notícias fiscais ou políticas no Brasil</li>
+                            <li>Preço alto de commodities exportadas</li>
+                            <li>Confiança de investidores na economia brasileira</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gum-violet/25 border-gum p-4 text-xs font-sans text-neutral-900">
+                <strong>Câmbio e geopolítica andam juntos:</strong> conflitos, alianças e acordos comerciais internacionais também empurram o dólar e outras moedas — veja a seção <a href="#geopolitica" class="underline font-bold">Geopolítica & Economia</a>.
+            </div>
+            <div id="dinamico-cambio" class="grid grid-cols-1 lg:grid-cols-3 gap-6" style="display:none;"></div>
+        </div>
+    </section>
+
+    <!-- 3. MUNDO + BRASIL -->
+    <section id="mundo-brasil" class="sec w-full bg-gum-bg border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex items-center gap-3 border-gum-b pb-4">
+                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                        <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="109" rx="85" ry="50" fill="#A99AE6" />
+                        <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="93" rx="81" ry="46" fill="#D9CFFF" />
+                        <circle cx="78" cy="93" r="22" fill="none" stroke="#000000" stroke-width="6" />
+                        <circle cx="122" cy="93" r="22" fill="none" stroke="#000000" stroke-width="6" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="bg-gum-periwinkle px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">DECISÕES INSTITUCIONAIS</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase">Mundo + Brasil</h2>
+                </div>
+            </div>
+            <div id="mundo_brasil-fixas" class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">POLÍTICA · MERCADO</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Reeleição de Lula sacode o mercado: pior semana da bolsa desde a pandemia</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>Depois da reeleição do presidente Lula, o Ibovespa teve a pior semana desde a pandemia e o dólar teve a maior alta semanal desde a crise de 2008. Na sexta-feira (30/10), o dólar fechou a R$ 5,444, o maior valor de fechamento de 2026 até então.</p><p>Em novembro, a escolha de Luiz Carlos Trabuco para a Fazenda trouxe alívio: o dólar chegou a cair mais de 4% no dia 27. Mas a moeda devolveu quase todo esse ganho na semana seguinte, diante da indefinição sobre o ajuste fiscal.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> a confiança do mercado nas contas do governo influencia o dólar, os juros de longo prazo e o preço de financiamentos.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://www.gazetadopovo.com.br/economia/apos-reeleicao-de-lula-ibovespa-tem-pior-semana-desde-a-pandemia-e-dolar-dispara/" target="_blank" rel="noopener noreferrer" class="underline">Gazeta do Povo</a> · <a href="https://www.jornalopcao.com.br/ultimas-noticias/dolar-despenca-mais-de-4-apos-anuncio-de-trabuco-para-o-ministerio-da-fazenda-900485/" target="_blank" rel="noopener noreferrer" class="underline">Jornal Opção</a> · <a href="https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-a-r-5-71-e-ibovespa-perde-3-55-na-semana" target="_blank" rel="noopener noreferrer" class="underline">SBT News</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Referência: 30/10 a 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://www.gazetadopovo.com.br/economia/apos-reeleicao-de-lula-ibovespa-tem-pior-semana-desde-a-pandemia-e-dolar-dispara/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">CONGRESSO · AJUSTE</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Trabuco terá de negociar com um Congresso de oposição para aprovar o ajuste</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>A principal missão do novo ministro da Fazenda será aprovar medidas de ajuste fiscal em um Congresso dominado pela oposição. Segundo a imprensa, o governo trabalha em uma PEC com novas medidas, e a escolha de Trabuco, ex-presidente do Bradesco, indica um ajuste mais rigoroso, o que já provoca críticas dentro do PT.</p><p>A transição na Fazenda será comandada pelo secretário-executivo Rogério Ceron, em articulação com o atual ministro, Dario Durigan. O presidente do Banco Central, Gabriel Galípolo, disse que o comportamento do câmbio melhorou depois da nomeação.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> se o ajuste for aprovado e o governo gastar menos, o risco do país cai, o que pode ajudar o real e abrir espaço para juros menores.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://www.terra.com.br/economia/numero-2-da-fazenda-vai-comandar-transicao-com-trabuco-e-discutir-agenda-alem-do-ajuste-fiscal,b3f41c30b401c166f3a31671c4ebef849mpmcoyo.html" target="_blank" rel="noopener noreferrer" class="underline">Terra / Estadão</a> · <a href="https://www.gazetadopovo.com.br/republica/trabuco-tera-de-dialogar-com-um-congresso-adverso-para-aprovar-plano-de-ajuste-fiscal/" target="_blank" rel="noopener noreferrer" class="underline">Gazeta do Povo</a> · <a href="https://neofeed.com.br/economia/os-tres-compromissos-de-trabuco-e-o-que-os-banqueiros-e-o-banco-central-esperam/" target="_blank" rel="noopener noreferrer" class="underline">NeoFeed</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Dados de 28/11 a 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://www.gazetadopovo.com.br/republica/trabuco-tera-de-dialogar-com-um-congresso-adverso-para-aprovar-plano-de-ajuste-fiscal/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">AGENDA · JUROS</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Semana decisiva: Copom e Fed anunciam juros na quarta-feira (9)</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O Copom, no Brasil, e o Fomc, comitê de juros do banco central dos Estados Unidos, se reúnem nos dias 8 e 9 de dezembro. São as últimas reuniões do ano nos dois países.</p><p>Aqui, a Selic está em 13,75% ao ano desde a reunião de novembro. Nos EUA, a taxa está entre 3,75% e 4% e o mercado aposta em alta.</p><p>Na semana passada, o clima nos mercados brasileiros foi de cautela, com a indefinição sobre o novo ajuste fiscal do governo e a expectativa pelas duas decisões.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> as decisões mexem com o dólar, com a bolsa e com o custo do crédito nas próximas semanas.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://forbes.com.br/forbes-money/2026/12/pre-mercado-ultimo-numero-antes-do-fed-no-brasil-incerteza-na-parte-fiscal/" target="_blank" rel="noopener noreferrer" class="underline">Forbes Money</a> · <a href="https://amanha.com.br/economia-negocios/copom-mantem-a-taxa-selic-em-13-75-por-cento-ao-ano" target="_blank" rel="noopener noreferrer" class="underline">Grupo AMANHÃ</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Reuniões em: 08 e 09/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://forbes.com.br/forbes-money/2026/12/pre-mercado-ultimo-numero-antes-do-fed-no-brasil-incerteza-na-parte-fiscal/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+            </div>
+            <div id="dinamico-mundo_brasil" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" style="display:none;"></div>
+        </div>
+    </section>
+
+    <!-- 4. BOLSAS HOJE -->
+    <section id="bolsas" class="sec w-full bg-gum-bg border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center border-gum-b pb-6">
+                <div class="lg:col-span-8">
+                    <span class="bg-gum-cyan px-2 py-0.5 border-gum font-mono text-xs font-black uppercase">MERCADO ACIONÁRIO</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase mt-1">Bolsas Hoje</h2>
+                    <div class="text-xs font-mono text-neutral-600 font-bold mt-3">
+                        Fonte oficial: <a href="https://www.b3.com.br" target="_blank" rel="noopener noreferrer" class="underline hover:text-black font-black">B3 — Brasil, Bolsa, Balcão ↗</a>
+                    </div>
+                </div>
+                <div class="lg:col-span-4 bg-gum-periwinkle border-gum relative overflow-hidden flex items-center justify-center p-6 min-h-[180px]">
+                    <div class="absolute inset-3 border-gum bg-white/40 backdrop-blur-sm -rotate-1"></div>
+                    <div class="relative z-10 coin-float-1 flex flex-col items-center">
+                        <div class="w-24 h-24 sm:w-28 sm:h-28 filter drop-shadow-[6px_8px_0px_rgba(0,0,0,1)]">
+                            <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                                <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                                <ellipse cx="100" cy="110" rx="85" ry="50" fill="#D96AA7" />
+                                <ellipse cx="100" cy="100" rx="85" ry="50" fill="#000000" />
+                                <ellipse cx="100" cy="95" rx="81" ry="46" fill="#FF9BD2" />
+                                <text x="100" y="112" font-family="'Archivo Black', sans-serif" font-size="52" font-weight="900" fill="#000000" text-anchor="middle">R$</text>
+                            </svg>
+                        </div>
+                        <div class="mt-3 bg-gum-yellow border-gum px-3 py-1.5 font-mono text-[11px] font-black shadow-gum-sm flex items-center gap-1.5">
+                            <span>DÓLAR HOJE:</span>
+                            <span id="bolsa-coin-usd" class="bg-gum-black text-white px-2 py-0.5">...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="bolsas-fixas" class="space-y-6">
+                <div class="bg-white border-gum p-3 text-xs font-mono font-bold text-neutral-700">Último fechamento: sexta-feira, 04/12/2026 (pregão B3) · Fonte: <a href="https://moneytimes.com.br/ibovespa-4-12-26-lils" target="_blank" rel="noopener noreferrer" class="underline">Money Times</a></div>
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3"><div class="bg-white border-gum p-4 shadow-gum-sm"><div class="text-[10px] font-mono font-black text-neutral-600">IBOVESPA</div><div class="font-headline text-2xl mt-1">170.284 pts</div><div class="text-[11px] font-mono text-neutral-600 mt-1">fechamento de 04/12</div></div><div class="bg-white border-gum p-4 shadow-gum-sm"><div class="text-[10px] font-mono font-black text-neutral-600">VARIAÇÃO DO DIA</div><div class="font-headline text-2xl mt-1">−0,25%</div><div class="text-[11px] font-mono text-neutral-600 mt-1">4º dia seguido de queda</div></div><div class="bg-white border-gum p-4 shadow-gum-sm"><div class="text-[10px] font-mono font-black text-neutral-600">NA SEMANA</div><div class="font-headline text-2xl mt-1">−3,56%</div><div class="text-[11px] font-mono text-neutral-600 mt-1">acumulado de 28/11 a 04/12</div></div><div class="bg-white border-gum p-4 shadow-gum-sm"><div class="text-[10px] font-mono font-black text-neutral-600">DÓLAR</div><div class="font-headline text-2xl mt-1">R$ 5,708</div><div class="text-[11px] font-mono text-neutral-600 mt-1">+0,40% no dia · +3,5% na semana</div></div></div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">BOLSA · SEMANA</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Ibovespa cai pelo 4º dia seguido e perde 3,56% na semana</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O Ibovespa, principal índice da bolsa brasileira, fechou a sexta-feira (4) em queda de 0,25%, aos 170.284,48 pontos. Durante a maior parte do dia o índice operou em alta, puxado pelas ações de empresas ligadas a commodities, mas virou para o vermelho perto do fechamento, com os bancos pesando.</p><p>O mercado reagiu à indefinição sobre a nova etapa do ajuste fiscal do governo: o texto, esperado para sexta, passou a ser aguardado para segunda-feira (7). Ações de exportadoras e de setores sensíveis aos juros deram algum suporte.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> quando a bolsa cai, o valor de quem investe em ações e fundos de ações diminui no curto prazo; para quem investe a longo prazo, o que importa é o desempenho das empresas ao longo dos anos.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://moneytimes.com.br/ibovespa-4-12-26-lils" target="_blank" rel="noopener noreferrer" class="underline">Money Times</a> · <a href="https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-025-com-indefinicao-fiscal-e-fecha-semana-com-perda-de-356/" target="_blank" rel="noopener noreferrer" class="underline">Times Brasil</a> · <a href="https://investalk.bb.com.br/noticias/mercado/mercado-agora-04-12-26" target="_blank" rel="noopener noreferrer" class="underline">BB Investimentos (Broadcast)</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Fechamento de 04/12/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://moneytimes.com.br/ibovespa-4-12-26-lils" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div class="bg-white border-gum p-6 shadow-gum space-y-2">
+                    <h3 class="font-headline text-lg uppercase text-emerald-700">Por que a bolsa costuma subir</h3>
+                    <ul class="text-xs font-sans text-neutral-800 space-y-1 list-disc pl-4">
+                        <li>Expectativa de corte de juros (crédito mais barato estimula empresas)</li>
+                        <li>Resultados de empresas acima do esperado</li>
+                        <li>Preço de commodities em alta favorecendo exportadoras</li>
+                        <li>Entrada de capital estrangeiro</li>
+                        <li>Confiança do mercado nas contas do governo</li>
+                    </ul>
+                </div>
+                <div class="bg-white border-gum p-6 shadow-gum space-y-2">
+                    <h3 class="font-headline text-lg uppercase text-red-700">Por que a bolsa caiu na semana (28/11 a 04/12)</h3>
+                    <ul class="text-xs font-sans text-neutral-800 space-y-1 list-disc pl-4">
+                        <li>Indefinição sobre a nova etapa do ajuste fiscal do governo</li>
+                        <li>Pressão das bolsas de Nova York na sexta-feira</li>
+                        <li>Bancos pesaram no fim do pregão de sexta</li>
+                        <li>Expectativa pelas decisões de juros do Copom e do Fed na quarta-feira (9)</li>
+                    </ul>
+                    <div class="bg-gum-yellow border-gum p-2 text-[11px] font-sans font-bold text-neutral-900 mt-2"><strong>Quem caiu:</strong> Ibovespa, −0,25% na sexta (4) e −3,56% na semana.</div>
+                </div>
+            </div>
+            <div class="bg-gum-yellow border-gum p-6 shadow-gum space-y-3">
+                <h3 class="font-headline text-lg uppercase">Bolsa e economia: uma via de mão dupla</h3>
+                <p class="text-xs font-sans font-bold text-neutral-900 leading-relaxed">
+                    A economia real (emprego, juros, inflação) influencia a bolsa, e a bolsa também "avisa" sobre a economia, porque reflete a expectativa de milhões de investidores sobre o futuro do país.
+                </p>
+                <div class="bg-white border-gum p-3 text-xs font-sans text-neutral-800">
+                    <strong class="block font-mono text-[11px] uppercase mb-1 text-blue-900">Notícia da semana: economia afetou a bolsa</strong>
+                    A indefinição sobre o ajuste fiscal e a aposta de alta de juros nos Estados Unidos pesaram nos mercados: o Ibovespa caiu 3,56% na semana, e o dólar subiu 3,5%.
+                </div>
+                <div class="bg-white border-gum p-3 text-xs font-sans text-neutral-800">
+                    <strong class="block font-mono text-[11px] uppercase mb-1 text-emerald-900">Como a bolsa afeta a economia</strong>
+                    Quando o investidor estrangeiro tira dinheiro da bolsa brasileira, ele converte reais em dólar para levar para fora. Isso pressiona o câmbio para cima, o que encarece importados e pode alimentar a inflação.
+                </div>
+                <div class="text-[11px] font-mono text-neutral-700">Fonte: Money Times e Times Brasil · Atualizado em: 06/12/2026</div>
+            </div>
+            <div id="dinamico-bolsas" class="grid grid-cols-1 lg:grid-cols-3 gap-6" style="display:none;"></div>
+        </div>
+    </section>
+
+    <!-- 5. GEOPOLÍTICA -->
+    <section id="geopolitica" class="sec w-full bg-white border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex items-center gap-3 border-gum-b pb-4">
+                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                        <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="109" rx="85" ry="50" fill="#D96AA7" />
+                        <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="93" rx="81" ry="46" fill="#FF9BD2" />
+                        <circle cx="75" cy="85" r="6" fill="#000000" />
+                        <circle cx="125" cy="80" r="6" fill="#000000" />
+                        <circle cx="100" cy="108" r="6" fill="#000000" />
+                        <path d="M75 85 L125 80 M125 80 L100 108 M100 108 L75 85" stroke="#000000" stroke-width="4" fill="none" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="bg-gum-orange px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">MUNDO</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase">Geopolítica & Economia</h2>
+                </div>
+            </div>
+            <p class="text-sm font-sans text-neutral-800 max-w-3xl">Alianças, conflitos e regras internacionais viram notícia com efeito direto no seu bolso. Veja o que aconteceu de verdade em cada tema, quem sente mais e como isso chega até você.</p>
+            <div id="geopolitica-fixas" class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">GUERRA · IRÃ</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Guerra com o Irã foi o maior choque de preços de 2026</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>A guerra começou em 28 de fevereiro, com um ataque conjunto dos Estados Unidos e de Israel a alvos no Irã. O Irã passou a dificultar a passagem de petroleiros no Estreito de Ormuz, por onde passa cerca de 20% do petróleo do mundo, e o preço do barril disparou.</p><p>Esse choque elevou a inflação e fez bancos centrais, como o Fed e o Copom, adiarem cortes de juros. Hoje, com o petróleo bem abaixo do pico, economistas esperam que a pressão diminua em 2027.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> o preço do petróleo influencia gasolina, diesel, frete e, por consequência, o preço de quase tudo que você compra.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://forbes.com.br/forbes-money/2026/03/super-quarta-guerra-e-incerteza-reescrevem-as-apostas-para-copom-e-fed/" target="_blank" rel="noopener noreferrer" class="underline">Forbes Money</a> · <a href="https://brapi.dev/news/aposta-em-novo-aperto-do-fed-chega-a-100-para-a-reuniao-be2d3be5" target="_blank" rel="noopener noreferrer" class="underline">Brapi</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Referência: fevereiro a dezembro de 2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://forbes.com.br/forbes-money/2026/03/super-quarta-guerra-e-incerteza-reescrevem-as-apostas-para-copom-e-fed/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article><article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">COMMODITIES · PETRÓLEO</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Petróleo cai mais de 20% em novembro e ouro chega ao menor preço em 52 semanas</h3>
+                        
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>Os contratos futuros do petróleo bruto dos EUA recuaram mais de 20% em novembro, para US$ 83,21 o barril. O ouro atingiu o menor preço em 52 semanas, e o dólar subiu.</p><p>Economistas do banco Goldman Sachs avaliam que a maior parte do choque de inflação de 2026 veio da guerra com o Irã e dos investimentos em infraestrutura de inteligência artificial, e que os dois fatores devem perder força no ano que vem.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> petróleo mais barato alivia os preços dos combustíveis e do frete no mundo e ajuda a segurar a inflação, mas pesa nas ações de petroleiras como a Petrobras.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://brapi.dev/news/aposta-em-novo-aperto-do-fed-chega-a-100-para-a-reuniao-be2d3be5" target="_blank" rel="noopener noreferrer" class="underline">Brapi</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Dado de novembro/2026 · Atualizado em: 06/12/2026</div>
+                        <a href="https://brapi.dev/news/aposta-em-novo-aperto-do-fed-chega-a-100-para-a-reuniao-be2d3be5" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+            </div>
+            <div id="dinamico-geopolitica" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" style="display:none;"></div>
+            <div class="flex flex-wrap gap-3 text-xs font-mono">
+                <a href="https://www.gov.br/mre/pt-br" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-gum-black text-white hover:bg-gum-orange hover:text-gum-black transition-colors font-bold border-gum">ITAMARATY ↗</a>
+                <a href="https://www.imf.org" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-gum-black text-white hover:bg-gum-orange hover:text-gum-black transition-colors font-bold border-gum">FMI ↗</a>
+                <a href="https://www.wto.org" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-gum-black text-white hover:bg-gum-orange hover:text-gum-black transition-colors font-bold border-gum">OMC ↗</a>
+                <a href="https://www.gov.br/mdic/pt-br" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 bg-gum-black text-white hover:bg-gum-orange hover:text-gum-black transition-colors font-bold border-gum">MDIC ↗</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. ISSO IMPACTA SEU DIA -->
+    <!-- ONU — O QUE AS NAÇÕES UNIDAS DIVULGARAM -->
+    <section id="onu" class="sec w-full bg-gum-bg border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex items-center gap-3 border-gum-b pb-4">
+                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]"><svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true"><ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" /><ellipse cx="100" cy="109" rx="85" ry="50" fill="#A99AE6" /><ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" /><ellipse cx="100" cy="93" rx="81" ry="46" fill="#D9CFFF" /><text x="100" y="106" font-family="'Pixelify Sans', sans-serif" font-size="38" font-weight="700" fill="#000000" text-anchor="middle">ONU</text></svg></div>
+                <div>
+                    <span class="bg-gum-pink px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">NAÇÕES UNIDAS</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase">O que a ONU divulgou</h2>
+                </div>
+            </div>
+            <p class="text-sm font-sans max-w-3xl">O que a ONU e as suas agências divulgaram de mais recente e que mexe com preços, comércio, energia e crescimento, no mundo e no Brasil.</p>
+            <!-- Notícias do robô (editoria "onu" do dados.json): quando existirem, substituem as fixas abaixo. -->
+            <div id="dinamico-onu" class="grid grid-cols-1 lg:grid-cols-2 gap-6" style="display:none;"></div>
+            <div id="onu-fixas" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">ALIMENTOS · FAO</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">Preço dos alimentos no mundo cai pelo segundo mês seguido, mas ainda está 5,4% acima do ano passado</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O índice de preços de alimentos da FAO, a agência da ONU para alimentação e agricultura, fechou novembro em 132 pontos. É uma queda de 1,3% em relação a outubro. Todo mês, esse índice acompanha quanto custa uma cesta de alimentos negociados no mundo inteiro.</p><p>O açúcar foi o que mais pesou na queda: ficou 9,7% mais barato, depois de quatro altas seguidas. Os cereais caíram 2,8%, com destaque para o milho. Mesmo assim, o índice continua 5,4% acima do nível de novembro de 2025.</p><p>A carne bovina foi na contramão e ficou mais cara, porque China e Estados Unidos estão comprando mais carne do Brasil. Já o real mais fraco levou produtores brasileiros a vender mais açúcar, o que ajudou a derrubar o preço.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> o Brasil vende açúcar, carne e grãos para outros países. Por isso, o que acontece com esses preços lá fora influencia o dinheiro que entra no país e, com o tempo, pode chegar ao preço no supermercado.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://jornaldebrasilia.com.br/noticias/economia/indice-da-fao-de-precos-de-alimentos-recua-13-em-novembro-com-milho-e-acucar/" target="_blank" rel="noopener noreferrer" class="underline">Jornal de Brasília</a> · <a href="https://forbes.com.br/forbes-agro/2026/12/precos-globais-dos-alimentos-recuam-13-em-novembro-diz-fao/" target="_blank" rel="noopener noreferrer" class="underline">Forbes Agro</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Divulgado em: 04/12/2026 · Dado de novembro de 2026</div>
+                        <a href="https://forbes.com.br/forbes-agro/2026/12/precos-globais-dos-alimentos-recuam-13-em-novembro-diz-fao/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER A MATÉRIA ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">CLIMA · COP31</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">COP31 termina sem acordo final, mas países combinam meta para ampliar o uso de energia elétrica</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>A COP31 é a conferência anual da ONU sobre o clima. Neste ano, ela foi realizada em Antalya, na Turquia, entre 9 e 22 de novembro, e terminou sem um acordo político final. Os países não chegaram a um consenso sobre abandonar combustíveis fósseis, como petróleo e carvão, nem sobre o dinheiro para o clima. O texto proposto, chamado Pacto de Antalya, acabou rejeitado.</p><p>Mesmo sem o acordo geral, houve avanços em temas como a transição justa (a mudança para energia limpa sem deixar trabalhadores para trás), a adaptação (preparar-se para os efeitos do aquecimento) e o financiamento. Países que somam cerca de metade da economia mundial apoiaram a meta de que 35% da energia usada no mundo venha da eletricidade até 2035.</p><p>O secretário-geral da ONU, António Guterres, criticou o resultado e pediu que os países ricos definam prazos e valores para ajudar a financiar o combate à crise do clima. O roteiro contra o desmatamento, liderado pelo Brasil, ficou de fora do último rascunho do texto, que foi rejeitado.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> as decisões sobre clima definem quanto dinheiro vai para energia limpa e para a proteção de florestas, e quanto países como o Brasil podem receber.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://www.correiobraziliense.com.br/mundo/2026/11/7542325-cop31-termina-sem-acordo-apos-impasse-sobre-combustiveis-fosseis.html" target="_blank" rel="noopener noreferrer" class="underline">Correio Braziliense</a> · <a href="https://unfccc.int/ru/node/665908" target="_blank" rel="noopener noreferrer" class="underline">ONU Mudança do Clima (UNFCCC)</a> · <a href="https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-" target="_blank" rel="noopener noreferrer" class="underline">Carbon Brief</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Conferência encerrada em: 22/11/2026</div>
+                        <a href="https://unfccc.int/ru/node/665908" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER O BALANÇO DA ONU ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">COMÉRCIO · UNCTAD</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">ONU prevê economia mundial crescendo menos e diz que inteligência artificial puxa o comércio de bens</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>A UNCTAD, órgão da ONU que cuida de comércio e desenvolvimento, apresentou em 9 de outubro o seu relatório anual. A previsão é que a economia do mundo cresça 2,6% em 2026, um ritmo menor que os 2,9% de 2025.</p><p>Segundo o relatório, produtos ligados à inteligência artificial já são o principal motor do comércio de mercadorias, mas os ganhos continuam concentrados em poucos países. A UNCTAD também alerta que a alta atual da energia pressiona a economia.</p><p>Entre as recomendações estão escolher setores prioritários, vender para mais países e acelerar a troca por energias limpas. O relatório lembra que, desde 2024, as fontes renováveis custam menos do que a opção fóssil nova mais barata em mais de 90% dos casos.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> quando o mundo cresce menos, os outros países tendem a comprar menos do que o Brasil vende. E energia mais cara pressiona o preço de produtos e serviços.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://brasil.un.org/pt-br/324364-unctad-crescimento-global-deve-desacelerar-para-26-em-2026" target="_blank" rel="noopener noreferrer" class="underline">ONU Brasil</a> · <a href="https://unctad.org/publication/trade-and-development-report-2026" target="_blank" rel="noopener noreferrer" class="underline">UNCTAD (relatório)</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Apresentado em: 09/10/2026</div>
+                        <a href="https://unctad.org/publication/trade-and-development-report-2026" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">ACESSAR O RELATÓRIO ↗</a>
+                    </article>
+                    <article class="bg-gum-bg border-gum p-5 sm:p-6 shadow-gum space-y-3">
+                        <div class="flex items-center justify-between text-xs font-mono font-bold text-neutral-600">
+                            <span class="bg-gum-black text-white px-2 py-1">BRASIL · PERSPECTIVAS DA ONU</span>
+                        </div>
+                        <h3 class="font-headline text-xl sm:text-2xl uppercase leading-snug">ONU mantém previsão de crescimento do PIB brasileiro: 2% em 2026 e 2,3% em 2027</h3>
+                        <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed"><p>O PIB é a soma de tudo o que o país produz. No relatório de meio de ano sobre a economia mundial, a ONU prevê que o PIB do Brasil cresça 2% em 2026, menos do que os 2,3% de 2025. Para 2027, a projeção é de 2,3%. Os números são os mesmos do relatório de janeiro.</p><p>O documento também cita o mercado de trabalho resiliente e o avanço de políticas industriais no país, além de fatores que sustentam a demanda interna.</p><p>Em janeiro, a ONU já tinha previsto que a economia mundial cresceria 2,7% em 2026, abaixo da média de 3,2% de antes da pandemia, com a inflação global caindo para 3,1%.</p></div>
+                        <div class="bg-gum-yellow border-gum p-3 text-xs font-sans font-bold text-neutral-900"><strong>Como isso afeta você:</strong> a previsão indica que o Brasil deve crescer em ritmo moderado, o que influencia emprego, renda e crédito.</div>
+                        <!-- ✎ EDITE AS FONTES DESTA NOTÍCIA AQUI -->
+                        <div class="chart-fonte"><span class="lbl">FONTE</span><span class="txt"><a href="https://www.folhape.com.br/economia/onu-economia-do-brasil-deve-desacelerar-previsao-para-alta-do-pib/488389/" target="_blank" rel="noopener noreferrer" class="underline">Folha de Pernambuco</a> · <a href="https://unctad.org/es/news/el-crecimiento-global-resiste-pero-la-inversion-y-la-incertidumbre-pesan-sobre-las" target="_blank" rel="noopener noreferrer" class="underline">UNCTAD / ONU (WESP 2026)</a></span></div>
+                        <div class="text-[11px] font-mono text-neutral-600">Relatório semestral de 2026</div>
+                        <a href="https://news.un.org/pt/story/2026/01/1852009" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1.5 bg-gum-black text-white hover:bg-gum-pink hover:text-gum-black transition-colors font-mono text-xs font-black border-gum">LER NA ONU NEWS ↗</a>
+                    </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="impacto-dia" class="sec w-full bg-gum-bg border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-6">
+            <div class="flex items-center gap-3 border-gum-b pb-4">
+                <div class="shrink-0 w-14 h-14 sm:w-16 sm:h-16 filter drop-shadow-[4px_5px_0px_rgba(0,0,0,1)]">
+                    <svg viewBox="0 0 200 200" class="w-full h-full" aria-hidden="true">
+                        <ellipse cx="100" cy="115" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="109" rx="85" ry="50" fill="#D96AA7" />
+                        <ellipse cx="100" cy="99" rx="85" ry="50" fill="#000000" />
+                        <ellipse cx="100" cy="93" rx="81" ry="46" fill="#FF9BD2" />
+                        <rect x="65" y="78" width="70" height="34" rx="4" fill="none" stroke="#000000" stroke-width="6" />
+                        <circle cx="118" cy="95" r="6" fill="#000000" />
+                    </svg>
+                </div>
+                <div>
+                    <span class="bg-gum-coral px-2 py-0.5 border-gum font-mono text-xs font-black uppercase">APLICAÇÃO PRÁTICA</span>
+                    <h2 class="font-headline text-3xl sm:text-4xl uppercase mt-1">Isso Impacta Seu Dia?</h2>
+                </div>
+            </div>
+            <div class="flex flex-wrap gap-2 font-mono text-xs font-bold">
+                <button onclick="switchBolsoTab('cartao')" id="tab-btn-cartao" class="tab-bolso-btn px-4 py-2.5 bg-gum-black text-white border-gum shadow-gum-sm transition-colors">CARTÃO & DÍVIDAS</button>
+                <button onclick="switchBolsoTab('financiamento')" id="tab-btn-financiamento" class="tab-bolso-btn px-4 py-2.5 bg-white hover:bg-neutral-100 border-gum shadow-gum-sm transition-colors">CARRO & IMÓVEL</button>
+                <button onclick="switchBolsoTab('supermercado')" id="tab-btn-supermercado" class="tab-bolso-btn px-4 py-2.5 bg-white hover:bg-neutral-100 border-gum shadow-gum-sm transition-colors">MERCADO</button>
+                <button onclick="switchBolsoTab('investimentos')" id="tab-btn-investimentos" class="tab-bolso-btn px-4 py-2.5 bg-white hover:bg-neutral-100 border-gum shadow-gum-sm transition-colors">RENDA FIXA</button>
+            </div>
+            <div id="bolso-content-box" class="bg-white border-gum p-6 text-xs sm:text-sm font-sans space-y-4 shadow-gum-sm"></div>
+        </div>
+    </section>
+
+    <!-- 7. SIMULADOR + ECONOMÊS -->
+    <section id="simulador" class="sec w-full bg-white border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="win lg:col-span-5 bg-gum-bg border-gum p-6 shadow-gum space-y-4" data-title="Simulador">
+                <div class="border-gum-b pb-2">
+                    <span class="bg-gum-pink px-2 py-0.5 border-gum font-mono text-xs font-black uppercase">FERRAMENTA DE CÁLCULO</span>
+                    <h3 class="font-headline text-2xl uppercase mt-1">Simulador Universal</h3>
+                </div>
+                <div class="space-y-3 font-mono text-xs font-bold">
+                    <div>
+                        <label for="calc-scenario" class="block mb-1">TIPO DE CÁLCULO:</label>
+                        <select id="calc-scenario" onchange="runCalculator()" class="w-full bg-white border-gum p-2.5 font-mono text-xs focus:outline-none">
+                            <option value="cartao">Rotativo do Cartão (~14% a.m.)</option>
+                            <option value="investimento">Tesouro Selic / CDB (10,75% a.a.)</option>
+                            <option value="carro">Financiamento Price (~1,7% a.m.)</option>
+                            <option value="imovel-sac">Financiamento Imobiliário SAC (~0,9% a.m.)</option>
+                            <option value="aluguel">Reajuste de Aluguel (IPCA)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="calc-amount" class="block mb-1">VALOR BASE (R$):</label>
+                        <input type="number" id="calc-amount" value="2000" step="100" oninput="runCalculator()" class="w-full bg-white border-gum p-2.5 font-mono text-xs focus:outline-none">
+                    </div>
+                    <div>
+                        <label for="calc-months" class="block mb-1">PRAZO (MESES): <span id="calc-months-val" class="bg-gum-black text-white px-1.5 py-0.5 ml-1">12</span></label>
+                        <input type="range" id="calc-months" min="3" max="360" value="12" oninput="document.getElementById('calc-months-val').innerText = this.value; runCalculator();" class="w-full accent-black cursor-pointer">
+                    </div>
+                </div>
+                <div class="bg-white border-gum p-4 space-y-2">
+                    <div class="text-[10px] font-mono text-neutral-500 font-bold">RESULTADO ESTIMADO:</div>
+                    <div id="calc-final-value" class="font-headline text-3xl text-gum-black">—</div>
+                    <div id="calc-diff-value" class="font-mono text-xs font-black text-red-600">—</div>
+                    <p id="calc-explanation" class="font-sans text-xs text-neutral-700 leading-relaxed font-medium mt-1">Estimativa matemática, sem taxas de banco reais. Não é proposta de crédito.</p>
+                </div>
+            </div>
+
+            <div id="economes" data-title="Economês" class="win lg:col-span-7 bg-gum-bg border-gum p-6 shadow-gum space-y-4 scroll-mt-16">
+                <div class="flex flex-wrap items-center justify-between border-gum-b pb-2 gap-2">
+                    <div>
+                        <span class="bg-gum-lime px-2 py-0.5 border-gum font-mono text-xs font-black uppercase">DICIONÁRIO INTERATIVO</span>
+                        <h3 class="font-headline text-2xl uppercase mt-1">Economês</h3>
+                    </div>
+                    <div class="flex gap-1">
+                        <input type="text" id="glossary-search" placeholder="Digite um termo..." oninput="filterGlossary()" class="bg-white border-gum px-2.5 py-1.5 text-xs font-mono font-bold focus:outline-none" aria-label="Buscar termo no dicionário">
+                        <button onclick="filterGlossary()" class="bg-gum-black text-white border-gum px-3 font-mono text-[10px] font-bold hover:bg-gum-lime hover:text-black transition-colors" aria-label="Buscar">BUSCAR</button>
+                    </div>
+                </div>
+                <div class="text-xs font-mono text-neutral-600">Digite qualquer termo financeiro e clique na lupa. Se for difícil, sempre trazemos um exemplo do dia a dia.</div>
+                <div id="glossary-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-h-[420px] overflow-y-auto pr-1"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUMO DO DIA -->
+    <section id="resumo-dia" class="w-full bg-gum-black text-white border-gum-b p-6 sm:p-10 scroll-mt-16">
+        <div class="max-w-[1440px] mx-auto space-y-4">
+            <div class="flex items-center gap-2 border-b border-neutral-700 pb-3">
+                <span class="bg-gum-yellow text-black px-2.5 py-1 border-gum font-mono text-xs font-black uppercase">RESUMO DO DIA</span>
+                <h2 class="font-headline text-2xl sm:text-3xl uppercase">Se Você Só Vai Ler Um Parágrafo, Leia Este</h2>
+            </div>
+            <p class="font-sans text-sm sm:text-base leading-relaxed text-neutral-200">
+                A semana foi marcada pela tensão fiscal. O dólar subiu <strong class="text-white">3,5% e fechou a R$ 5,708</strong>, enquanto o Ibovespa caiu <strong class="text-white">3,56%, a 170.284 pontos</strong>, com os investidores à espera do novo ajuste fiscal do governo. O <strong class="text-white">PIB recuou 0,4% no terceiro trimestre</strong>, a primeira queda desde 2021. A <strong class="text-white">inflação em 12 meses está em 4,63%</strong>, acima do teto da meta. Na quarta-feira (9), o <strong class="text-white">Copom e o Fed anunciam juros</strong>: no Brasil, a Selic está em 13,75% ao ano; nos EUA, o mercado aposta em alta.
+            </p>
+            <div class="text-[11px] font-mono text-neutral-500 pt-2 border-t border-neutral-800">Referência: 04-06/12/2026 · Role para cima para ler cada notícia completa.</div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <footer class="w-full bg-gum-yellow border-gum-t">
+        <div class="max-w-[1440px] mx-auto p-6 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="max-w-xl text-center md:text-left">
+                <h3 class="font-headline text-2xl sm:text-3xl lg:text-4xl uppercase tracking-tight text-gum-black leading-none">RECEBA AS PRINCIPAIS ATUALIZAÇÕES NO SEU E-MAIL.</h3>
+                <p class="font-sans text-xs sm:text-sm font-semibold text-neutral-900 mt-2">Acompanhe os fatos econômicos apurados com rigor e sem jargões desnecessários.</p>
+            </div>
+            <div class="w-full md:w-auto flex flex-col gap-2">
+                <div class="flex flex-col sm:flex-row gap-2">
+                    <input type="email" id="newsletter-email" placeholder="Seu melhor e-mail..." class="bg-white border-gum px-4 py-3 text-xs font-mono font-bold focus:outline-none shadow-gum-sm min-w-[280px]" aria-label="Insira seu e-mail para assinar">
+                    <button id="btn-subscribe" onclick="handleSubscribe()" class="bg-gum-black text-white hover:bg-white hover:text-gum-black border-gum px-6 py-3 font-mono text-xs font-black shadow-gum flex items-center justify-center gap-2 transition-colors shrink-0">
+                        <span>ASSINAR</span><span>↗</span>
+                    </button>
+                </div>
+                <div id="newsletter-feedback" class="text-xs font-mono font-bold text-neutral-900 min-h-[18px]"></div>
+            </div>
+        </div>
+        <div class="border-gum-t bg-white">
+            <div class="max-w-[1440px] mx-auto px-6 py-6 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-mono font-bold text-center sm:text-left">
+                <div>ECONOMIA SEM COMPLICAÇÃO © 2026 — JORNALISMO ECONÔMICO AUDITÁVEL E VISUAL PARA JOVENS E PARA TODOS QUE DESEJAM SABER MAIS SOBRE ECONOMIA.</div>
+                <a href="#inicio" class="hover:underline">VOLTAR AO TOPO ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DO DICIONÁRIO -->
+    <div id="term-modal" class="fixed inset-0 bg-black/60 z-50 hidden flex items-center justify-center p-4 backdrop-blur-xs">
+        <div class="bg-white border-gum max-w-xl w-full p-6 shadow-gum-lg max-h-[90vh] overflow-y-auto space-y-4">
+            <div class="flex items-center justify-between border-gum-b pb-3">
+                <div>
+                    <span id="modal-term-category" class="bg-gum-pink text-black px-2 py-0.5 font-mono text-[10px] font-black uppercase">CATEGORIA</span>
+                    <h3 id="modal-term-title" class="font-headline text-2xl uppercase mt-1">TERMO ECONÔMICO</h3>
+                </div>
+                <button onclick="closeTermModal()" class="font-mono font-black text-sm bg-gum-yellow px-2 py-1 border border-black hover:bg-black hover:text-white">FECHAR</button>
+            </div>
+            <div class="space-y-3 text-xs sm:text-sm font-sans text-neutral-800">
+                <div class="p-3 bg-gum-bg border-gum space-y-1"><strong class="font-mono text-xs uppercase text-neutral-900 block">O Que Significa?</strong><p id="modal-term-meaning" class="leading-relaxed font-medium"></p></div>
+                <div class="p-3 bg-white border-gum space-y-1"><strong class="font-mono text-xs uppercase text-blue-900 block">Exemplo do Dia a Dia</strong><p id="modal-term-example" class="leading-relaxed font-medium"></p></div>
+                <div class="p-3 bg-white border-gum space-y-1"><strong class="font-mono text-xs uppercase text-purple-900 block">Por Que Isso Importa?</strong><p id="modal-term-why" class="leading-relaxed font-medium"></p></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const GlossaryData = {
+            selic: { category: "POLÍTICA MONETÁRIA", term: "TAXA SELIC", meaning: "A taxa básica de juros da economia brasileira, fixada pelo Copom.", example: "Se a Selic sobe, financiamento fica mais caro e Tesouro Selic rende mais.", why: "Controla a velocidade da inflação." },
+            ipca: { category: "INFLAÇÃO", term: "IPCA", meaning: "Índice oficial de inflação, calculado mensalmente pelo IBGE.", example: "Mede quanto a cesta de consumo das famílias ficou mais cara.", why: "Referência da meta de inflação do governo." },
+            copom: { category: "BANCO CENTRAL", term: "COPOM", meaning: "Comitê de Política Monetária do Banco Central.", example: "Define a Selic a cada 45 dias.", why: "Afeta diretamente o custo do crédito." },
+            "divida-bruta": { category: "FINANÇAS PÚBLICAS", term: "DÍVIDA BRUTA (DBGG)", meaning: "Total de compromissos do setor público em proporção ao PIB.", example: "Avaliada por agências internacionais de risco.", why: "Sinaliza a saúde fiscal do país." },
+            arcabouco: { category: "CONTAS PÚBLICAS", term: "ARCABOUÇO FISCAL", meaning: "Regra que limita o ritmo de crescimento dos gastos do governo.", example: "Atrela despesas à arrecadação de receitas.", why: "Dá previsibilidade ao orçamento." },
+            ibovespa: { category: "MERCADO", term: "IBOVESPA", meaning: "Principal índice da Bolsa brasileira (B3), reúne as ações mais negociadas.", example: "Se ele sobe 1%, em média as maiores empresas da bolsa valorizaram.", why: "Termômetro da confiança dos investidores no Brasil." },
+            acao: { category: "MERCADO", term: "AÇÃO", meaning: "Uma fatia pequena de uma empresa que qualquer pessoa pode comprar na Bolsa.", example: "Comprar 1 ação da Petrobras te torna dono de uma parte mínima dela.", why: "É como investidores financiam empresas e dividem os lucros." },
+            "importacao-exportacao": { category: "COMÉRCIO EXTERIOR", term: "IMPORTAÇÃO / EXPORTAÇÃO", meaning: "Comprar produtos de fora (importar) ou vender para fora (exportar).", example: "Um real mais fraco encarece importados e favorece exportadores.", why: "Afeta o preço de tudo que vem ou vai para outros países." },
+            cambio: { category: "MERCADO", term: "CÂMBIO", meaning: "O preço de uma moeda em relação a outra, como o dólar em reais.", example: "Se o dólar sobe, viagem ao exterior e produtos importados ficam mais caros.", why: "Conecta a economia brasileira ao resto do mundo." },
+            pix: { category: "PAGAMENTOS", term: "PIX", meaning: "Sistema de pagamento instantâneo criado pelo Banco Central, que transfere dinheiro entre contas em segundos, a qualquer hora.", example: "Você paga a padaria escaneando um QR Code, e o dinheiro cai na conta do padeiro na hora.", why: "Substituiu boa parte do uso de TED, DOC e até dinheiro em espécie no Brasil." },
+            cdi: { category: "INVESTIMENTOS", term: "CDI", meaning: "Taxa usada como referência para o rendimento de investimentos de renda fixa, muito próxima da Selic.", example: "Um CDB que rende '100% do CDI' rende, na prática, quase o mesmo que a Selic.", why: "É o termômetro mais comum para comparar o rendimento de aplicações conservadoras." },
+            poupanca: { category: "INVESTIMENTOS", term: "POUPANÇA", meaning: "Aplicação financeira mais tradicional do Brasil, com rendimento definido por regra do governo.", example: "Quando a Selic está acima de 8,5% ao ano, a poupança rende 0,5% ao mês mais a TR.", why: "Costuma render menos que outras opções de renda fixa igualmente seguras, como o Tesouro Selic." },
+            "cartao-credito": { category: "CRÉDITO", term: "CARTÃO DE CRÉDITO", meaning: "Forma de pagamento em que o banco adianta o dinheiro e você paga a fatura depois, em um prazo combinado.", example: "Comprar parcelado no cartão é, na prática, pegar um empréstimo do banco pra pagar aos poucos.", why: "O uso descontrolado, especialmente o rotativo, é uma das formas de dívida mais caras do país." },
+            "rotativo-cartao": { category: "CRÉDITO", term: "ROTATIVO DO CARTÃO", meaning: "Modalidade de crédito acionada quando você paga só uma parte da fatura do cartão.", example: "Se sua fatura é R$ 1.000 e você paga só R$ 300, o resto entra no rotativo com juros altíssimos.", why: "Está entre os juros mais caros do mercado brasileiro, podendo passar de 400% ao ano." },
+            "cheque-especial": { category: "CRÉDITO", term: "CHEQUE ESPECIAL", meaning: "Limite extra que o banco libera na sua conta corrente para quando o saldo fica negativo.", example: "Se sua conta zera e você gasta mais R$ 200, esse valor sai do cheque especial, com juros diários.", why: "É outra linha de crédito com juros muito altos, pensada para uso emergencial e curto." },
+            score: { category: "CRÉDITO", term: "SCORE DE CRÉDITO", meaning: "Nota que avalia o quanto uma pessoa é considerada 'confiável' para pagar dívidas, baseada no histórico financeiro.", example: "Score alto pode conseguir juros menores num financiamento do que score baixo.", why: "Bancos usam essa nota pra decidir se emprestam dinheiro e a que taxa de juros." },
+            "tesouro-direto": { category: "INVESTIMENTOS", term: "TESOURO DIRETO", meaning: "Programa do governo que permite qualquer pessoa emprestar dinheiro para o Tesouro Nacional e receber de volta com juros.", example: "Comprar Tesouro Selic é, na prática, emprestar dinheiro pro governo brasileiro.", why: "É considerado um dos investimentos mais seguros do país, porque tem garantia do governo." },
+            cdb: { category: "INVESTIMENTOS", term: "CDB", meaning: "Certificado de Depósito Bancário — você empresta dinheiro para um banco e recebe de volta com juros.", example: "Um CDB de 100% do CDI rende parecido com o Tesouro Selic, mas depende da saúde do banco.", why: "É protegido pelo FGC até um certo limite, o que dá uma segurança parecida com a poupança." },
+            fgts: { category: "TRABALHO", term: "FGTS", meaning: "Fundo de Garantia do Tempo de Serviço — dinheiro que o empregador deposita mensalmente numa conta em nome do trabalhador.", example: "Se você é demitido sem justa causa, pode sacar o saldo do FGTS.", why: "Funciona como uma poupança forçada e uma proteção em caso de desemprego." },
+            "imposto-de-renda": { category: "IMPOSTOS", term: "IMPOSTO DE RENDA (IR)", meaning: "Tributo cobrado sobre o que você ganha — salário, aluguel, investimento, entre outros.", example: "Quem ganha mais paga uma alíquota maior, seguindo uma tabela progressiva.", why: "É uma das principais fontes de arrecadação do governo federal." },
+            iof: { category: "IMPOSTOS", term: "IOF", meaning: "Imposto sobre Operações Financeiras, cobrado em operações de crédito, câmbio, seguro e investimentos.", example: "Ao comprar dólar pra uma viagem, uma parte do valor vai embora em IOF.", why: "O governo usa o IOF também como ferramenta rápida de política econômica, mudando a alíquota conforme a necessidade." },
+            "split-payment": { category: "IMPOSTOS", term: "SPLIT PAYMENT", meaning: "Mecanismo da nova Reforma Tributária que separa automaticamente o valor do imposto no momento do pagamento eletrônico.", example: "Ao pagar no cartão ou Pix, uma parte do valor pode ir direto pro governo, sem passar pela empresa.", why: "Tenta reduzir a sonegação de impostos, já que o dinheiro do tributo nunca chega a ficar com quem vendeu." },
+            "balanca-comercial": { category: "COMÉRCIO EXTERIOR", term: "BALANÇA COMERCIAL", meaning: "Diferença entre tudo que o Brasil vende para fora (exportação) e tudo que compra de fora (importação).", example: "Se o Brasil exportou US$ 100 bi e importou US$ 60 bi, o saldo é superávit de US$ 40 bi.", why: "Superávit costuma ajudar a segurar o câmbio, trazendo mais dólares para o país." },
+            "risco-pais": { category: "MERCADO", term: "RISCO-PAÍS", meaning: "Medida de quão arriscado os investidores internacionais consideram emprestar dinheiro para um país.", example: "Quanto maior o risco-país, mais caro fica para o governo e as empresas brasileiras tomarem empréstimo lá fora.", why: "Reflete a confiança (ou desconfiança) do mundo na economia e nas contas públicas do Brasil." },
+            pib: { category: "MACROECONOMIA", term: "PIB", meaning: "Produto Interno Bruto — soma de tudo que um país produziu em bens e serviços em um período.", example: "Se o PIB cresce 2% no ano, significa que a economia como um todo produziu 2% a mais.", why: "É o principal termômetro usado para saber se a economia de um país está crescendo ou encolhendo." },
+            deflacao: { category: "INFLAÇÃO", term: "DEFLAÇÃO", meaning: "Quando os preços em geral caem, em vez de subir — o oposto da inflação.", example: "Se a gasolina, a carne e a energia ficam mais baratas no mês, o índice de preços pode registrar deflação.", why: "Parece bom à primeira vista, mas deflação persistente pode ser sinal de economia fraca." },
+            superavit: { category: "CONTAS PÚBLICAS", term: "SUPERÁVIT", meaning: "Quando as receitas (o que entra) são maiores que as despesas (o que sai), seja no governo ou no comércio exterior.", example: "Superávit fiscal significa que o governo arrecadou mais do que gastou naquele período.", why: "É visto como sinal de saúde financeira, seja das contas públicas ou da balança comercial." },
+            deficit: { category: "CONTAS PÚBLICAS", term: "DÉFICIT", meaning: "O oposto do superávit: quando as despesas são maiores que as receitas.", example: "Déficit fiscal significa que o governo gastou mais do que arrecadou, precisando se financiar com dívida.", why: "Déficits persistentes tendem a aumentar a dívida pública ao longo do tempo." }
+        };
+
+        // ===================================================================
+        // CHAVE DO GEMINI — pegue grátis (sem cartão) em aistudio.google.com
+        // Cole sua chave aqui embaixo, no lugar de "COLOQUE_SUA_CHAVE_AQUI".
+        // ATENÇÃO: como isso roda no navegador de quem visita o site, essa
+        // chave fica visível pra qualquer pessoa que "ver código fonte" da
+        // página. Como é cota GRÁTIS, o pior que pode acontecer é a cota do
+        // dia esgotar (a busca por IA para de funcionar até o dia seguinte),
+        // sem risco de cobrança.
+        // ===================================================================
+        // Guardam o histórico vindo do dados.json (quando o robô já rodou)
+        // e as instâncias dos gráficos, pra poder redesenhar sem quebrar.
+        let HISTORICO_SELIC_DINAMICO = null;
+        let HISTORICO_IPCA_DINAMICO = null;
+        let chartSelicInstance = null;
+        let chartIpcaInstance = null;
+
+        const GEMINI_API_KEY = "COLOQUE_SUA_CHAVE_AQUI";
+        const GEMINI_MODELO_GLOSSARIO = "gemini-2.5-flash";
+        const cacheTermosIA = {}; // evita gastar cota buscando o mesmo termo 2x na sessão
+
+        async function buscarTermoComIA(termo) {
+            if (cacheTermosIA[termo]) return cacheTermosIA[termo];
+            if (!GEMINI_API_KEY || GEMINI_API_KEY === "COLOQUE_SUA_CHAVE_AQUI") return { semChave: true };
+
+            const prompt = `Explique o termo financeiro/econômico "${termo}" para uma pessoa que está aprendendo sobre economia agora, no Brasil.
+Responda SOMENTE com um objeto JSON válido, sem texto antes ou depois, sem crases, neste formato exato:
+{"category": "categoria em poucas palavras, maiúsculas", "term": "${termo.toUpperCase()}", "meaning": "explicação simples em 1 ou 2 frases", "example": "um exemplo prático do dia a dia", "why": "por que isso importa, em 1 frase"}
+Se "${termo}" não for um termo financeiro, econômico ou de investimentos real, responda apenas {"error": true}.`;
+
+            try {
+                const resposta = await fetch(
+                    `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODELO_GLOSSARIO}:generateContent?key=${GEMINI_API_KEY}`,
+                    {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] })
+                    }
+                );
+                if (!resposta.ok) throw new Error('Gemini respondeu ' + resposta.status);
+                const dados = await resposta.json();
+                const texto = dados.candidates[0].content.parts[0].text;
+                const textoLimpo = texto.replace(/```json|```/g, '').trim();
+                const objeto = JSON.parse(textoLimpo);
+                if (objeto.error) return null;
+                cacheTermosIA[termo] = objeto;
+                return objeto;
+            } catch (erro) {
+                console.log('Busca por IA falhou:', erro);
+                return undefined; // undefined = falha técnica, diferente de "termo não existe" (null)
+            }
+        }
+
+        function renderGlossaryGrid(filter = "") {
+            const grid = document.getElementById('glossary-grid');
+            if (!grid) return;
+            const filtered = Object.keys(GlossaryData).filter(k => {
+                const item = GlossaryData[k];
+                return `${item.term} ${item.meaning} ${item.category}`.toLowerCase().includes(filter.toLowerCase());
+            });
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-2 p-4 bg-white border-gum text-center font-mono text-xs">Nenhum termo encontrado para "${filter}".</div>`;
+                return;
+            }
+            grid.innerHTML = filtered.map(k => {
+                const item = GlossaryData[k];
+                return `<div class="bg-white border-gum p-3 space-y-1 cursor-pointer hover:bg-gum-yellow transition-all" onclick="openGlossaryTerm('${k}')">
+                    <span class="font-mono text-[9px] font-bold text-neutral-600">${item.category}</span>
+                    <h4 class="font-headline text-sm uppercase">${item.term}</h4>
+                    <p class="font-sans text-xs text-neutral-700 line-clamp-2">${item.meaning}</p>
+                </div>`;
+            }).join('');
+        }
+
+        async function filterGlossary() {
+            const termo = document.getElementById('glossary-search').value.trim();
+            renderGlossaryGrid(termo);
+            if (termo.length < 2) return;
+
+            const jaTemLocal = Object.keys(GlossaryData).some(k => {
+                const item = GlossaryData[k];
+                return `${item.term} ${item.meaning} ${item.category}`.toLowerCase().includes(termo.toLowerCase());
+            });
+            if (jaTemLocal) return; // já apareceu na lista fixa, não precisa de IA
+
+            const grid = document.getElementById('glossary-grid');
+            grid.innerHTML = `<div class="col-span-2 p-4 bg-white border-gum text-center font-mono text-xs">Buscando "${termo}" com IA...</div>`;
+
+            const resultado = await buscarTermoComIA(termo);
+
+            if (resultado && resultado.semChave) {
+                grid.innerHTML = `<div class="col-span-2 p-4 bg-white border-gum text-center font-mono text-xs">Termo "${termo}" não está na lista fixa, e a busca por IA ainda não foi configurada (falta colar a chave do Gemini no código).</div>`;
+            } else if (resultado === undefined) {
+                grid.innerHTML = `<div class="col-span-2 p-4 bg-white border-gum text-center font-mono text-xs">A busca por IA falhou agora. Tente de novo em instantes.</div>`;
+            } else if (resultado === null) {
+                grid.innerHTML = `<div class="col-span-2 p-4 bg-white border-gum text-center font-mono text-xs">Não encontrei um termo financeiro pra "${termo}". Tente outra palavra.</div>`;
+            } else {
+                const chaveTemp = 'ia-' + termo.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+                GlossaryData[chaveTemp] = resultado;
+                grid.innerHTML = `<div class="bg-white border-gum p-3 space-y-1 cursor-pointer hover:bg-gum-yellow transition-all col-span-2" onclick="openGlossaryTerm('${chaveTemp}')">
+                    <span class="font-mono text-[9px] font-bold text-neutral-600">${resultado.category} · EXPLICADO POR IA</span>
+                    <h4 class="font-headline text-sm uppercase">${resultado.term}</h4>
+                    <p class="font-sans text-xs text-neutral-700">${resultado.meaning}</p>
+                </div>`;
+            }
+        }
+
+        function openGlossaryTerm(key) {
+            const item = GlossaryData[key];
+            if (!item) return;
+            document.getElementById('modal-term-category').innerText = item.category;
+            document.getElementById('modal-term-title').innerText = item.term;
+            document.getElementById('modal-term-meaning').innerText = item.meaning;
+            document.getElementById('modal-term-example').innerText = item.example;
+            document.getElementById('modal-term-why').innerText = item.why;
+            document.getElementById('term-modal').classList.remove('hidden');
+        }
+        function closeTermModal() { document.getElementById('term-modal').classList.add('hidden'); }
+        function toggleMobileMenu() { document.getElementById('mobile-menu')?.classList.toggle('hidden'); }
+
+        const BolsoData = {
+            cartao: { title: "ROTATIVO E JUROS DO CARTÃO", status: "Impacto Observado", text: "Com a Selic em dois dígitos, o rotativo do cartão pode superar 400% ao ano. Quem não quita a fatura sofre juros compostos altíssimos.", news: "O Copom manteve a Selic em 13,75% ao ano em novembro e volta a decidir nos dias 8 e 9 de dezembro. Sem corte, o crédito não fica mais barato por enquanto, e o rotativo segue caríssimo.", tip: "Se tem fatura em aberto, priorize quitar antes de qualquer outra coisa: o rotativo quase não sente mudanças na Selic." },
+            financiamento: { title: "FINANCIAMENTO DE VEÍCULOS E IMÓVEIS", status: "Custo Efetivo Total", text: "O CET dos financiamentos acompanha os juros de longo prazo, exigindo entradas maiores para aprovação.", news: "Com a Selic parada em 13,75% e o dólar perto de R$ 5,70, o custo do crédito não deve cair no curto prazo. O PIB do terceiro trimestre caiu 0,4%, e os juros altos estão entre os fatores citados.", tip: "Se está pesquisando financiamento, compare o custo efetivo total em mais de um banco e faça a conta da parcela completa antes de fechar contrato." },
+            supermercado: { title: "CESTA BÁSICA E ALIMENTAÇÃO", status: "Poder de Compra", text: "A inflação de alimentos pressiona o orçamento familiar.", news: "Em outubro, o IPCA foi de 0,14%, mas a alimentação acumula alta de 5,73% em 12 meses, acima da inflação geral de 4,63%.", tip: "Compare preços e marcas e planeje as compras do mês: a comida segue subindo mais que a média da inflação." },
+            investimentos: { title: "RENDA FIXA PÓS-FIXADA (CDI / SELIC)", status: "Preservação Patrimonial", text: "Aplicações conservadoras entregam ganho real acima da inflação com liquidez imediata.", news: "Com a Selic mantida em 13,75% ao ano, Tesouro Selic e CDBs que pagam 100% do CDI continuam rendendo bem acima da inflação de 4,63% em 12 meses. A decisão do Copom na quarta-feira (9) pode mudar essa conta.", tip: "Antes de aplicar, compare o que cada banco paga em relação ao CDI e veja se há cobrança de taxas. Para a reserva de emergência, priorize liquidez diária." }
+        };
+
+        function switchBolsoTab(key) {
+            const data = BolsoData[key];
+            if (!data) return;
+            document.querySelectorAll('.tab-bolso-btn').forEach(b => b.className = 'tab-bolso-btn px-4 py-2.5 bg-white hover:bg-neutral-100 border-gum shadow-gum-sm transition-colors font-mono text-xs font-bold');
+            const active = document.getElementById(`tab-btn-${key}`);
+            if (active) active.className = 'tab-bolso-btn px-4 py-2.5 bg-gum-black text-white border-gum shadow-gum-sm transition-colors font-mono text-xs font-bold';
+            document.getElementById('bolso-content-box').innerHTML = `
+                <div class="flex items-center justify-between font-mono font-bold text-xs border-b border-neutral-300 pb-2">
+                    <span class="text-neutral-900 uppercase font-black">${data.title}</span>
+                    <span class="bg-gum-bg px-2 py-0.5 border border-gum text-neutral-700">${data.status}</span>
+                </div>
+                <p class="text-neutral-800 leading-relaxed font-medium">${data.text}</p>
+                <div class="bg-gum-bg p-3 border-gum text-xs text-neutral-800"><strong class="font-mono block text-[11px] uppercase mb-1">Notícia de hoje relacionada:</strong>${data.news}</div>
+                <div class="bg-gum-yellow p-3 border-gum font-mono text-xs text-gum-black mt-2"><strong>${data.tip}</strong></div>`;
+        }
+
+        function runCalculator() {
+            const scenario = document.getElementById('calc-scenario').value;
+            const amount = parseFloat(document.getElementById('calc-amount').value) || 0;
+            const months = parseInt(document.getElementById('calc-months').value) || 12;
+            let finalVal = 0, diffVal = 0, explanation = "", isPositive = false;
+
+            if (scenario === 'cartao') {
+                finalVal = amount * Math.pow(1.14, months);
+                diffVal = finalVal - amount;
+                explanation = `No rotativo (~14% a.m.), R$ ${amount.toLocaleString('pt-BR')} vira R$ ${finalVal.toLocaleString('pt-BR',{minimumFractionDigits:2})} em ${months} meses.`;
+            } else if (scenario === 'investimento') {
+                finalVal = amount * Math.pow(1.0085, months);
+                diffVal = finalVal - amount;
+                isPositive = true;
+                explanation = `A 100% do CDI (aprox. Selic), rendimento bruto estimado de R$ ${diffVal.toLocaleString('pt-BR',{minimumFractionDigits:2})}.`;
+            } else if (scenario === 'carro') {
+                const i = 0.017;
+                const parcel = (amount * i) / (1 - Math.pow(1+i, -months));
+                finalVal = parcel * months;
+                diffVal = finalVal - amount;
+                explanation = `Parcela fixa (Tabela Price) de R$ ${parcel.toLocaleString('pt-BR',{minimumFractionDigits:2})}/mês. Juros totais: R$ ${diffVal.toLocaleString('pt-BR',{minimumFractionDigits:2})}.`;
+            } else if (scenario === 'imovel-sac') {
+                const i = 0.009;
+                const amort = amount / months;
+                let saldo = amount, totalJuros = 0;
+                for (let m = 0; m < months; m++) {
+                    const juros = saldo * i;
+                    totalJuros += juros;
+                    saldo -= amort;
+                }
+                finalVal = amount + totalJuros;
+                diffVal = totalJuros;
+                const primeiraParcela = amort + amount * i;
+                explanation = `Sistema SAC: amortização fixa de R$ ${amort.toLocaleString('pt-BR',{minimumFractionDigits:2})}/mês + juros decrescentes. 1ª parcela ≈ R$ ${primeiraParcela.toLocaleString('pt-BR',{minimumFractionDigits:2})}. Juros totais: R$ ${totalJuros.toLocaleString('pt-BR',{minimumFractionDigits:2})}.`;
+            } else if (scenario === 'aluguel') {
+                finalVal = amount * (1 + 0.0424 * (months/12));
+                diffVal = finalVal - amount;
+                explanation = `Reajuste estimado pelo IPCA (4,24% a.a.): acréscimo de R$ ${diffVal.toLocaleString('pt-BR',{minimumFractionDigits:2})}.`;
+            }
+
+            document.getElementById('calc-final-value').innerText = `R$ ${finalVal.toLocaleString('pt-BR',{minimumFractionDigits:2})}`;
+            const diffElem = document.getElementById('calc-diff-value');
+            if (isPositive) {
+                diffElem.innerText = `+ R$ ${diffVal.toLocaleString('pt-BR',{minimumFractionDigits:2})} (Rendimento)`;
+                diffElem.className = 'font-mono text-xs font-black text-emerald-700';
+            } else {
+                diffElem.innerText = `+ R$ ${diffVal.toLocaleString('pt-BR',{minimumFractionDigits:2})} (Custo em Juros)`;
+                diffElem.className = 'font-mono text-xs font-black text-red-600';
+            }
+            document.getElementById('calc-explanation').innerText = explanation;
+        }
+
+        // Assinatura em duas etapas: envia -> confirma
+        function handleSubscribe() {
+            const emailInput = document.getElementById('newsletter-email');
+            const feedback = document.getElementById('newsletter-feedback');
+            const email = emailInput.value.trim().toLowerCase();
+            if (!email || !email.includes('@')) {
+                feedback.innerText = "️ Digite um e-mail válido.";
+                feedback.className = "text-xs font-mono font-bold text-red-700 min-h-[18px]";
+                return;
+            }
+            feedback.innerText = `Enviando confirmação para ${email}...`;
+            feedback.className = "text-xs font-mono font-bold text-neutral-800 min-h-[18px]";
+            setTimeout(() => {
+                emailInput.value = "";
+                feedback.innerText = ` Inscrição confirmada! A partir de agora ${email} recebe as principais notícias por e-mail. (Ligar aqui seu provedor de e-mail / backend real de envio.)`;
+                feedback.className = "text-xs font-mono font-bold text-emerald-900 min-h-[18px]";
+            }, 1200);
+        }
+
+        function updateLiveClock() {
+            const now = new Date();
+            const pad = n => String(n).padStart(2,'0');
+            const timeBadge = document.getElementById('header-timestamp');
+            if (timeBadge) timeBadge.innerText = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+            const heroDate = document.getElementById('hero-live-date');
+            if (heroDate) {
+                const months = ['JANEIRO','FEVEREIRO','MARÇO','ABRIL','MAIO','JUNHO','JULHO','AGOSTO','SETEMBRO','OUTUBRO','NOVEMBRO','DEZEMBRO'];
+                heroDate.innerText = `${pad(now.getDate())} DE ${months[now.getMonth()]} DE ${now.getFullYear()}`;
+            }
+        }
+
+        // DADOS OFICIAIS REAIS — API pública do Banco Central (SGS)
+        // 1 = Dólar comercial/PTAX (fechamento) | 432 = Meta Selic | 13522 = IPCA acumulado 12 meses
+        async function fetchBcbSeries(code, quantidade = 1, tentativa = 1) {
+            const url = `https://api.bcb.gov.br/dados/serie/bcdata.sgs.${code}/dados/ultimos/${quantidade}?formato=json`;
+            try {
+                const res = await fetch(url);
+                if (!res.ok) throw new Error(`BCB respondeu ${res.status}`);
+                const data = await res.json();
+                return quantidade === 1 ? data[0] : data;
+            } catch (erro) {
+                if (tentativa < 3) {
+                    // Falha passageira do servidor: espera um pouco e tenta de novo (até 3x no total)
+                    await new Promise(r => setTimeout(r, 1500 * tentativa));
+                    return fetchBcbSeries(code, quantidade, tentativa + 1);
+                }
+                throw erro; // desistiu depois de 3 tentativas
+            }
+        }
+
+        // Cache local: guarda o último valor válido do dólar pra mostrar
+        // caso a API falhe, deixando claro que NÃO é a cotação atual.
+        function salvarCacheDolar(valor, data) {
+            try { localStorage.setItem('cache_dolar', JSON.stringify({ valor, data, salvoEm: Date.now() })); } catch (e) {}
+        }
+        function lerCacheDolar() {
+            try { return JSON.parse(localStorage.getItem('cache_dolar')); } catch (e) { return null; }
+        }
+
+        function atualizarStatusDolar(variacaoPct) {
+            const afetaTexto = document.getElementById('cambio-afeta-texto');
+            if (!afetaTexto) return;
+            const abs = Math.abs(variacaoPct);
+            let status;
+            if (abs < 0.15) { status = 'ESTÁVEL'; }
+            else if (variacaoPct > 0) { status = 'SUBIU'; }
+            else { status = 'CAIU'; }
+            if (status === 'SUBIU') {
+                afetaTexto.innerText = 'Com o dólar em alta, viagens internacionais e produtos importados podem ficar mais caros, dependendo do produto. Eletrônicos e componentes importados tendem a sentir mais essa pressão.';
+            } else if (status === 'CAIU') {
+                afetaTexto.innerText = 'Com o dólar em queda, viagens internacionais e produtos importados tendem a ficar relativamente mais baratos. Empresas que importam podem ter alguma redução de custo em reais.';
+            } else {
+                afetaTexto.innerText = 'Com o dólar estável, não há grande mudança hoje no preço de viagens ou produtos importados em relação ao pregão anterior.';
+            }
+        }
+
+        async function loadOfficialData() {
+            const agora = new Date();
+            try {
+                const pontos = await fetchBcbSeries(1, 2); // pega os 2 últimos valores pra calcular variação
+                const hoje = pontos[pontos.length - 1];
+                const anterior = pontos.length > 1 ? pontos[0] : null;
+                const valorHoje = parseFloat(hoje.valor);
+                const usdTxt = `R$ ${valorHoje.toFixed(3).replace('.', ',')}`;
+
+                document.getElementById('ticker-usd').innerText = usdTxt;
+                document.getElementById('ticker-usd-2').innerText = usdTxt;
+                const heroCoinEl = document.getElementById('hero-coin-usd');
+                if (heroCoinEl) heroCoinEl.innerText = usdTxt;
+                const bolsaCoinEl = document.getElementById('bolsa-coin-usd');
+                if (bolsaCoinEl) bolsaCoinEl.innerText = usdTxt;
+
+                if (anterior) {
+                    const valorAnterior = parseFloat(anterior.valor);
+                    const variacaoPct = ((valorHoje - valorAnterior) / valorAnterior) * 100;
+                    atualizarStatusDolar(variacaoPct);
+                }
+                salvarCacheDolar(usdTxt, hoje.data);
+            } catch (e) {
+                document.getElementById('ticker-usd').innerText = 'indisponível';
+                document.getElementById('ticker-usd-2').innerText = 'indisponível';
+                const bolsaCoinEl = document.getElementById('bolsa-coin-usd');
+                if (bolsaCoinEl) bolsaCoinEl.innerText = 'indisponível';
+            }
+            try {
+                const selic = await fetchBcbSeries(432);
+                const selicTxt = `${parseFloat(selic.valor).toLocaleString('pt-BR')}% a.a.`;
+                document.getElementById('ticker-selic').innerText = selicTxt;
+                document.getElementById('ticker-selic-2').innerText = selicTxt;
+            } catch (e) {
+                document.getElementById('ticker-selic').innerText = 'indisponível';
+                document.getElementById('ticker-selic-2').innerText = 'indisponível';
+            }
+            try {
+                const ipca = await fetchBcbSeries(13522);
+                const ipcaTxt = `${parseFloat(ipca.valor).toLocaleString('pt-BR')}%`;
+                document.getElementById('ticker-ipca').innerText = ipcaTxt;
+                document.getElementById('brasil-ipca-val').innerText = ipcaTxt;
+            } catch (e) {
+                document.getElementById('ticker-ipca').innerText = 'indisponível';
+                document.getElementById('brasil-ipca-val').innerText = 'indisponível';
+            }
+        }
+
+        // GRÁFICOS — estilo neubrutalista, sem gradiente, com fonte mono
+        Chart.defaults.font.family = "'JetBrains Mono', monospace";
+        Chart.defaults.color = '#000000';
+
+        // ===== GRÁFICOS — estilo Market Overview =====
+        if (typeof Chart !== 'undefined') {
+            Chart.defaults.font.family = "'JetBrains Mono', monospace";
+            Chart.defaults.color = '#111';
+        }
+        const fmtBR = (v, d = 2) => Number(v).toFixed(d).replace('.', ',');
+        const tagUltimo = {
+            id: 'tagUltimo',
+            afterDatasetsDraw(c, _a, o) {
+                if (!o || !o.fmt) return;
+                const m = c.getDatasetMeta(0); const pt = m.data[m.data.length - 1];
+                if (!pt) return;
+                const t = o.fmt(c.data.datasets[0].data[m.data.length - 1]);
+                const ctx = c.ctx; ctx.save();
+                ctx.font = '700 10px "JetBrains Mono", monospace';
+                const w = ctx.measureText(t).width + 16, a = c.chartArea;
+                const x = Math.max(a.left, Math.min(pt.x - w / 2, a.right - w));
+                const y = Math.max(2, pt.y - 34);
+                ctx.fillStyle = '#000'; ctx.fillRect(x + 3, y + 3, w, 20);
+                ctx.fillStyle = '#5B2EFF'; ctx.fillRect(x, y, w, 20);
+                ctx.strokeStyle = '#000'; ctx.lineWidth = 2; ctx.strokeRect(x, y, w, 20);
+                ctx.fillStyle = '#fff'; ctx.textBaseline = 'middle'; ctx.fillText(t, x + 8, y + 10);
+                ctx.restore();
+            }
+        };
+        function preencherStats(id, itens) {
+            const el = document.querySelector('.chart-stats[data-for="' + id + '"]');
+            if (!el) return;
+            el.style.gridTemplateColumns = 'repeat(' + itens.length + ', 1fr)';
+            el.innerHTML = itens.map(i => '<div><span class="k">' + i[0] + '</span><span class="v ' + (i[2] || '') + '">' + i[1] + '</span></div>').join('');
+        }
+        function graficoLinha(el, labels, dados, nome, titulo, sufixo) {
+            const ult = dados.length - 1;
+            const deltas = dados.map((v, i) => i === 0 ? 0 : Math.abs(v - dados[i - 1]));
+            const maxD = Math.max(...deltas) || 1;
+            return new Chart(el, {
+                type: 'line',
+                data: { labels: labels, datasets: [{
+                    type: 'line', order: 1,
+                    label: nome, data: dados,
+                    borderColor: '#5B2EFF', borderWidth: 3, tension: 0, fill: true,
+                    backgroundColor: (ctx) => {
+                        const a = ctx.chart.chartArea; if (!a) return 'rgba(91,46,255,.12)';
+                        const g = ctx.chart.ctx.createLinearGradient(0, a.top, 0, a.bottom);
+                        g.addColorStop(0, 'rgba(91,46,255,.22)'); g.addColorStop(1, 'rgba(91,46,255,0)'); return g;
+                    },
+                    pointBackgroundColor: dados.map((_, i) => i === ult ? '#E4FF1A' : '#FFFFFF'),
+                    pointBorderColor: dados.map((_, i) => i === ult ? '#000000' : '#5B2EFF'),
+                    pointBorderWidth: 2, pointRadius: dados.map((_, i) => i === ult ? 6 : 4), pointHoverRadius: 7
+                }, {
+                    type: 'bar', order: 2, yAxisID: 'yb',
+                    label: 'Variação no período (p.p.)', data: deltas,
+                    backgroundColor: 'rgba(91,46,255,.22)', borderWidth: 0, barPercentage: .45
+                }] },
+                plugins: [tagUltimo],
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    layout: { padding: { top: 26, right: 6 } },
+                    plugins: {
+                        legend: { display: false },
+                        tagUltimo: { fmt: v => fmtBR(v) + sufixo },
+                        title: { display: true, text: titulo, align: 'start', font: { size: 10, weight: 'bold' }, padding: { bottom: 4 } }
+                    },
+                    scales: {
+                        y: { ticks: { callback: v => fmtBR(v, 1) + sufixo, font: { size: 9 }, color: '#555' }, grid: { color: 'rgba(0,0,0,.08)' }, border: { display: false } },
+                        yb: { display: false, min: 0, max: maxD * 4 },
+                        x: { ticks: { font: { size: 9 }, color: '#555' }, grid: { color: 'rgba(0,0,0,.05)' }, border: { color: '#000' } }
+                    }
+                }
+            });
+        }
+        function statsLinha(id, dados, sufixo, unidadeVar, rotulo) {
+            const a = dados[0], b = dados[dados.length - 1], d = b - a;
+            const seta = d === 0 ? '' : (d < 0 ? '▼ ' : '▲ ');
+            const top = document.querySelector('.chart-top[data-for="' + id + '"]');
+            if (top) top.innerHTML = '<span class="lbl">' + rotulo + '</span><span class="big">' + fmtBR(b) + sufixo + '</span><span class="badge">' + seta + fmtBR(Math.abs(d)) + ' ' + unidadeVar + '</span><span class="sub">desde o primeiro ponto do gráfico · barras ao fundo: variação em cada período</span>';
+            const media = dados.reduce((s, v) => s + v, 0) / dados.length;
+            preencherStats(id, [
+                ['MÁXIMA', fmtBR(Math.max(...dados)) + sufixo],
+                ['MÍNIMA', fmtBR(Math.min(...dados)) + sufixo],
+                ['MÉDIA', fmtBR(media) + sufixo, 'roxo']
+            ]);
+        }
+
+        function renderSelicChart() {
+            const el = document.getElementById('chart-selic');
+            if (!el || typeof Chart === 'undefined') return;
+            if (chartSelicInstance) { chartSelicInstance.destroy(); }
+            let labels, dados, tituloGrafico;
+            if (HISTORICO_SELIC_DINAMICO && HISTORICO_SELIC_DINAMICO.length > 1) {
+                // Dado real vindo do robô (API do Banco Central), mais recente que o fixo.
+                labels = HISTORICO_SELIC_DINAMICO.map(p => p.data);
+                dados = HISTORICO_SELIC_DINAMICO.map(p => parseFloat(p.valor));
+                tituloGrafico = 'Trajetória da Selic (dado oficial mais recente)';
+            } else {
+                // Fallback: pontos fixos de referência (atualizados em 06/12/2026), usados até o robô rodar.
+                labels = ['Antes dos cortes', 'Corte 1', 'Corte 2', 'Corte 3', 'Corte 4', 'Corte 5 (16/09)', 'Manteve (04/11)'];
+                dados = [15.00, 14.75, 14.50, 14.25, 14.00, 13.75, 13.75];
+                tituloGrafico = 'Trajetória da Selic até a decisão de 04/11 (referência)';
+            }
+            chartSelicInstance = graficoLinha(el, labels, dados, 'Selic (% a.a.)', tituloGrafico, '%');
+            statsLinha('chart-selic', dados, '%', 'p.p.', 'SELIC META ATUAL');
+        }
+
+        function renderIpcaChart() {
+            const el = document.getElementById('chart-ipca');
+            if (!el || typeof Chart === 'undefined') return;
+            if (chartIpcaInstance) { chartIpcaInstance.destroy(); }
+            let labels, dados, tituloGrafico;
+            if (HISTORICO_IPCA_DINAMICO && HISTORICO_IPCA_DINAMICO.length > 1) {
+                labels = HISTORICO_IPCA_DINAMICO.map(p => p.data);
+                dados = HISTORICO_IPCA_DINAMICO.map(p => parseFloat(p.valor));
+                tituloGrafico = 'IPCA acumulado em 12 meses (dado oficial mais recente)';
+            } else {
+                labels = ['Mai/26', 'Jun/26', 'Jul/26', 'Ago/26', 'Set/26', 'Out/26'];
+                dados = [4.72, 4.64, 4.44, 4.22, 4.58, 4.63];
+                tituloGrafico = 'IPCA acumulado em 12 meses, mês a mês (referência)';
+            }
+            chartIpcaInstance = graficoLinha(el, labels, dados, 'IPCA acumulado 12 meses (%)', tituloGrafico, '%');
+            statsLinha('chart-ipca', dados, '%', 'p.p.', 'IPCA ACUMULADO EM 12 MESES');
+        }
+
+        function renderBalancaChart() {
+            const el = document.getElementById('chart-balanca');
+            if (!el || typeof Chart === 'undefined') return;
+            preencherStats('chart-balanca', [['ATÉ SET/2025', 'US$ ' + fmtBR(46.300) + ' bi'], ['ATÉ SET/2026', 'US$ ' + fmtBR(58.674) + ' bi', 'roxo']]);
+            new Chart(el, {
+                type: 'bar',
+                data: {
+                    labels: ['Jan-2ª sem/set 2025', 'Jan-2ª sem/set 2026'],
+                    datasets: [{
+                        label: 'Superávit acumulado (US$ bi)',
+                        data: [46.300, 58.674],
+                        backgroundColor: ['#D9CFFF', '#5B2EFF'],
+                        borderColor: '#000000',
+                        borderWidth: 2,
+                        borderRadius: 0
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { display: false }, title: { display: true, text: 'Superávit comercial: 2025 x 2026 (US$ bi)', font: { size: 10, weight: 'bold' } } },
+                    scales: {
+                        x: { ticks: { callback: v => 'US$ ' + v }, grid: { color: '#00000022' } },
+                        y: { ticks: { font: { size: 9 } }, grid: { display: false } }
+                    }
+                }
+            });
+        }
+
+        function renderAcoesChart() {
+            const el = document.getElementById('chart-acoes');
+            if (!el || typeof Chart === 'undefined') return;
+            const dados = [-4.27, -3.53, -2.21, 3.04];
+            const nomesAcoes = ['PETR3', 'PETR4', 'VALE3', 'BBAS3'];
+            const iMax = dados.indexOf(Math.max(...dados)), iMin = dados.indexOf(Math.min(...dados));
+            const sinal = v => (v > 0 ? '+' : '−') + fmtBR(Math.abs(v)) + '%';
+            preencherStats('chart-acoes', [['MAIOR ALTA', nomesAcoes[iMax] + ' ' + sinal(dados[iMax]), 'roxo'], ['MAIOR QUEDA', nomesAcoes[iMin] + ' ' + sinal(dados[iMin])]]);
+            new Chart(el, {
+                type: 'bar',
+                data: {
+                    labels: ['PETR3', 'PETR4', 'VALE3', 'BBAS3'],
+                    datasets: [{
+                        label: 'Variação no dia (%)',
+                        data: dados,
+                        backgroundColor: dados.map(v => v < 0 ? '#E5484D' : '#5B2EFF'),
+                        borderColor: '#000000',
+                        borderWidth: 2,
+                        borderRadius: 0
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        title: { display: true, text: 'Variação das principais ações no pregão', font: { size: 10, weight: 'bold' } },
+                        tooltip: {
+                            callbacks: {
+                                label: ctx => `${ctx.parsed.x > 0 ? '+' : ''}${ctx.parsed.x.toFixed(2)}% no dia`
+                            }
+                        }
+                    },
+                    scales: {
+                        x: { ticks: { callback: v => v + '%' }, grid: { color: '#00000022' } },
+                        y: { ticks: { font: { size: 10, weight: 'bold' } }, grid: { display: false } }
+                    }
+                }
+            });
+        }
+
+        // MANCHETE PRINCIPAL VARIÁVEL — sorteia entre notícias reais já
+        // publicadas no jornal, pra não ficar sempre a mesma matéria em
+        // destaque. Todas as opções aqui são reais e datadas (04 a 06/12/2026);
+        // ao atualizar as notícias do dia, atualize essa lista também.
+        const MANCHETES_PRINCIPAIS = [
+            {
+                titulo: "PIB cai 0,4% no 3º trimestre, primeira queda desde 2021",
+                resumo: "A economia brasileira recuou entre julho e setembro, puxada pelos serviços. No acumulado de 2026 até setembro, o PIB cresce 1,9%, segundo o IBGE.",
+                link: "#brasil", imagem: null, credito: ""
+            },
+            {
+                titulo: "Ibovespa cai pelo 4º dia seguido e dólar fecha a R$ 5,708",
+                resumo: "Na semana, a bolsa perdeu 3,56% e o dólar subiu 3,5%, em meio à indefinição sobre o novo ajuste fiscal do governo.",
+                link: "#bolsas", imagem: null, credito: ""
+            },
+            {
+                titulo: "Copom mantém a Selic em 13,75% e interrompe cortes",
+                resumo: "A decisão de novembro foi unânime. O comitê volta a se reunir nos dias 8 e 9 de dezembro, mesma semana da decisão de juros do Fed.",
+                link: "#noticias-economicas",
+                imagem: "https://upload.wikimedia.org/wikipedia/commons/8/87/Central_Bank_of_Brazil.jpg",
+                credito: "Foto: Wikimedia Commons"
+            },
+            {
+                titulo: "Mercado vê 100% de chance de alta de juros do Fed na quarta-feira",
+                resumo: "A taxa americana está entre 3,75% e 4% ao ano. A decisão sai na quarta-feira (9) e costuma mexer com o dólar e com a bolsa no Brasil.",
+                link: "#mundo",
+                imagem: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Marriner_S._Eccles_Federal_Reserve_Board_Building.jpg",
+                credito: "Foto: Wikimedia Commons (obra do governo dos EUA)"
+            },
+            {
+                titulo: "Trabuco defende metas fiscais e juros menores como futuro ministro da Fazenda",
+                resumo: "O governo prepara uma PEC com novas medidas de ajuste, mas o texto, esperado para sexta, passou a ser aguardado para segunda-feira (7).",
+                link: "#brasil", imagem: null, credito: ""
+            },
+            {
+                titulo: "Inflação de outubro é de 0,14%, mas em 12 meses chega a 4,63%",
+                resumo: "O resultado ficou acima do teto de 4,5% da meta. A alimentação acumula alta de 5,73% em 12 meses, segundo dados do IBGE.",
+                link: "#noticias-economicas", imagem: null, credito: ""
+            },
+        ];
+
+        function renderManchetePrincipal() {
+            const escolhida = MANCHETES_PRINCIPAIS[Math.floor(Math.random() * MANCHETES_PRINCIPAIS.length)];
+            const tituloEl = document.getElementById('manchete-titulo');
+            const resumoEl = document.getElementById('manchete-resumo');
+            const linkEl = document.getElementById('manchete-link');
+            const imagemEl = document.getElementById('manchete-imagem');
+            const creditoEl = document.getElementById('manchete-credito');
+            const wrapEl = document.getElementById('manchete-foto-wrap');
+            if (!tituloEl) return;
+
+            tituloEl.innerText = escolhida.titulo;
+            resumoEl.innerText = escolhida.resumo;
+            linkEl.href = escolhida.link;
+
+            if (escolhida.imagem) {
+                wrapEl.style.display = '';
+                imagemEl.src = escolhida.imagem;
+                imagemEl.alt = escolhida.titulo;
+                creditoEl.innerText = escolhida.credito;
+            } else {
+                wrapEl.style.display = 'none';
+            }
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderGlossaryGrid();
+            runCalculator();
+            switchBolsoTab('cartao');
+            updateLiveClock();
+            setInterval(updateLiveClock, 1000);
+            loadOfficialData();
+            setInterval(loadOfficialData, 5 * 60 * 1000); // reconsulta a cada 5 min
+            renderSelicChart();
+            renderIpcaChart();
+            renderBalancaChart();
+            renderAcoesChart();
+            renderManchetePrincipal();
+            carregarUltimasNoticiasDinamicas();
+            setInterval(carregarUltimasNoticiasDinamicas, 60 * 60 * 1000); // reconsulta a cada 1 hora
+        });
+
+        // ===================================================================
+        // ÚLTIMAS NOTÍCIAS DINÂMICAS — lê o dados.json que o robô do GitHub
+        // Actions (atualizar_dados.py) gera de hora em hora. Isso é o que
+        // faz o jornal ter notícias novas de verdade, sem edição manual.
+        // Se o arquivo não existir (ex: você ainda não rodou o robô, ou
+        // está testando o site sem ele), a seção fica escondida.
+        // ===================================================================
+        // Template usado por TODAS as editorias dinâmicas (hoje, brasil,
+        // mundo, mundo_brasil, geopolitica, bolsas) — evita repetir o
+        // mesmo HTML 6 vezes.
+        function templateCardDinamico(n) {
+            // Classe única por notícia, pra o onerror conseguir esconder só a imagem dela.
+            const classeFoto = 'foto-dyn-' + String(n.id || Math.random()).replace(/[^a-z0-9]/gi, '');
+            return `
+                <article class="bg-gum-bg border-gum p-5 space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="bg-gum-black text-white px-2 py-0.5 text-[10px] font-mono font-black">${(n.categoria || 'ECONOMIA').toUpperCase()}</span>
+                        <span class="text-[9px] font-mono text-neutral-500">GERADO AUTOMATICAMENTE</span>
+                    </div>
+                    <h3 class="font-headline text-lg uppercase leading-snug">${n.titulo || ''}</h3>
+                    ${n.subtitulo ? `<p class="text-xs font-sans font-bold text-neutral-600">${n.subtitulo}</p>` : ''}
+                    ${n.imagem_url ? `
+                    <div class="${classeFoto}">
+                        <div class="border-gum bg-gum-dark overflow-hidden" style="height:140px;">
+                            <img src="${n.imagem_url}" alt="${n.titulo || ''}" class="w-full h-full object-cover"
+                                 onerror="this.closest('.${classeFoto}').style.display='none';">
+                        </div>
+                        ${n.imagem_credito ? `<div class="text-[10px] font-mono text-neutral-500 mt-1">Foto: ${n.imagem_credito}</div>` : ''}
+                    </div>` : ''}
+                    <p class="text-xs sm:text-sm font-sans text-neutral-800 leading-relaxed">${n.texto || ''}</p>
+                    <div class="text-[11px] font-mono text-neutral-600 border-t border-neutral-300 pt-2">Fonte: ${n.fonte_nome || 'não informada'}${n.data_publicacao ? ' · ' + n.data_publicacao : ''}</div>
+                    ${n.fonte_url ? `<a href="${n.fonte_url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[11px] font-mono font-bold underline">Ler matéria original ↗</a>` : ''}
+                </article>`;
+        }
+
+        // Mapa: chave da editoria no dados.json -> id do container no HTML.
+        const CONTAINERS_POR_EDITORIA = {
+            hoje: 'ultimas-dinamicas-grid',
+            brasil: 'dinamico-brasil',
+            mundo: 'dinamico-mundo',
+            mundo_brasil: 'dinamico-mundo_brasil',
+            geopolitica: 'dinamico-geopolitica',
+            bolsas: 'dinamico-bolsas',
+            cambio: 'dinamico-cambio',
+            onu: 'dinamico-onu',
+        };
+
+        async function carregarUltimasNoticiasDinamicas() {
+            const secaoHoje = document.getElementById('ultimas-dinamicas');
+            const timestampEl = document.getElementById('ultimas-dinamicas-timestamp');
+
+            try {
+                const resposta = await fetch('./dados.json', { cache: 'no-store' });
+                if (!resposta.ok) throw new Error('dados.json não encontrado (' + resposta.status + ')');
+                const dados = await resposta.json();
+                const editorias = dados.editorias || {};
+
+                let textoAtualizacao = '';
+                if (dados.atualizado_em_utc) {
+                    const dt = new Date(dados.atualizado_em_utc);
+                    textoAtualizacao = 'Atualizado em: ' + dt.toLocaleDateString('pt-BR') + ' às ' + dt.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+                    if (timestampEl) timestampEl.innerText = textoAtualizacao;
+                }
+
+                // Renderiza cada editoria no container correspondente.
+                for (const [chave, idContainer] of Object.entries(CONTAINERS_POR_EDITORIA)) {
+                    const container = document.getElementById(idContainer);
+                    if (!container) continue;
+                    const lista = Array.isArray(editorias[chave]) ? editorias[chave] : [];
+                    if (lista.length === 0) { container.style.display = 'none'; continue; }
+                    container.innerHTML = lista.map(templateCardDinamico).join('');
+                    container.style.display = '';
+                }
+
+                // Em TODAS as editorias: se o robô mandou notícias novas, elas substituem as fixas (que ficam datadas).
+                for (const chave of Object.keys(CONTAINERS_POR_EDITORIA)) {
+                    const fixas = document.getElementById(chave + '-fixas');
+                    if (!fixas) continue;
+                    fixas.style.display = (Array.isArray(editorias[chave]) && editorias[chave].length > 0) ? 'none' : '';
+                }
+
+                // A seção "Últimas Notícias" (editoria "hoje") só aparece
+                // se realmente vier conteúdo pra ela.
+                const temHoje = Array.isArray(editorias.hoje) && editorias.hoje.length > 0;
+                if (secaoHoje) secaoHoje.style.display = temHoje ? '' : 'none';
+
+                // Histórico da Selic e do IPCA, se o robô tiver mandado —
+                // substitui os pontos fixos dos gráficos por dados reais.
+                if (dados.historico) {
+                    if (Array.isArray(dados.historico.selic) && dados.historico.selic.length > 0) {
+                        HISTORICO_SELIC_DINAMICO = dados.historico.selic;
+                        renderSelicChart();
+                    }
+                    if (Array.isArray(dados.historico.ipca) && dados.historico.ipca.length > 0) {
+                        HISTORICO_IPCA_DINAMICO = dados.historico.ipca;
+                        renderIpcaChart();
+                    }
+                }
+            } catch (erro) {
+                console.log('Editorias dinâmicas indisponíveis:', erro.message);
+                if (secaoHoje) secaoHoje.style.display = 'none';
+                for (const idContainer of Object.values(CONTAINERS_POR_EDITORIA)) {
+                    const container = document.getElementById(idContainer);
+                    if (container) container.style.display = 'none';
+                }
+            }
+        }
+    </script>
+
+<script>
+(function () {
+    var pares = [['ticker-usd','m-usd'],['ticker-selic','m-selic'],['ticker-ipca','m-ipca']];
+    function sync() { pares.forEach(function (p) { var a = document.getElementById(p[0]), b = document.getElementById(p[1]); if (a && b && b.textContent !== a.textContent) b.textContent = a.textContent; }); }
+    var mo = new MutationObserver(sync);
+    pares.forEach(function (p) { var a = document.getElementById(p[0]); if (a) mo.observe(a, { childList: true, characterData: true, subtree: true }); });
+    sync();
+    function titular() { document.querySelectorAll('article.border-gum').forEach(function (a) { if (a.dataset.title) return; var b = a.querySelector('span.bg-gum-black'); if (b) a.dataset.title = b.textContent.trim().slice(0, 28); }); }
+    titular();
+    new MutationObserver(titular).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+</body>
+</html>

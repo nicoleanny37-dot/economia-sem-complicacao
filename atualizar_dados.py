@@ -1,4 +1,3 @@
-
 import logging
 import os
 
@@ -8,7 +7,10 @@ from validador import validar_noticia, validar_materia
 from processador import processar_noticia
 from indicadores import coletar_indicadores
 from imagens import anexar_imagem
-from publicador import publicar
+try:
+    from publicador import publicar
+except ImportError:  # publicador.py foi renomeado para publicador_site.py
+    publicar = None
 from publicador_site import publicar_site
 from fontes import classificar_editoria, EDITORIAS_MAX
 
@@ -50,7 +52,8 @@ def main():
         contagem[editoria] = contagem.get(editoria, 0) + 1
 
     indicadores = coletar_indicadores()
-    publicar(processadas, indicadores)          # o seu formato (dados/noticias.json etc.)
+    if publicar:
+        publicar(processadas, indicadores)      # o seu formato (dados/noticias.json etc.)
     publicar_site(processadas, indicadores)     # o formato do index.html (dados.json)
     print(f"Atualização concluída: {len(processadas)} notícias. Por seção: {contagem}")
 

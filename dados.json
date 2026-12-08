@@ -1,14 +1,2455 @@
 {
-  "atualizado_em_utc": "2026-12-08T04:12:38Z",
+  "atualizado_em_utc": "2026-12-08T22:21:45Z",
   "editorias": {
-    "hoje": [],
+    "hoje": [
+      {
+        "id": "89caf85874b5",
+        "categoria": "BRASIL",
+        "titulo": "Brasil faz primeira oferta de títulos da dívida pública no mercado chinês",
+        "subtitulo": "O Tesouro Nacional iniciou a venda de títulos na China em moeda local. A operação pode captar até 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões.",
+        "texto": "O Tesouro Nacional anunciou a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação envolve os chamados Panda Bonds, que são papéis emitidos por instituições estrangeiras dentro da China e negociados na moeda local, o yuan. O valor total pode alcançar 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões, com prazos de pagamento de três e cinco anos.\n\nA operação começou a ser estruturada em junho de 2026, quando o governo brasileiro enviou a documentação inicial aos reguladores da China. Na avaliação de risco da agência local China Lianhe Credit Rating, o Brasil recebeu nota AAA com perspectiva estável. A ação segue uma linha de diversificação iniciada mais cedo no ano, após uma captação realizada no mercado europeu em abril.\n\nA medida cumpre metas do Plano Anual de Financiamento de 2026 do Tesouro Nacional. O objetivo é atrair novos investidores para os títulos brasileiros, variar as moedas em que o país capta recursos e criar uma referência formal para futuros negócios no mercado financeiro chinês.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+        "data_publicacao": "2026-12-08T13:30:00",
+        "glossario": [
+          {
+            "term": "Panda Bonds",
+            "meaning": "Títulos da dívida emitidos por governos ou empresas de fora da China dentro do mercado chinês e denominados na moeda do país."
+          },
+          {
+            "term": "Bookbuilding",
+            "meaning": "Processo em que os bancos consultam os investidores interessados para medir a procura e definir a taxa de juros e o preço final dos títulos."
+          }
+        ]
+      },
+      {
+        "id": "3bbc87fe360f",
+        "categoria": "BRASIL",
+        "titulo": "Brasil supera média latino-americana na contratação de jovens sem experiência profissional",
+        "subtitulo": "No Brasil, 27% das empresas dão vagas a iniciantes sem experiência prévia, superando a média regional de 17,9%, segundo pesquisa da Junior Achievement e ManpowerGroup.",
+        "texto": "No Brasil, 27% das empresas oferecem postos de trabalho para jovens sem experiência, taxa que supera a média de 17,9% registrada na América Latina. Os dados constam na pesquisa Jovens Talentos e Empresas 2026, realizada pela Junior Achievement Americas em parceria com o ManpowerGroup. O estudo também apontou que 79,7% das vagas abertas no país são para empregos estruturados ou permanentes, ante 71,6% na média regional.\n\nO levantamento consultou 7.465 jovens e 641 empregadores na América Latina e Caribe, incluindo 624 jovens e 74 empresas brasileiras. Em 2025, o desemprego entre pessoas de 15 a 24 anos no Brasil foi de 14%, taxa intermediária na comparação com a média de 12% da região. Atualmente, 69,7% dos jovens brasileiros participantes afirmam procurar oportunidades profissionais e 20,7% tentam ingressar no primeiro emprego.\n\nSegundo a pesquisa, as companhias mostram maior disposição para concluir o treinamento desses trabalhadores dentro do negócio e aproveitá-los em setores como atendimento e inovação. O cenário reflete um ambiente dinâmico: 85% das empresas ouvidas no país fizeram contratações recentes e 73% pretendem abrir novos postos de trabalho em breve.",
+        "afeta": "Jovens em início de carreira contam com maior abertura no mercado nacional, já que 52,6% das empresas consultadas admitem candidatos de 18 a 21 anos sem exigir experiência prévia. Para as empresas: As empresas buscam suprir a falta de mão de obra qualificada investindo na formação interna e valorizam profissionais com facilidade de aprendizado e adaptação.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+        "data_publicacao": "2026-12-08T12:36:00",
+        "glossario": [
+          {
+            "term": "soft skills",
+            "meaning": "Habilidades pessoais e comportamentais, como facilidade para trabalhar em equipe e se comunicar bem no trabalho."
+          },
+          {
+            "term": "emprego estruturado",
+            "meaning": "Posto de trabalho formal, permanente e organizado dentro das funções da empresa."
+          }
+        ]
+      },
+      {
+        "id": "c3b6df6bf626",
+        "categoria": "BRASIL",
+        "titulo": "Governo cria linhas de crédito com juros menores para renegociar dívidas no campo",
+        "subtitulo": "Produtores rurais e cooperativas que perderam renda por eventos climáticos extremos ou queda de preços poderão renegociar dívidas com taxas entre 5% e 12% ao ano.",
+        "texto": "A Lei nº 15.577/2026 autorizou a contratação de novas linhas de crédito para produtores rurais e cooperativas agropecuárias renegociarem suas dívidas. A medida atende quem sofreu perdas de safra ou queda na renda, oferecendo juros que variam de 5% a 12% ao ano e prazos de pagamento de até dez anos.\n\nA regra busca diminuir os prejuízos causados por eventos climáticos extremos, como secas, enchentes, geadas e vendavais, além da desvalorização de produtos agrícolas. Para ter acesso, é preciso comprovar que houve perdas em pelo menos duas safras entre 2019 e 2025, com redução mínima de renda de 30% — ou de 25% nas regiões da Sudam, Sudene e Sudeco.\n\nA iniciativa dá fôlego financeiro a agricultores endividados sem impedi-los de tomar novos financiamentos nem colocá-los diretamente em listas de restrição ao crédito. Além disso, a lei autoriza a União a participar de um fundo garantidor para dar suporte a operações de quem foi prejudicado pelo clima.",
+        "afeta": "Agricultores familiares do Pronaf poderão financiar até R$ 400 mil ou R$ 500 mil com juros de 5% a 6% ao ano, ganhando até dois anos de carência para começar a quitar o principal da dívida. Para as empresas: Cooperativas e médios ou grandes produtores rurais terão limites de crédito de até R$ 8 milhões para reorganizar compromissos financeiros vencidos ou a vencer.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+        "data_publicacao": "2026-12-08T12:11:00",
+        "glossario": [
+          {
+            "term": "Amortização",
+            "meaning": "Pagamento gradual do valor original de uma dívida, sem contar os juros."
+          },
+          {
+            "term": "Carência",
+            "meaning": "Tempo de espera concedido antes de o devedor começar a pagar as parcelas principais do empréstimo."
+          },
+          {
+            "term": "CMN",
+            "meaning": "Conselho Monetário Nacional, órgão responsável por fixar diretrizes e normas para o sistema financeiro do país."
+          },
+          {
+            "term": "Fundo garantidor",
+            "meaning": "Reserva de recursos criada para cobrir eventuais calotes e facilitar a concessão de crédito pelos bancos."
+          }
+        ]
+      },
+      {
+        "id": "4d985bcad265",
+        "categoria": "MUNDO",
+        "titulo": "Brasil e Paraguai priorizam revisão financeira do acordo da Usina de Itaipu",
+        "subtitulo": "Lula e o presidente do Paraguai definiram como prioridade a conclusão do Anexo C de Itaipu, que fixa as regras de preços e o fornecimento de energia.",
+        "texto": "O presidente Luiz Inácio Lula da Silva e o presidente do Paraguai, Pedro Alliana, definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. Os líderes se reuniram em Montevidéu, durante a 69ª Cúpula do Mercosul, para avançar no documento que define a estrutura financeira da hidrelétrica e os critérios de cobrança pelo serviço elétrico.\n\nAssinado em 1973, o Tratado de Itaipu previa uma revisão dessas bases financeiras depois de 50 anos. A energia gerada é dividida meio a meio entre os dois países. Como os paraguaios não gastam toda a fatia de 50% a que têm direito, eles defendem o aumento da tarifa cobrada pelo excedente. Já o Brasil busca o caminho contrário, a fim de garantir energia mais em conta.\n\nO acordo é essencial para trazer previsibilidade sobre a oferta de eletricidade e definir o preço final do serviço. O debate tem peso relevante para a matriz energética nacional, visto que a usina de Itaipu responde por cerca de 8% de toda a energia gasta no Brasil.",
+        "afeta": "A definição do valor da tarifa pode afetar o bolso dos consumidores brasileiros, já que o objetivo do governo federal na negociação é garantir eletricidade mais barata.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+        "data_publicacao": "2026-12-04T18:16:00",
+        "glossario": [
+          {
+            "term": "Anexo C",
+            "meaning": "Parte do Tratado de Itaipu que estabelece as regras financeiras e a forma de cobrança pela eletricidade gerada pela usina."
+          },
+          {
+            "term": "Tarifa",
+            "meaning": "Valor fixado para pagar por um serviço público, como o fornecimento de energia elétrica."
+          }
+        ]
+      }
+    ],
     "brasil": [],
-    "mundo": [],
-    "mundo_brasil": [],
+    "mundo": [
+      {
+        "id": "89caf85874b5",
+        "categoria": "BRASIL",
+        "titulo": "Brasil faz primeira oferta de títulos da dívida pública no mercado chinês",
+        "subtitulo": "O Tesouro Nacional iniciou a venda de títulos na China em moeda local. A operação pode captar até 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões.",
+        "texto": "O Tesouro Nacional anunciou a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação envolve os chamados Panda Bonds, que são papéis emitidos por instituições estrangeiras dentro da China e negociados na moeda local, o yuan. O valor total pode alcançar 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões, com prazos de pagamento de três e cinco anos.\n\nA operação começou a ser estruturada em junho de 2026, quando o governo brasileiro enviou a documentação inicial aos reguladores da China. Na avaliação de risco da agência local China Lianhe Credit Rating, o Brasil recebeu nota AAA com perspectiva estável. A ação segue uma linha de diversificação iniciada mais cedo no ano, após uma captação realizada no mercado europeu em abril.\n\nA medida cumpre metas do Plano Anual de Financiamento de 2026 do Tesouro Nacional. O objetivo é atrair novos investidores para os títulos brasileiros, variar as moedas em que o país capta recursos e criar uma referência formal para futuros negócios no mercado financeiro chinês.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
+        "data_publicacao": "2026-12-08T13:30:00",
+        "glossario": [
+          {
+            "term": "Panda Bonds",
+            "meaning": "Títulos da dívida emitidos por governos ou empresas de fora da China dentro do mercado chinês e denominados na moeda do país."
+          },
+          {
+            "term": "Bookbuilding",
+            "meaning": "Processo em que os bancos consultam os investidores interessados para medir a procura e definir a taxa de juros e o preço final dos títulos."
+          }
+        ]
+      },
+      {
+        "id": "c3b6df6bf626",
+        "categoria": "BRASIL",
+        "titulo": "Governo cria linhas de crédito com juros menores para renegociar dívidas no campo",
+        "subtitulo": "Produtores rurais e cooperativas que perderam renda por eventos climáticos extremos ou queda de preços poderão renegociar dívidas com taxas entre 5% e 12% ao ano.",
+        "texto": "A Lei nº 15.577/2026 autorizou a contratação de novas linhas de crédito para produtores rurais e cooperativas agropecuárias renegociarem suas dívidas. A medida atende quem sofreu perdas de safra ou queda na renda, oferecendo juros que variam de 5% a 12% ao ano e prazos de pagamento de até dez anos.\n\nA regra busca diminuir os prejuízos causados por eventos climáticos extremos, como secas, enchentes, geadas e vendavais, além da desvalorização de produtos agrícolas. Para ter acesso, é preciso comprovar que houve perdas em pelo menos duas safras entre 2019 e 2025, com redução mínima de renda de 30% — ou de 25% nas regiões da Sudam, Sudene e Sudeco.\n\nA iniciativa dá fôlego financeiro a agricultores endividados sem impedi-los de tomar novos financiamentos nem colocá-los diretamente em listas de restrição ao crédito. Além disso, a lei autoriza a União a participar de um fundo garantidor para dar suporte a operações de quem foi prejudicado pelo clima.",
+        "afeta": "Agricultores familiares do Pronaf poderão financiar até R$ 400 mil ou R$ 500 mil com juros de 5% a 6% ao ano, ganhando até dois anos de carência para começar a quitar o principal da dívida. Para as empresas: Cooperativas e médios ou grandes produtores rurais terão limites de crédito de até R$ 8 milhões para reorganizar compromissos financeiros vencidos ou a vencer.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
+        "data_publicacao": "2026-12-08T12:11:00",
+        "glossario": [
+          {
+            "term": "Amortização",
+            "meaning": "Pagamento gradual do valor original de uma dívida, sem contar os juros."
+          },
+          {
+            "term": "Carência",
+            "meaning": "Tempo de espera concedido antes de o devedor começar a pagar as parcelas principais do empréstimo."
+          },
+          {
+            "term": "CMN",
+            "meaning": "Conselho Monetário Nacional, órgão responsável por fixar diretrizes e normas para o sistema financeiro do país."
+          },
+          {
+            "term": "Fundo garantidor",
+            "meaning": "Reserva de recursos criada para cobrir eventuais calotes e facilitar a concessão de crédito pelos bancos."
+          }
+        ]
+      },
+      {
+        "id": "edddc6620451",
+        "categoria": "MUNDO",
+        "titulo": "Lula viaja ao Uruguai para a 69ª Cúpula do Mercosul e debate acordo com a União Europeia",
+        "subtitulo": "O presidente Lula participa da 69ª Cúpula do Mercosul, em Montevidéu. O evento marca a troca da presidência do bloco e ajustes no acordo comercial com a União Europeia.",
+        "texto": "O presidente Luiz Inácio Lula da Silva viaja nesta quinta-feira (3) para Montevidéu, no Uruguai, a fim de participar da 69ª Cúpula de Chefes de Estado do Mercosul. O evento reúne líderes dos cinco países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia.\n\nA cúpula formaliza a passagem da liderança do bloco do Uruguai para a Argentina. O encontro acontece em um momento de relações diplomáticas rebaixadas entre Brasil e Argentina, além da recente posse do novo presidente paraguaio, Pedro Alliana.\n\nA reunião serve para o bloco ajustar a execução do acordo comercial com a União Europeia, que já entrou em vigor. O governo brasileiro também usará o fórum para apresentar seus planos de integração regional.",
+        "afeta": "Para as empresas: O bloco busca coordenar a aplicação do acordo comercial com a União Europeia, tema que já foi debatido em fórum empresarial no Uruguai.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
+        "data_publicacao": "2026-12-03T18:26:00",
+        "glossario": [
+          {
+            "term": "Mercosul",
+            "meaning": "Bloco de integração econômica e política formado por países da América do Sul para facilitar o comércio regional."
+          },
+          {
+            "term": "Cúpula de Chefes de Estado",
+            "meaning": "Encontro oficial de governantes para debater diretrizes e fechar acordos internacionais."
+          }
+        ]
+      }
+    ],
+    "mundo_brasil": [
+      {
+        "id": "4d985bcad265",
+        "categoria": "MUNDO",
+        "titulo": "Brasil e Paraguai priorizam revisão financeira do acordo da Usina de Itaipu",
+        "subtitulo": "Lula e o presidente do Paraguai definiram como prioridade a conclusão do Anexo C de Itaipu, que fixa as regras de preços e o fornecimento de energia.",
+        "texto": "O presidente Luiz Inácio Lula da Silva e o presidente do Paraguai, Pedro Alliana, definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. Os líderes se reuniram em Montevidéu, durante a 69ª Cúpula do Mercosul, para avançar no documento que define a estrutura financeira da hidrelétrica e os critérios de cobrança pelo serviço elétrico.\n\nAssinado em 1973, o Tratado de Itaipu previa uma revisão dessas bases financeiras depois de 50 anos. A energia gerada é dividida meio a meio entre os dois países. Como os paraguaios não gastam toda a fatia de 50% a que têm direito, eles defendem o aumento da tarifa cobrada pelo excedente. Já o Brasil busca o caminho contrário, a fim de garantir energia mais em conta.\n\nO acordo é essencial para trazer previsibilidade sobre a oferta de eletricidade e definir o preço final do serviço. O debate tem peso relevante para a matriz energética nacional, visto que a usina de Itaipu responde por cerca de 8% de toda a energia gasta no Brasil.",
+        "afeta": "A definição do valor da tarifa pode afetar o bolso dos consumidores brasileiros, já que o objetivo do governo federal na negociação é garantir eletricidade mais barata.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+        "data_publicacao": "2026-12-04T18:16:00",
+        "glossario": [
+          {
+            "term": "Anexo C",
+            "meaning": "Parte do Tratado de Itaipu que estabelece as regras financeiras e a forma de cobrança pela eletricidade gerada pela usina."
+          },
+          {
+            "term": "Tarifa",
+            "meaning": "Valor fixado para pagar por um serviço público, como o fornecimento de energia elétrica."
+          }
+        ]
+      }
+    ],
     "geopolitica": [],
-    "bolsas": [],
+    "bolsas": [
+      {
+        "id": "3bbc87fe360f",
+        "categoria": "BRASIL",
+        "titulo": "Brasil supera média latino-americana na contratação de jovens sem experiência profissional",
+        "subtitulo": "No Brasil, 27% das empresas dão vagas a iniciantes sem experiência prévia, superando a média regional de 17,9%, segundo pesquisa da Junior Achievement e ManpowerGroup.",
+        "texto": "No Brasil, 27% das empresas oferecem postos de trabalho para jovens sem experiência, taxa que supera a média de 17,9% registrada na América Latina. Os dados constam na pesquisa Jovens Talentos e Empresas 2026, realizada pela Junior Achievement Americas em parceria com o ManpowerGroup. O estudo também apontou que 79,7% das vagas abertas no país são para empregos estruturados ou permanentes, ante 71,6% na média regional.\n\nO levantamento consultou 7.465 jovens e 641 empregadores na América Latina e Caribe, incluindo 624 jovens e 74 empresas brasileiras. Em 2025, o desemprego entre pessoas de 15 a 24 anos no Brasil foi de 14%, taxa intermediária na comparação com a média de 12% da região. Atualmente, 69,7% dos jovens brasileiros participantes afirmam procurar oportunidades profissionais e 20,7% tentam ingressar no primeiro emprego.\n\nSegundo a pesquisa, as companhias mostram maior disposição para concluir o treinamento desses trabalhadores dentro do negócio e aproveitá-los em setores como atendimento e inovação. O cenário reflete um ambiente dinâmico: 85% das empresas ouvidas no país fizeram contratações recentes e 73% pretendem abrir novos postos de trabalho em breve.",
+        "afeta": "Jovens em início de carreira contam com maior abertura no mercado nacional, já que 52,6% das empresas consultadas admitem candidatos de 18 a 21 anos sem exigir experiência prévia. Para as empresas: As empresas buscam suprir a falta de mão de obra qualificada investindo na formação interna e valorizam profissionais com facilidade de aprendizado e adaptação.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
+        "data_publicacao": "2026-12-08T12:36:00",
+        "glossario": [
+          {
+            "term": "soft skills",
+            "meaning": "Habilidades pessoais e comportamentais, como facilidade para trabalhar em equipe e se comunicar bem no trabalho."
+          },
+          {
+            "term": "emprego estruturado",
+            "meaning": "Posto de trabalho formal, permanente e organizado dentro das funções da empresa."
+          }
+        ]
+      },
+      {
+        "id": "dceebcbd7032",
+        "categoria": "BRASIL",
+        "titulo": "Brasil registra 320 casos de passageiros indisciplinados em voos após aperto em regras",
+        "subtitulo": "O país somou 320 ocorrências entre setembro e novembro. Novas punições incluem multas de até R$ 17,5 mil e proibição de voar por até 12 meses.",
+        "texto": "O Brasil teve 320 registros de passageiros indisciplinados em voos entre setembro e novembro. Do total contabilizado, 48 casos foram classificados como graves e três como gravíssimos, segundo levantamento da Associação Brasileira das Empresas Aéreas (Abear) com dados da Agência Nacional de Aviação Civil (Anac).\n\nOs registros ocorreram no período de estreia de normas mais duras contra a má conduta a bordo. Pelas regras da Anac, infrações graves ou gravíssimas podem gerar multas de até R$ 17,5 mil, cancelamento da viagem e inclusão do infrator em uma lista nacional que proíbe o embarque por até 12 meses.\n\nO controle busca preservar a segurança dos voos e a ordem nas operações aéreas. Com as novas medidas, atitudes como agressões, ameaças à tripulação ou danos à aeronave deixam de ser tratadas apenas internamente e passam a restringir o acesso do infrator a todas as companhias de voos domésticos.",
+        "afeta": "Viajantes que cometerem infrações podem pagar multas de até R$ 17,5 mil e ficar impedidos de comprar passagens ou embarcar em voos nacionais regulares por até um ano. Para as empresas: As empresas aéreas precisam barrar a venda de passagens e o embarque de quem foi suspenso, sob pena de pagar multa de R$ 70 mil se deixarem de cumprir a punição obrigatória.",
+        "fonte_nome": "g1 Economia",
+        "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml",
+        "data_publicacao": "2026-12-08T17:46:37",
+        "glossario": [
+          {
+            "term": "Anac",
+            "meaning": "Agência Nacional de Aviação Civil, órgão federal que regula e fiscaliza as atividades de aviação civil no país."
+          },
+          {
+            "term": "Abear",
+            "meaning": "Associação Brasileira das Empresas Aéreas, entidade que reúne companhias de aviação do país."
+          },
+          {
+            "term": "No-fly list",
+            "meaning": "Lista oficial com os nomes de passageiros proibidos temporariamente de viajar em aeronaves comerciais."
+          }
+        ]
+      }
+    ],
     "cambio": [],
     "onu": []
   },
-  "historico": {}
+  "historico": {
+    "ipca": [
+      {
+        "data": "Dez/80",
+        "valor": "99.25"
+      },
+      {
+        "data": "Jan/81",
+        "valor": "99.67"
+      },
+      {
+        "data": "Fev/81",
+        "valor": "103.07"
+      },
+      {
+        "data": "Mar/81",
+        "valor": "101.03"
+      },
+      {
+        "data": "Abr/81",
+        "valor": "103.27"
+      },
+      {
+        "data": "Mai/81",
+        "valor": "103.00"
+      },
+      {
+        "data": "Jun/81",
+        "valor": "103.41"
+      },
+      {
+        "data": "Jul/81",
+        "valor": "104.78"
+      },
+      {
+        "data": "Ago/81",
+        "valor": "105.85"
+      },
+      {
+        "data": "Set/81",
+        "valor": "107.88"
+      },
+      {
+        "data": "Out/81",
+        "valor": "99.52"
+      },
+      {
+        "data": "Nov/81",
+        "valor": "96.89"
+      },
+      {
+        "data": "Dez/81",
+        "valor": "95.62"
+      },
+      {
+        "data": "Jan/82",
+        "valor": "95.86"
+      },
+      {
+        "data": "Fev/82",
+        "valor": "96.29"
+      },
+      {
+        "data": "Mar/82",
+        "valor": "97.68"
+      },
+      {
+        "data": "Abr/82",
+        "valor": "96.61"
+      },
+      {
+        "data": "Mai/82",
+        "valor": "98.65"
+      },
+      {
+        "data": "Jun/82",
+        "valor": "101.64"
+      },
+      {
+        "data": "Jul/82",
+        "valor": "101.84"
+      },
+      {
+        "data": "Ago/82",
+        "valor": "102.75"
+      },
+      {
+        "data": "Set/82",
+        "valor": "102.41"
+      },
+      {
+        "data": "Out/82",
+        "valor": "101.19"
+      },
+      {
+        "data": "Nov/82",
+        "valor": "101.22"
+      },
+      {
+        "data": "Dez/82",
+        "valor": "104.79"
+      },
+      {
+        "data": "Jan/83",
+        "valor": "108.00"
+      },
+      {
+        "data": "Fev/83",
+        "valor": "110.38"
+      },
+      {
+        "data": "Mar/83",
+        "valor": "113.63"
+      },
+      {
+        "data": "Abr/83",
+        "valor": "115.03"
+      },
+      {
+        "data": "Mai/83",
+        "valor": "114.67"
+      },
+      {
+        "data": "Jun/83",
+        "valor": "120.24"
+      },
+      {
+        "data": "Jul/83",
+        "valor": "127.94"
+      },
+      {
+        "data": "Ago/83",
+        "valor": "134.69"
+      },
+      {
+        "data": "Set/83",
+        "valor": "146.35"
+      },
+      {
+        "data": "Out/83",
+        "valor": "156.78"
+      },
+      {
+        "data": "Nov/83",
+        "valor": "161.90"
+      },
+      {
+        "data": "Dez/83",
+        "valor": "164.01"
+      },
+      {
+        "data": "Jan/84",
+        "valor": "166.51"
+      },
+      {
+        "data": "Fev/84",
+        "valor": "170.57"
+      },
+      {
+        "data": "Mar/84",
+        "valor": "174.59"
+      },
+      {
+        "data": "Abr/84",
+        "valor": "182.22"
+      },
+      {
+        "data": "Mai/84",
+        "valor": "189.03"
+      },
+      {
+        "data": "Jun/84",
+        "valor": "189.55"
+      },
+      {
+        "data": "Jul/84",
+        "valor": "188.62"
+      },
+      {
+        "data": "Ago/84",
+        "valor": "189.25"
+      },
+      {
+        "data": "Set/84",
+        "valor": "193.05"
+      },
+      {
+        "data": "Out/84",
+        "valor": "197.27"
+      },
+      {
+        "data": "Nov/84",
+        "valor": "205.97"
+      },
+      {
+        "data": "Dez/84",
+        "valor": "215.26"
+      },
+      {
+        "data": "Jan/85",
+        "valor": "221.27"
+      },
+      {
+        "data": "Fev/85",
+        "valor": "225.28"
+      },
+      {
+        "data": "Mar/85",
+        "valor": "228.93"
+      },
+      {
+        "data": "Abr/85",
+        "valor": "224.88"
+      },
+      {
+        "data": "Mai/85",
+        "valor": "219.36"
+      },
+      {
+        "data": "Jun/85",
+        "valor": "214.76"
+      },
+      {
+        "data": "Jul/85",
+        "valor": "216.44"
+      },
+      {
+        "data": "Ago/85",
+        "valor": "224.26"
+      },
+      {
+        "data": "Set/85",
+        "valor": "222.43"
+      },
+      {
+        "data": "Out/85",
+        "valor": "222.95"
+      },
+      {
+        "data": "Nov/85",
+        "valor": "233.02"
+      },
+      {
+        "data": "Dez/85",
+        "valor": "242.23"
+      },
+      {
+        "data": "Jan/86",
+        "valor": "250.23"
+      },
+      {
+        "data": "Fev/86",
+        "valor": "256.08"
+      },
+      {
+        "data": "Mar/86",
+        "valor": "238.65"
+      },
+      {
+        "data": "Abr/86",
+        "valor": "215.44"
+      },
+      {
+        "data": "Mai/86",
+        "valor": "198.38"
+      },
+      {
+        "data": "Jun/86",
+        "valor": "178.52"
+      },
+      {
+        "data": "Jul/86",
+        "valor": "156.80"
+      },
+      {
+        "data": "Ago/86",
+        "valor": "137.33"
+      },
+      {
+        "data": "Set/86",
+        "valor": "117.25"
+      },
+      {
+        "data": "Out/86",
+        "valor": "100.13"
+      },
+      {
+        "data": "Nov/86",
+        "valor": "85.17"
+      },
+      {
+        "data": "Dez/86",
+        "valor": "79.66"
+      },
+      {
+        "data": "Jan/87",
+        "valor": "77.84"
+      },
+      {
+        "data": "Fev/87",
+        "valor": "77.71"
+      },
+      {
+        "data": "Mar/87",
+        "valor": "97.39"
+      },
+      {
+        "data": "Abr/87",
+        "valor": "133.27"
+      },
+      {
+        "data": "Mai/87",
+        "valor": "179.40"
+      },
+      {
+        "data": "Jun/87",
+        "valor": "230.27"
+      },
+      {
+        "data": "Jul/87",
+        "valor": "254.63"
+      },
+      {
+        "data": "Ago/87",
+        "valor": "259.14"
+      },
+      {
+        "data": "Set/87",
+        "valor": "280.55"
+      },
+      {
+        "data": "Out/87",
+        "valor": "315.35"
+      },
+      {
+        "data": "Nov/87",
+        "valor": "353.27"
+      },
+      {
+        "data": "Dez/87",
+        "valor": "363.41"
+      },
+      {
+        "data": "Jan/88",
+        "valor": "386.67"
+      },
+      {
+        "data": "Fev/88",
+        "valor": "399.90"
+      },
+      {
+        "data": "Mar/88",
+        "valor": "405.18"
+      },
+      {
+        "data": "Abr/88",
+        "valor": "405.99"
+      },
+      {
+        "data": "Mai/88",
+        "valor": "389.19"
+      },
+      {
+        "data": "Jun/88",
+        "valor": "398.54"
+      },
+      {
+        "data": "Jul/88",
+        "valor": "456.52"
+      },
+      {
+        "data": "Ago/88",
+        "valor": "545.24"
+      },
+      {
+        "data": "Set/88",
+        "valor": "662.99"
+      },
+      {
+        "data": "Out/88",
+        "valor": "761.78"
+      },
+      {
+        "data": "Nov/88",
+        "valor": "858.09"
+      },
+      {
+        "data": "Dez/88",
+        "valor": "980.21"
+      },
+      {
+        "data": "Jan/89",
+        "valor": "1149.22"
+      },
+      {
+        "data": "Fev/89",
+        "valor": "1160.88"
+      },
+      {
+        "data": "Mar/89",
+        "valor": "1045.29"
+      },
+      {
+        "data": "Abr/89",
+        "valor": "940.07"
+      },
+      {
+        "data": "Mai/89",
+        "valor": "944.50"
+      },
+      {
+        "data": "Jun/89",
+        "valor": "1001.44"
+      },
+      {
+        "data": "Jul/89",
+        "valor": "1054.11"
+      },
+      {
+        "data": "Ago/89",
+        "valor": "1169.15"
+      },
+      {
+        "data": "Set/89",
+        "valor": "1269.82"
+      },
+      {
+        "data": "Out/89",
+        "valor": "1424.12"
+      },
+      {
+        "data": "Nov/89",
+        "valor": "1660.95"
+      },
+      {
+        "data": "Dez/89",
+        "valor": "1972.91"
+      },
+      {
+        "data": "Jan/90",
+        "valor": "2426.12"
+      },
+      {
+        "data": "Fev/90",
+        "valor": "3701.29"
+      },
+      {
+        "data": "Mar/90",
+        "valor": "6390.53"
+      },
+      {
+        "data": "Abr/90",
+        "valor": "6821.31"
+      },
+      {
+        "data": "Mai/90",
+        "valor": "6214.99"
+      },
+      {
+        "data": "Jun/90",
+        "valor": "5385.43"
+      },
+      {
+        "data": "Jul/90",
+        "valor": "4749.03"
+      },
+      {
+        "data": "Ago/90",
+        "valor": "3993.62"
+      },
+      {
+        "data": "Set/90",
+        "valor": "3304.71"
+      },
+      {
+        "data": "Out/90",
+        "valor": "2685.74"
+      },
+      {
+        "data": "Nov/90",
+        "valor": "2101.34"
+      },
+      {
+        "data": "Dez/90",
+        "valor": "1620.97"
+      },
+      {
+        "data": "Jan/91",
+        "valor": "1140.27"
+      },
+      {
+        "data": "Fev/91",
+        "valor": "752.02"
+      },
+      {
+        "data": "Mar/91",
+        "valor": "422.84"
+      },
+      {
+        "data": "Abr/91",
+        "valor": "375.18"
+      },
+      {
+        "data": "Mai/91",
+        "valor": "374.48"
+      },
+      {
+        "data": "Jun/91",
+        "valor": "372.10"
+      },
+      {
+        "data": "Jul/91",
+        "valor": "369.96"
+      },
+      {
+        "data": "Ago/91",
+        "valor": "381.41"
+      },
+      {
+        "data": "Set/91",
+        "valor": "386.55"
+      },
+      {
+        "data": "Out/91",
+        "valor": "411.52"
+      },
+      {
+        "data": "Nov/91",
+        "valor": "448.31"
+      },
+      {
+        "data": "Dez/91",
+        "valor": "472.70"
+      },
+      {
+        "data": "Jan/92",
+        "valor": "497.32"
+      },
+      {
+        "data": "Fev/92",
+        "valor": "515.13"
+      },
+      {
+        "data": "Mar/92",
+        "valor": "567.21"
+      },
+      {
+        "data": "Abr/92",
+        "valor": "662.16"
+      },
+      {
+        "data": "Mai/92",
+        "valor": "785.81"
+      },
+      {
+        "data": "Jun/92",
+        "valor": "857.68"
+      },
+      {
+        "data": "Jul/92",
+        "valor": "937.94"
+      },
+      {
+        "data": "Ago/92",
+        "valor": "996.37"
+      },
+      {
+        "data": "Set/92",
+        "valor": "1081.70"
+      },
+      {
+        "data": "Out/92",
+        "valor": "1130.94"
+      },
+      {
+        "data": "Nov/92",
+        "valor": "1104.20"
+      },
+      {
+        "data": "Dez/92",
+        "valor": "1119.10"
+      },
+      {
+        "data": "Jan/93",
+        "valor": "1161.79"
+      },
+      {
+        "data": "Fev/93",
+        "valor": "1168.49"
+      },
+      {
+        "data": "Mar/93",
+        "valor": "1229.71"
+      },
+      {
+        "data": "Abr/93",
+        "valor": "1316.42"
+      },
+      {
+        "data": "Mai/93",
+        "valor": "1348.52"
+      },
+      {
+        "data": "Jun/93",
+        "valor": "1467.33"
+      },
+      {
+        "data": "Jul/93",
+        "valor": "1581.70"
+      },
+      {
+        "data": "Ago/93",
+        "valor": "1730.67"
+      },
+      {
+        "data": "Set/93",
+        "valor": "1893.13"
+      },
+      {
+        "data": "Out/93",
+        "valor": "2031.27"
+      },
+      {
+        "data": "Nov/93",
+        "valor": "2258.68"
+      },
+      {
+        "data": "Dez/93",
+        "valor": "2477.15"
+      },
+      {
+        "data": "Jan/94",
+        "valor": "2693.84"
+      },
+      {
+        "data": "Fev/94",
+        "valor": "3035.71"
+      },
+      {
+        "data": "Mar/94",
+        "valor": "3417.39"
+      },
+      {
+        "data": "Abr/94",
+        "valor": "3828.49"
+      },
+      {
+        "data": "Mai/94",
+        "valor": "4331.19"
+      },
+      {
+        "data": "Jun/94",
+        "valor": "4922.60"
+      },
+      {
+        "data": "Jul/94",
+        "valor": "4005.08"
+      },
+      {
+        "data": "Ago/94",
+        "valor": "3044.89"
+      },
+      {
+        "data": "Set/94",
+        "valor": "2253.15"
+      },
+      {
+        "data": "Out/94",
+        "valor": "1703.17"
+      },
+      {
+        "data": "Nov/94",
+        "valor": "1267.54"
+      },
+      {
+        "data": "Dez/94",
+        "valor": "916.46"
+      },
+      {
+        "data": "Jan/95",
+        "valor": "631.54"
+      },
+      {
+        "data": "Fev/95",
+        "valor": "426.83"
+      },
+      {
+        "data": "Mar/95",
+        "valor": "274.78"
+      },
+      {
+        "data": "Abr/95",
+        "valor": "169.05"
+      },
+      {
+        "data": "Mai/95",
+        "valor": "91.79"
+      },
+      {
+        "data": "Jun/95",
+        "valor": "33.03"
+      },
+      {
+        "data": "Jul/95",
+        "valor": "27.45"
+      },
+      {
+        "data": "Ago/95",
+        "valor": "26.36"
+      },
+      {
+        "data": "Set/95",
+        "valor": "25.69"
+      },
+      {
+        "data": "Out/95",
+        "valor": "24.21"
+      },
+      {
+        "data": "Nov/95",
+        "valor": "22.59"
+      },
+      {
+        "data": "Dez/95",
+        "valor": "22.41"
+      },
+      {
+        "data": "Jan/96",
+        "valor": "21.97"
+      },
+      {
+        "data": "Fev/96",
+        "valor": "21.99"
+      },
+      {
+        "data": "Mar/96",
+        "valor": "20.55"
+      },
+      {
+        "data": "Abr/96",
+        "valor": "19.17"
+      },
+      {
+        "data": "Mai/96",
+        "valor": "17.49"
+      },
+      {
+        "data": "Jun/96",
+        "valor": "16.26"
+      },
+      {
+        "data": "Jul/96",
+        "valor": "14.84"
+      },
+      {
+        "data": "Ago/96",
+        "valor": "14.21"
+      },
+      {
+        "data": "Set/96",
+        "valor": "13.26"
+      },
+      {
+        "data": "Out/96",
+        "valor": "12.02"
+      },
+      {
+        "data": "Nov/96",
+        "valor": "10.75"
+      },
+      {
+        "data": "Dez/96",
+        "valor": "9.56"
+      },
+      {
+        "data": "Jan/97",
+        "valor": "9.39"
+      },
+      {
+        "data": "Fev/97",
+        "valor": "8.82"
+      },
+      {
+        "data": "Mar/97",
+        "valor": "8.99"
+      },
+      {
+        "data": "Abr/97",
+        "valor": "8.58"
+      },
+      {
+        "data": "Mai/97",
+        "valor": "7.71"
+      },
+      {
+        "data": "Jun/97",
+        "valor": "7.02"
+      },
+      {
+        "data": "Jul/97",
+        "valor": "6.08"
+      },
+      {
+        "data": "Ago/97",
+        "valor": "5.59"
+      },
+      {
+        "data": "Set/97",
+        "valor": "5.50"
+      },
+      {
+        "data": "Out/97",
+        "valor": "5.42"
+      },
+      {
+        "data": "Nov/97",
+        "valor": "5.27"
+      },
+      {
+        "data": "Dez/97",
+        "valor": "5.22"
+      },
+      {
+        "data": "Jan/98",
+        "valor": "4.73"
+      },
+      {
+        "data": "Fev/98",
+        "valor": "4.69"
+      },
+      {
+        "data": "Mar/98",
+        "valor": "4.52"
+      },
+      {
+        "data": "Abr/98",
+        "valor": "3.85"
+      },
+      {
+        "data": "Mai/98",
+        "valor": "3.95"
+      },
+      {
+        "data": "Jun/98",
+        "valor": "3.41"
+      },
+      {
+        "data": "Jul/98",
+        "valor": "3.06"
+      },
+      {
+        "data": "Ago/98",
+        "valor": "2.55"
+      },
+      {
+        "data": "Set/98",
+        "valor": "2.27"
+      },
+      {
+        "data": "Out/98",
+        "valor": "2.05"
+      },
+      {
+        "data": "Nov/98",
+        "valor": "1.76"
+      },
+      {
+        "data": "Dez/98",
+        "valor": "1.65"
+      },
+      {
+        "data": "Jan/99",
+        "valor": "1.65"
+      },
+      {
+        "data": "Fev/99",
+        "valor": "2.24"
+      },
+      {
+        "data": "Mar/99",
+        "valor": "3.02"
+      },
+      {
+        "data": "Abr/99",
+        "valor": "3.35"
+      },
+      {
+        "data": "Mai/99",
+        "valor": "3.14"
+      },
+      {
+        "data": "Jun/99",
+        "valor": "3.32"
+      },
+      {
+        "data": "Jul/99",
+        "valor": "4.57"
+      },
+      {
+        "data": "Ago/99",
+        "valor": "5.69"
+      },
+      {
+        "data": "Set/99",
+        "valor": "6.25"
+      },
+      {
+        "data": "Out/99",
+        "valor": "7.50"
+      },
+      {
+        "data": "Nov/99",
+        "valor": "8.65"
+      },
+      {
+        "data": "Dez/99",
+        "valor": "8.94"
+      },
+      {
+        "data": "Jan/00",
+        "valor": "8.85"
+      },
+      {
+        "data": "Fev/00",
+        "valor": "7.86"
+      },
+      {
+        "data": "Mar/00",
+        "valor": "6.92"
+      },
+      {
+        "data": "Abr/00",
+        "valor": "6.77"
+      },
+      {
+        "data": "Mai/00",
+        "valor": "6.47"
+      },
+      {
+        "data": "Jun/00",
+        "valor": "6.51"
+      },
+      {
+        "data": "Jul/00",
+        "valor": "7.06"
+      },
+      {
+        "data": "Ago/00",
+        "valor": "7.86"
+      },
+      {
+        "data": "Set/00",
+        "valor": "7.77"
+      },
+      {
+        "data": "Out/00",
+        "valor": "6.65"
+      },
+      {
+        "data": "Nov/00",
+        "valor": "5.99"
+      },
+      {
+        "data": "Dez/00",
+        "valor": "5.97"
+      },
+      {
+        "data": "Jan/01",
+        "valor": "5.92"
+      },
+      {
+        "data": "Fev/01",
+        "valor": "6.27"
+      },
+      {
+        "data": "Mar/01",
+        "valor": "6.44"
+      },
+      {
+        "data": "Abr/01",
+        "valor": "6.61"
+      },
+      {
+        "data": "Mai/01",
+        "valor": "7.04"
+      },
+      {
+        "data": "Jun/01",
+        "valor": "7.35"
+      },
+      {
+        "data": "Jul/01",
+        "valor": "7.05"
+      },
+      {
+        "data": "Ago/01",
+        "valor": "6.41"
+      },
+      {
+        "data": "Set/01",
+        "valor": "6.46"
+      },
+      {
+        "data": "Out/01",
+        "valor": "7.19"
+      },
+      {
+        "data": "Nov/01",
+        "valor": "7.61"
+      },
+      {
+        "data": "Dez/01",
+        "valor": "7.67"
+      },
+      {
+        "data": "Jan/02",
+        "valor": "7.62"
+      },
+      {
+        "data": "Fev/02",
+        "valor": "7.51"
+      },
+      {
+        "data": "Mar/02",
+        "valor": "7.75"
+      },
+      {
+        "data": "Abr/02",
+        "valor": "7.98"
+      },
+      {
+        "data": "Mai/02",
+        "valor": "7.77"
+      },
+      {
+        "data": "Jun/02",
+        "valor": "7.66"
+      },
+      {
+        "data": "Jul/02",
+        "valor": "7.51"
+      },
+      {
+        "data": "Ago/02",
+        "valor": "7.46"
+      },
+      {
+        "data": "Set/02",
+        "valor": "7.93"
+      },
+      {
+        "data": "Out/02",
+        "valor": "8.45"
+      },
+      {
+        "data": "Nov/02",
+        "valor": "10.93"
+      },
+      {
+        "data": "Dez/02",
+        "valor": "12.53"
+      },
+      {
+        "data": "Jan/03",
+        "valor": "14.47"
+      },
+      {
+        "data": "Fev/03",
+        "valor": "15.85"
+      },
+      {
+        "data": "Mar/03",
+        "valor": "16.57"
+      },
+      {
+        "data": "Abr/03",
+        "valor": "16.77"
+      },
+      {
+        "data": "Mai/03",
+        "valor": "17.24"
+      },
+      {
+        "data": "Jun/03",
+        "valor": "16.57"
+      },
+      {
+        "data": "Jul/03",
+        "valor": "15.43"
+      },
+      {
+        "data": "Ago/03",
+        "valor": "15.07"
+      },
+      {
+        "data": "Set/03",
+        "valor": "15.14"
+      },
+      {
+        "data": "Out/03",
+        "valor": "13.98"
+      },
+      {
+        "data": "Nov/03",
+        "valor": "11.02"
+      },
+      {
+        "data": "Dez/03",
+        "valor": "9.30"
+      },
+      {
+        "data": "Jan/04",
+        "valor": "7.71"
+      },
+      {
+        "data": "Fev/04",
+        "valor": "6.69"
+      },
+      {
+        "data": "Mar/04",
+        "valor": "5.89"
+      },
+      {
+        "data": "Abr/04",
+        "valor": "5.26"
+      },
+      {
+        "data": "Mai/04",
+        "valor": "5.15"
+      },
+      {
+        "data": "Jun/04",
+        "valor": "6.06"
+      },
+      {
+        "data": "Jul/04",
+        "valor": "6.81"
+      },
+      {
+        "data": "Ago/04",
+        "valor": "7.18"
+      },
+      {
+        "data": "Set/04",
+        "valor": "6.70"
+      },
+      {
+        "data": "Out/04",
+        "valor": "6.86"
+      },
+      {
+        "data": "Nov/04",
+        "valor": "7.24"
+      },
+      {
+        "data": "Dez/04",
+        "valor": "7.60"
+      },
+      {
+        "data": "Jan/05",
+        "valor": "7.41"
+      },
+      {
+        "data": "Fev/05",
+        "valor": "7.39"
+      },
+      {
+        "data": "Mar/05",
+        "valor": "7.54"
+      },
+      {
+        "data": "Abr/05",
+        "valor": "8.07"
+      },
+      {
+        "data": "Mai/05",
+        "valor": "8.05"
+      },
+      {
+        "data": "Jun/05",
+        "valor": "7.27"
+      },
+      {
+        "data": "Jul/05",
+        "valor": "6.57"
+      },
+      {
+        "data": "Ago/05",
+        "valor": "6.02"
+      },
+      {
+        "data": "Set/05",
+        "valor": "6.04"
+      },
+      {
+        "data": "Out/05",
+        "valor": "6.36"
+      },
+      {
+        "data": "Nov/05",
+        "valor": "6.22"
+      },
+      {
+        "data": "Dez/05",
+        "valor": "5.69"
+      },
+      {
+        "data": "Jan/06",
+        "valor": "5.70"
+      },
+      {
+        "data": "Fev/06",
+        "valor": "5.51"
+      },
+      {
+        "data": "Mar/06",
+        "valor": "5.32"
+      },
+      {
+        "data": "Abr/06",
+        "valor": "4.63"
+      },
+      {
+        "data": "Mai/06",
+        "valor": "4.23"
+      },
+      {
+        "data": "Jun/06",
+        "valor": "4.03"
+      },
+      {
+        "data": "Jul/06",
+        "valor": "3.97"
+      },
+      {
+        "data": "Ago/06",
+        "valor": "3.84"
+      },
+      {
+        "data": "Set/06",
+        "valor": "3.70"
+      },
+      {
+        "data": "Out/06",
+        "valor": "3.26"
+      },
+      {
+        "data": "Nov/06",
+        "valor": "3.02"
+      },
+      {
+        "data": "Dez/06",
+        "valor": "3.14"
+      },
+      {
+        "data": "Jan/07",
+        "valor": "2.99"
+      },
+      {
+        "data": "Fev/07",
+        "valor": "3.02"
+      },
+      {
+        "data": "Mar/07",
+        "valor": "2.96"
+      },
+      {
+        "data": "Abr/07",
+        "valor": "3.00"
+      },
+      {
+        "data": "Mai/07",
+        "valor": "3.18"
+      },
+      {
+        "data": "Jun/07",
+        "valor": "3.69"
+      },
+      {
+        "data": "Jul/07",
+        "valor": "3.74"
+      },
+      {
+        "data": "Ago/07",
+        "valor": "4.18"
+      },
+      {
+        "data": "Set/07",
+        "valor": "4.15"
+      },
+      {
+        "data": "Out/07",
+        "valor": "4.12"
+      },
+      {
+        "data": "Nov/07",
+        "valor": "4.19"
+      },
+      {
+        "data": "Dez/07",
+        "valor": "4.46"
+      },
+      {
+        "data": "Jan/08",
+        "valor": "4.56"
+      },
+      {
+        "data": "Fev/08",
+        "valor": "4.61"
+      },
+      {
+        "data": "Mar/08",
+        "valor": "4.73"
+      },
+      {
+        "data": "Abr/08",
+        "valor": "5.04"
+      },
+      {
+        "data": "Mai/08",
+        "valor": "5.58"
+      },
+      {
+        "data": "Jun/08",
+        "valor": "6.06"
+      },
+      {
+        "data": "Jul/08",
+        "valor": "6.37"
+      },
+      {
+        "data": "Ago/08",
+        "valor": "6.17"
+      },
+      {
+        "data": "Set/08",
+        "valor": "6.25"
+      },
+      {
+        "data": "Out/08",
+        "valor": "6.41"
+      },
+      {
+        "data": "Nov/08",
+        "valor": "6.39"
+      },
+      {
+        "data": "Dez/08",
+        "valor": "5.90"
+      },
+      {
+        "data": "Jan/09",
+        "valor": "5.84"
+      },
+      {
+        "data": "Fev/09",
+        "valor": "5.90"
+      },
+      {
+        "data": "Mar/09",
+        "valor": "5.61"
+      },
+      {
+        "data": "Abr/09",
+        "valor": "5.53"
+      },
+      {
+        "data": "Mai/09",
+        "valor": "5.20"
+      },
+      {
+        "data": "Jun/09",
+        "valor": "4.80"
+      },
+      {
+        "data": "Jul/09",
+        "valor": "4.50"
+      },
+      {
+        "data": "Ago/09",
+        "valor": "4.36"
+      },
+      {
+        "data": "Set/09",
+        "valor": "4.34"
+      },
+      {
+        "data": "Out/09",
+        "valor": "4.17"
+      },
+      {
+        "data": "Nov/09",
+        "valor": "4.22"
+      },
+      {
+        "data": "Dez/09",
+        "valor": "4.31"
+      },
+      {
+        "data": "Jan/10",
+        "valor": "4.59"
+      },
+      {
+        "data": "Fev/10",
+        "valor": "4.83"
+      },
+      {
+        "data": "Mar/10",
+        "valor": "5.17"
+      },
+      {
+        "data": "Abr/10",
+        "valor": "5.26"
+      },
+      {
+        "data": "Mai/10",
+        "valor": "5.22"
+      },
+      {
+        "data": "Jun/10",
+        "valor": "4.84"
+      },
+      {
+        "data": "Jul/10",
+        "valor": "4.60"
+      },
+      {
+        "data": "Ago/10",
+        "valor": "4.49"
+      },
+      {
+        "data": "Set/10",
+        "valor": "4.70"
+      },
+      {
+        "data": "Out/10",
+        "valor": "5.20"
+      },
+      {
+        "data": "Nov/10",
+        "valor": "5.63"
+      },
+      {
+        "data": "Dez/10",
+        "valor": "5.91"
+      },
+      {
+        "data": "Jan/11",
+        "valor": "5.99"
+      },
+      {
+        "data": "Fev/11",
+        "valor": "6.01"
+      },
+      {
+        "data": "Mar/11",
+        "valor": "6.30"
+      },
+      {
+        "data": "Abr/11",
+        "valor": "6.51"
+      },
+      {
+        "data": "Mai/11",
+        "valor": "6.55"
+      },
+      {
+        "data": "Jun/11",
+        "valor": "6.71"
+      },
+      {
+        "data": "Jul/11",
+        "valor": "6.87"
+      },
+      {
+        "data": "Ago/11",
+        "valor": "7.23"
+      },
+      {
+        "data": "Set/11",
+        "valor": "7.31"
+      },
+      {
+        "data": "Out/11",
+        "valor": "6.97"
+      },
+      {
+        "data": "Nov/11",
+        "valor": "6.64"
+      },
+      {
+        "data": "Dez/11",
+        "valor": "6.50"
+      },
+      {
+        "data": "Jan/12",
+        "valor": "6.22"
+      },
+      {
+        "data": "Fev/12",
+        "valor": "5.84"
+      },
+      {
+        "data": "Mar/12",
+        "valor": "5.24"
+      },
+      {
+        "data": "Abr/12",
+        "valor": "5.10"
+      },
+      {
+        "data": "Mai/12",
+        "valor": "4.99"
+      },
+      {
+        "data": "Jun/12",
+        "valor": "4.92"
+      },
+      {
+        "data": "Jul/12",
+        "valor": "5.20"
+      },
+      {
+        "data": "Ago/12",
+        "valor": "5.24"
+      },
+      {
+        "data": "Set/12",
+        "valor": "5.28"
+      },
+      {
+        "data": "Out/12",
+        "valor": "5.45"
+      },
+      {
+        "data": "Nov/12",
+        "valor": "5.53"
+      },
+      {
+        "data": "Dez/12",
+        "valor": "5.84"
+      },
+      {
+        "data": "Jan/13",
+        "valor": "6.15"
+      },
+      {
+        "data": "Fev/13",
+        "valor": "6.31"
+      },
+      {
+        "data": "Mar/13",
+        "valor": "6.59"
+      },
+      {
+        "data": "Abr/13",
+        "valor": "6.49"
+      },
+      {
+        "data": "Mai/13",
+        "valor": "6.50"
+      },
+      {
+        "data": "Jun/13",
+        "valor": "6.70"
+      },
+      {
+        "data": "Jul/13",
+        "valor": "6.27"
+      },
+      {
+        "data": "Ago/13",
+        "valor": "6.09"
+      },
+      {
+        "data": "Set/13",
+        "valor": "5.86"
+      },
+      {
+        "data": "Out/13",
+        "valor": "5.84"
+      },
+      {
+        "data": "Nov/13",
+        "valor": "5.77"
+      },
+      {
+        "data": "Dez/13",
+        "valor": "5.91"
+      },
+      {
+        "data": "Jan/14",
+        "valor": "5.59"
+      },
+      {
+        "data": "Fev/14",
+        "valor": "5.68"
+      },
+      {
+        "data": "Mar/14",
+        "valor": "6.15"
+      },
+      {
+        "data": "Abr/14",
+        "valor": "6.28"
+      },
+      {
+        "data": "Mai/14",
+        "valor": "6.37"
+      },
+      {
+        "data": "Jun/14",
+        "valor": "6.52"
+      },
+      {
+        "data": "Jul/14",
+        "valor": "6.50"
+      },
+      {
+        "data": "Ago/14",
+        "valor": "6.51"
+      },
+      {
+        "data": "Set/14",
+        "valor": "6.75"
+      },
+      {
+        "data": "Out/14",
+        "valor": "6.59"
+      },
+      {
+        "data": "Nov/14",
+        "valor": "6.56"
+      },
+      {
+        "data": "Dez/14",
+        "valor": "6.41"
+      },
+      {
+        "data": "Jan/15",
+        "valor": "7.14"
+      },
+      {
+        "data": "Fev/15",
+        "valor": "7.70"
+      },
+      {
+        "data": "Mar/15",
+        "valor": "8.13"
+      },
+      {
+        "data": "Abr/15",
+        "valor": "8.17"
+      },
+      {
+        "data": "Mai/15",
+        "valor": "8.47"
+      },
+      {
+        "data": "Jun/15",
+        "valor": "8.89"
+      },
+      {
+        "data": "Jul/15",
+        "valor": "9.56"
+      },
+      {
+        "data": "Ago/15",
+        "valor": "9.53"
+      },
+      {
+        "data": "Set/15",
+        "valor": "9.49"
+      },
+      {
+        "data": "Out/15",
+        "valor": "9.93"
+      },
+      {
+        "data": "Nov/15",
+        "valor": "10.48"
+      },
+      {
+        "data": "Dez/15",
+        "valor": "10.67"
+      },
+      {
+        "data": "Jan/16",
+        "valor": "10.71"
+      },
+      {
+        "data": "Fev/16",
+        "valor": "10.36"
+      },
+      {
+        "data": "Mar/16",
+        "valor": "9.39"
+      },
+      {
+        "data": "Abr/16",
+        "valor": "9.28"
+      },
+      {
+        "data": "Mai/16",
+        "valor": "9.32"
+      },
+      {
+        "data": "Jun/16",
+        "valor": "8.84"
+      },
+      {
+        "data": "Jul/16",
+        "valor": "8.74"
+      },
+      {
+        "data": "Ago/16",
+        "valor": "8.97"
+      },
+      {
+        "data": "Set/16",
+        "valor": "8.48"
+      },
+      {
+        "data": "Out/16",
+        "valor": "7.87"
+      },
+      {
+        "data": "Nov/16",
+        "valor": "6.99"
+      },
+      {
+        "data": "Dez/16",
+        "valor": "6.29"
+      },
+      {
+        "data": "Jan/17",
+        "valor": "5.35"
+      },
+      {
+        "data": "Fev/17",
+        "valor": "4.76"
+      },
+      {
+        "data": "Mar/17",
+        "valor": "4.57"
+      },
+      {
+        "data": "Abr/17",
+        "valor": "4.08"
+      },
+      {
+        "data": "Mai/17",
+        "valor": "3.60"
+      },
+      {
+        "data": "Jun/17",
+        "valor": "3.00"
+      },
+      {
+        "data": "Jul/17",
+        "valor": "2.71"
+      },
+      {
+        "data": "Ago/17",
+        "valor": "2.46"
+      },
+      {
+        "data": "Set/17",
+        "valor": "2.54"
+      },
+      {
+        "data": "Out/17",
+        "valor": "2.70"
+      },
+      {
+        "data": "Nov/17",
+        "valor": "2.80"
+      },
+      {
+        "data": "Dez/17",
+        "valor": "2.95"
+      },
+      {
+        "data": "Jan/18",
+        "valor": "2.86"
+      },
+      {
+        "data": "Fev/18",
+        "valor": "2.84"
+      },
+      {
+        "data": "Mar/18",
+        "valor": "2.68"
+      },
+      {
+        "data": "Abr/18",
+        "valor": "2.76"
+      },
+      {
+        "data": "Mai/18",
+        "valor": "2.86"
+      },
+      {
+        "data": "Jun/18",
+        "valor": "4.39"
+      },
+      {
+        "data": "Jul/18",
+        "valor": "4.48"
+      },
+      {
+        "data": "Ago/18",
+        "valor": "4.19"
+      },
+      {
+        "data": "Set/18",
+        "valor": "4.53"
+      },
+      {
+        "data": "Out/18",
+        "valor": "4.56"
+      },
+      {
+        "data": "Nov/18",
+        "valor": "4.05"
+      },
+      {
+        "data": "Dez/18",
+        "valor": "3.75"
+      },
+      {
+        "data": "Jan/19",
+        "valor": "3.78"
+      },
+      {
+        "data": "Fev/19",
+        "valor": "3.89"
+      },
+      {
+        "data": "Mar/19",
+        "valor": "4.58"
+      },
+      {
+        "data": "Abr/19",
+        "valor": "4.94"
+      },
+      {
+        "data": "Mai/19",
+        "valor": "4.66"
+      },
+      {
+        "data": "Jun/19",
+        "valor": "3.37"
+      },
+      {
+        "data": "Jul/19",
+        "valor": "3.22"
+      },
+      {
+        "data": "Ago/19",
+        "valor": "3.43"
+      },
+      {
+        "data": "Set/19",
+        "valor": "2.89"
+      },
+      {
+        "data": "Out/19",
+        "valor": "2.54"
+      },
+      {
+        "data": "Nov/19",
+        "valor": "3.27"
+      },
+      {
+        "data": "Dez/19",
+        "valor": "4.31"
+      },
+      {
+        "data": "Jan/20",
+        "valor": "4.19"
+      },
+      {
+        "data": "Fev/20",
+        "valor": "4.01"
+      },
+      {
+        "data": "Mar/20",
+        "valor": "3.30"
+      },
+      {
+        "data": "Abr/20",
+        "valor": "2.40"
+      },
+      {
+        "data": "Mai/20",
+        "valor": "1.88"
+      },
+      {
+        "data": "Jun/20",
+        "valor": "2.13"
+      },
+      {
+        "data": "Jul/20",
+        "valor": "2.31"
+      },
+      {
+        "data": "Ago/20",
+        "valor": "2.44"
+      },
+      {
+        "data": "Set/20",
+        "valor": "3.14"
+      },
+      {
+        "data": "Out/20",
+        "valor": "3.92"
+      },
+      {
+        "data": "Nov/20",
+        "valor": "4.31"
+      },
+      {
+        "data": "Dez/20",
+        "valor": "4.52"
+      },
+      {
+        "data": "Jan/21",
+        "valor": "4.56"
+      },
+      {
+        "data": "Fev/21",
+        "valor": "5.20"
+      },
+      {
+        "data": "Mar/21",
+        "valor": "6.10"
+      },
+      {
+        "data": "Abr/21",
+        "valor": "6.76"
+      },
+      {
+        "data": "Mai/21",
+        "valor": "8.06"
+      },
+      {
+        "data": "Jun/21",
+        "valor": "8.35"
+      },
+      {
+        "data": "Jul/21",
+        "valor": "8.99"
+      },
+      {
+        "data": "Ago/21",
+        "valor": "9.68"
+      },
+      {
+        "data": "Set/21",
+        "valor": "10.25"
+      },
+      {
+        "data": "Out/21",
+        "valor": "10.67"
+      },
+      {
+        "data": "Nov/21",
+        "valor": "10.74"
+      },
+      {
+        "data": "Dez/21",
+        "valor": "10.06"
+      },
+      {
+        "data": "Jan/22",
+        "valor": "10.38"
+      },
+      {
+        "data": "Fev/22",
+        "valor": "10.54"
+      },
+      {
+        "data": "Mar/22",
+        "valor": "11.30"
+      },
+      {
+        "data": "Abr/22",
+        "valor": "12.13"
+      },
+      {
+        "data": "Mai/22",
+        "valor": "11.73"
+      },
+      {
+        "data": "Jun/22",
+        "valor": "11.89"
+      },
+      {
+        "data": "Jul/22",
+        "valor": "10.07"
+      },
+      {
+        "data": "Ago/22",
+        "valor": "8.73"
+      },
+      {
+        "data": "Set/22",
+        "valor": "7.17"
+      },
+      {
+        "data": "Out/22",
+        "valor": "6.47"
+      },
+      {
+        "data": "Nov/22",
+        "valor": "5.90"
+      },
+      {
+        "data": "Dez/22",
+        "valor": "5.79"
+      },
+      {
+        "data": "Jan/23",
+        "valor": "5.77"
+      },
+      {
+        "data": "Fev/23",
+        "valor": "5.60"
+      },
+      {
+        "data": "Mar/23",
+        "valor": "4.65"
+      },
+      {
+        "data": "Abr/23",
+        "valor": "4.18"
+      },
+      {
+        "data": "Mai/23",
+        "valor": "3.94"
+      },
+      {
+        "data": "Jun/23",
+        "valor": "3.16"
+      },
+      {
+        "data": "Jul/23",
+        "valor": "3.99"
+      },
+      {
+        "data": "Ago/23",
+        "valor": "4.61"
+      },
+      {
+        "data": "Set/23",
+        "valor": "5.19"
+      },
+      {
+        "data": "Out/23",
+        "valor": "4.82"
+      },
+      {
+        "data": "Nov/23",
+        "valor": "4.68"
+      },
+      {
+        "data": "Dez/23",
+        "valor": "4.62"
+      },
+      {
+        "data": "Jan/24",
+        "valor": "4.51"
+      },
+      {
+        "data": "Fev/24",
+        "valor": "4.50"
+      },
+      {
+        "data": "Mar/24",
+        "valor": "3.93"
+      },
+      {
+        "data": "Abr/24",
+        "valor": "3.69"
+      },
+      {
+        "data": "Mai/24",
+        "valor": "3.93"
+      },
+      {
+        "data": "Jun/24",
+        "valor": "4.23"
+      },
+      {
+        "data": "Jul/24",
+        "valor": "4.50"
+      },
+      {
+        "data": "Ago/24",
+        "valor": "4.24"
+      },
+      {
+        "data": "Set/24",
+        "valor": "4.42"
+      },
+      {
+        "data": "Out/24",
+        "valor": "4.76"
+      },
+      {
+        "data": "Nov/24",
+        "valor": "4.87"
+      },
+      {
+        "data": "Dez/24",
+        "valor": "4.83"
+      },
+      {
+        "data": "Jan/25",
+        "valor": "4.56"
+      },
+      {
+        "data": "Fev/25",
+        "valor": "5.06"
+      },
+      {
+        "data": "Mar/25",
+        "valor": "5.48"
+      },
+      {
+        "data": "Abr/25",
+        "valor": "5.53"
+      },
+      {
+        "data": "Mai/25",
+        "valor": "5.32"
+      },
+      {
+        "data": "Jun/25",
+        "valor": "5.35"
+      },
+      {
+        "data": "Jul/25",
+        "valor": "5.23"
+      },
+      {
+        "data": "Ago/25",
+        "valor": "5.13"
+      },
+      {
+        "data": "Set/25",
+        "valor": "5.17"
+      },
+      {
+        "data": "Out/25",
+        "valor": "4.68"
+      },
+      {
+        "data": "Nov/25",
+        "valor": "4.46"
+      },
+      {
+        "data": "Dez/25",
+        "valor": "4.26"
+      },
+      {
+        "data": "Jan/26",
+        "valor": "4.44"
+      },
+      {
+        "data": "Fev/26",
+        "valor": "3.81"
+      },
+      {
+        "data": "Mar/26",
+        "valor": "4.14"
+      },
+      {
+        "data": "Abr/26",
+        "valor": "4.39"
+      },
+      {
+        "data": "Mai/26",
+        "valor": "4.72"
+      },
+      {
+        "data": "Jun/26",
+        "valor": "4.64"
+      },
+      {
+        "data": "Jul/26",
+        "valor": "4.44"
+      },
+      {
+        "data": "Ago/26",
+        "valor": "4.22"
+      },
+      {
+        "data": "Set/26",
+        "valor": "4.58"
+      },
+      {
+        "data": "Out/26",
+        "valor": "4.63"
+      }
+    ]
+  }
 }

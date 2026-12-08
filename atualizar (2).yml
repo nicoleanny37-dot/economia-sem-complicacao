@@ -1,0 +1,37 @@
+name: Atualizar dados do site
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 10:00 UTC = 07:00 em Brasília, todos os dias
+  workflow_dispatch:        # permite rodar na mão pelo botão "Run workflow"
+
+permissions:
+  contents: write           # necessário para o robô salvar o dados.json
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Rodar o robô
+        run: python atualizar_dados.py
+        # Se o script usar chave de API, cadastre em Settings > Secrets and variables > Actions
+        # e descomente (ajuste o nome conforme o script):
+        # env:
+        #   GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+
+      - name: Salvar dados.json no repositório
+        run: |
+          git config user.name "robo-economia"
+          git config user.email "robo@users.noreply.github.com"
+          git add dados.json
+          [ -d dados ] && git add dados || true
+          git diff --staged --quiet || (git commit -m "Atualização automática dos dados" && git push)

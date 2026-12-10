@@ -1,170 +1,254 @@
 {
-  "atualizado_em_utc": "2026-12-08T22:21:45Z",
+  "atualizado_em_utc": "2026-12-10T00:53:19Z",
   "editorias": {
     "hoje": [
       {
-        "id": "89caf85874b5",
+        "id": "c0eb0f962e11",
         "categoria": "BRASIL",
-        "titulo": "Brasil faz primeira oferta de títulos da dívida pública no mercado chinês",
-        "subtitulo": "O Tesouro Nacional iniciou a venda de títulos na China em moeda local. A operação pode captar até 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões.",
-        "texto": "O Tesouro Nacional anunciou a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação envolve os chamados Panda Bonds, que são papéis emitidos por instituições estrangeiras dentro da China e negociados na moeda local, o yuan. O valor total pode alcançar 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões, com prazos de pagamento de três e cinco anos.\n\nA operação começou a ser estruturada em junho de 2026, quando o governo brasileiro enviou a documentação inicial aos reguladores da China. Na avaliação de risco da agência local China Lianhe Credit Rating, o Brasil recebeu nota AAA com perspectiva estável. A ação segue uma linha de diversificação iniciada mais cedo no ano, após uma captação realizada no mercado europeu em abril.\n\nA medida cumpre metas do Plano Anual de Financiamento de 2026 do Tesouro Nacional. O objetivo é atrair novos investidores para os títulos brasileiros, variar as moedas em que o país capta recursos e criar uma referência formal para futuros negócios no mercado financeiro chinês.",
-        "afeta": "",
+        "titulo": "Copom mantém taxa Selic em 13,75% ao ano pela segunda vez consecutiva",
+        "subtitulo": "O Banco Central manteve os juros básicos em 13,75% ao ano devido a incertezas com a inflação, a taxa de câmbio e o cenário externo.",
+        "texto": "O Comitê de Política Monetária (Copom), órgão do Banco Central que define os juros, decidiu manter a taxa Selic em 13,75% ao ano por decisão unânime. Essa é a segunda reunião consecutiva em que a taxa básica de juros da economia não sofre alterações.\n\nA taxa esteve em 15% ao ano entre junho de 2025 e março de 2026, nível que representava a maior taxa em quase duas décadas, passando depois por cinco cortes até setembro. O Banco Central interrompeu as reduções diante do aumento de incertezas causadas pela guerra no Oriente Médio, pelo fenômeno climático El Niño, pela recente instabilidade cambial e pela elevação dos juros básicos nos Estados Unidos.\n\nA Selic funciona como a taxa de referência para a economia brasileira e é o principal instrumento da autoridade monetária para conter a alta dos preços. Atualmente, o IPCA-15 acumulado em doze meses está em 4,64%, patamar acima do teto de 4,5% estabelecido pelo sistema de metas de inflação.",
+        "afeta": "A manutenção da Selic em nível alto mantém o crédito mais caro para os consumidores, o que desestimula as compras e favorece a poupança. Para as empresas: Com custos de empréstimos e financiamentos elevados, as empresas encontram crédito mais caro, o que freia a produção e os investimentos.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
-        "data_publicacao": "2026-12-08T13:30:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+        "data_publicacao": "2026-12-09T21:57:00",
         "glossario": [
           {
-            "term": "Panda Bonds",
-            "meaning": "Títulos da dívida emitidos por governos ou empresas de fora da China dentro do mercado chinês e denominados na moeda do país."
+            "term": "Copom",
+            "meaning": "Comitê de Política Monetária do Banco Central, responsável por definir os juros básicos do país."
           },
           {
-            "term": "Bookbuilding",
-            "meaning": "Processo em que os bancos consultam os investidores interessados para medir a procura e definir a taxa de juros e o preço final dos títulos."
+            "term": "Taxa Selic",
+            "meaning": "Taxa básica de juros da economia brasileira, que serve de referência para outras taxas de mercado."
+          },
+          {
+            "term": "Federal Reserve (Fed)",
+            "meaning": "Banco Central dos Estados Unidos, órgão que define a política monetária norte-americana."
+          },
+          {
+            "term": "IPCA",
+            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, indicador oficial que mede a inflação no Brasil."
           }
         ]
       },
       {
-        "id": "3bbc87fe360f",
+        "id": "a2100ae040d6",
         "categoria": "BRASIL",
-        "titulo": "Brasil supera média latino-americana na contratação de jovens sem experiência profissional",
-        "subtitulo": "No Brasil, 27% das empresas dão vagas a iniciantes sem experiência prévia, superando a média regional de 17,9%, segundo pesquisa da Junior Achievement e ManpowerGroup.",
-        "texto": "No Brasil, 27% das empresas oferecem postos de trabalho para jovens sem experiência, taxa que supera a média de 17,9% registrada na América Latina. Os dados constam na pesquisa Jovens Talentos e Empresas 2026, realizada pela Junior Achievement Americas em parceria com o ManpowerGroup. O estudo também apontou que 79,7% das vagas abertas no país são para empregos estruturados ou permanentes, ante 71,6% na média regional.\n\nO levantamento consultou 7.465 jovens e 641 empregadores na América Latina e Caribe, incluindo 624 jovens e 74 empresas brasileiras. Em 2025, o desemprego entre pessoas de 15 a 24 anos no Brasil foi de 14%, taxa intermediária na comparação com a média de 12% da região. Atualmente, 69,7% dos jovens brasileiros participantes afirmam procurar oportunidades profissionais e 20,7% tentam ingressar no primeiro emprego.\n\nSegundo a pesquisa, as companhias mostram maior disposição para concluir o treinamento desses trabalhadores dentro do negócio e aproveitá-los em setores como atendimento e inovação. O cenário reflete um ambiente dinâmico: 85% das empresas ouvidas no país fizeram contratações recentes e 73% pretendem abrir novos postos de trabalho em breve.",
-        "afeta": "Jovens em início de carreira contam com maior abertura no mercado nacional, já que 52,6% das empresas consultadas admitem candidatos de 18 a 21 anos sem exigir experiência prévia. Para as empresas: As empresas buscam suprir a falta de mão de obra qualificada investindo na formação interna e valorizam profissionais com facilidade de aprendizado e adaptação.",
+        "titulo": "Emprego na indústria recua 0,5% em outubro e atinge o menor nível em mais de dois anos",
+        "subtitulo": "O emprego industrial caiu pelo terceiro mês seguido e atingiu o menor patamar desde julho de 2024, de acordo com dados divulgados pela CNI.",
+        "texto": "O número de trabalhadores empregados na indústria de transformação caiu 0,5% em outubro na comparação com setembro, segundo os Indicadores Industriais da CNI (Confederação Nacional da Indústria). Esta foi a terceira queda consecutiva do indicador, que já acumula um recuo de 1,1% desde agosto e chegou ao nível mais baixo registrado desde julho de 2024.\n\nO resultado negativo no emprego acompanha a perda de ritmo geral do setor no mesmo mês. Em outubro, o faturamento das fábricas caiu 1,3%, as horas trabalhadas recuaram 0,2% e o uso das instalações industriais baixou para 76,1%. Na comparação com outubro de 2025, a perda de postos de trabalho no setor foi de 1,3%.\n\nSegundo a CNI, o fechamento de postos de trabalho decorre da baixa atividade fabril e do pessimismo dos empresários. A entidade também afirma que a forte entrada de produtos importados, por vezes em condições desleais, gerou acúmulo de mercadorias encalhadas no estoque, o que levou à desaceleração da produção e, por consequência, ao corte de empregos.",
+        "afeta": "Os profissionais da indústria enfrentaram um recuo de 0,4% no rendimento médio e de 0,9% na massa salarial total em outubro, em meio a um mercado com menos contratações. Para as empresas: As fábricas operaram com menor ritmo de produção, faturamento em queda de 1,3% no mês e estoques acumulados diante da forte concorrência de itens importados.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
-        "data_publicacao": "2026-12-08T12:36:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
+        "data_publicacao": "2026-12-09T20:58:00",
         "glossario": [
           {
-            "term": "soft skills",
-            "meaning": "Habilidades pessoais e comportamentais, como facilidade para trabalhar em equipe e se comunicar bem no trabalho."
+            "term": "CNI",
+            "meaning": "Confederação Nacional da Indústria, organização que representa os interesses dos empresários e das fábricas no país."
           },
           {
-            "term": "emprego estruturado",
-            "meaning": "Posto de trabalho formal, permanente e organizado dentro das funções da empresa."
+            "term": "Massa salarial",
+            "meaning": "Soma de todos os salários pagos aos trabalhadores de um setor em determinado período."
+          },
+          {
+            "term": "Utilização da capacidade instalada",
+            "meaning": "Percentual que mostra quanto das máquinas e do espaço das fábricas está sendo realmente usado na produção."
           }
         ]
       },
       {
-        "id": "c3b6df6bf626",
+        "id": "c56f2a7d4fe9",
         "categoria": "BRASIL",
-        "titulo": "Governo cria linhas de crédito com juros menores para renegociar dívidas no campo",
-        "subtitulo": "Produtores rurais e cooperativas que perderam renda por eventos climáticos extremos ou queda de preços poderão renegociar dívidas com taxas entre 5% e 12% ao ano.",
-        "texto": "A Lei nº 15.577/2026 autorizou a contratação de novas linhas de crédito para produtores rurais e cooperativas agropecuárias renegociarem suas dívidas. A medida atende quem sofreu perdas de safra ou queda na renda, oferecendo juros que variam de 5% a 12% ao ano e prazos de pagamento de até dez anos.\n\nA regra busca diminuir os prejuízos causados por eventos climáticos extremos, como secas, enchentes, geadas e vendavais, além da desvalorização de produtos agrícolas. Para ter acesso, é preciso comprovar que houve perdas em pelo menos duas safras entre 2019 e 2025, com redução mínima de renda de 30% — ou de 25% nas regiões da Sudam, Sudene e Sudeco.\n\nA iniciativa dá fôlego financeiro a agricultores endividados sem impedi-los de tomar novos financiamentos nem colocá-los diretamente em listas de restrição ao crédito. Além disso, a lei autoriza a União a participar de um fundo garantidor para dar suporte a operações de quem foi prejudicado pelo clima.",
-        "afeta": "Agricultores familiares do Pronaf poderão financiar até R$ 400 mil ou R$ 500 mil com juros de 5% a 6% ao ano, ganhando até dois anos de carência para começar a quitar o principal da dívida. Para as empresas: Cooperativas e médios ou grandes produtores rurais terão limites de crédito de até R$ 8 milhões para reorganizar compromissos financeiros vencidos ou a vencer.",
+        "titulo": "Sul e Sudeste reúnem 70% dos data centers em funcionamento no Brasil",
+        "subtitulo": "Um estudo inédito mostra que o Brasil possui 535 data centers espalhados por 128 cidades, com forte concentração nas regiões Sul e Sudeste.",
+        "texto": "Um levantamento inédito do Cetic.br e do NIC.br revelou que o Brasil conta com 535 data centers em operação em 128 municípios. As regiões Sul e Sudeste concentram 70% dessas estruturas, reunindo a maior parte das unidades mais novas e os centros de processamento de grande porte.\n\nAs empresas escolhem locais com conexões robustas de internet, fornecimento estável de energia e acesso à água para o resfriamento das máquinas. Em razão desses fatores, 89 instalações de grande porte estão concentradas nas cidades de São Paulo, Campinas e Rio de Janeiro, enquanto Fortaleza se consolida como a principal referência na Região Nordeste.\n\nA busca por processamento e armazenamento digital cresce em ritmo acelerado com o avanço da inteligência artificial e da computação em nuvem. No entanto, essas instalações geram impactos territoriais devido ao alto consumo de eletricidade e água, além de a comunidade científica enfrentar limitações e filas para acessar equipamentos públicos modernos.",
+        "afeta": "A expansão dessas estruturas gerou pouco impacto no número de vagas diretas de trabalho, que subiu 11% entre 2015 e 2024 e manteve o foco em profissionais de tecnologia da informação altamente qualificados. Para as empresas: O crescimento do setor pode estimular negócios de construção civil, refrigeração e transmissão de energia, mas também tende a pressionar os fornecedores nacionais de equipamentos.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
-        "data_publicacao": "2026-12-08T12:11:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
+        "data_publicacao": "2026-12-09T15:31:00",
         "glossario": [
           {
-            "term": "Amortização",
-            "meaning": "Pagamento gradual do valor original de uma dívida, sem contar os juros."
+            "term": "Data center",
+            "meaning": "Local físico preparado para abrigar servidores e sistemas que armazenam, processam e distribuem dados digitais."
           },
           {
-            "term": "Carência",
-            "meaning": "Tempo de espera concedido antes de o devedor começar a pagar as parcelas principais do empréstimo."
-          },
-          {
-            "term": "CMN",
-            "meaning": "Conselho Monetário Nacional, órgão responsável por fixar diretrizes e normas para o sistema financeiro do país."
-          },
-          {
-            "term": "Fundo garantidor",
-            "meaning": "Reserva de recursos criada para cobrir eventuais calotes e facilitar a concessão de crédito pelos bancos."
+            "term": "Serviço de nuvem",
+            "meaning": "Modelo que permite guardar arquivos e rodar programas pela internet sem depender da memória física do próprio computador."
           }
         ]
       },
       {
-        "id": "4d985bcad265",
-        "categoria": "MUNDO",
-        "titulo": "Brasil e Paraguai priorizam revisão financeira do acordo da Usina de Itaipu",
-        "subtitulo": "Lula e o presidente do Paraguai definiram como prioridade a conclusão do Anexo C de Itaipu, que fixa as regras de preços e o fornecimento de energia.",
-        "texto": "O presidente Luiz Inácio Lula da Silva e o presidente do Paraguai, Pedro Alliana, definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. Os líderes se reuniram em Montevidéu, durante a 69ª Cúpula do Mercosul, para avançar no documento que define a estrutura financeira da hidrelétrica e os critérios de cobrança pelo serviço elétrico.\n\nAssinado em 1973, o Tratado de Itaipu previa uma revisão dessas bases financeiras depois de 50 anos. A energia gerada é dividida meio a meio entre os dois países. Como os paraguaios não gastam toda a fatia de 50% a que têm direito, eles defendem o aumento da tarifa cobrada pelo excedente. Já o Brasil busca o caminho contrário, a fim de garantir energia mais em conta.\n\nO acordo é essencial para trazer previsibilidade sobre a oferta de eletricidade e definir o preço final do serviço. O debate tem peso relevante para a matriz energética nacional, visto que a usina de Itaipu responde por cerca de 8% de toda a energia gasta no Brasil.",
-        "afeta": "A definição do valor da tarifa pode afetar o bolso dos consumidores brasileiros, já que o objetivo do governo federal na negociação é garantir eletricidade mais barata.",
+        "id": "962cb77058b0",
+        "categoria": "BRASIL",
+        "titulo": "Poupança registra retirada recorde de R$ 14,74 bilhões em novembro",
+        "subtitulo": "Os saques na caderneta superaram os depósitos em R$ 14,74 bilhões no mês passado. Esse foi o pior resultado para novembro desde 1995.",
+        "texto": "Em novembro, os brasileiros sacaram R$ 14,74 bilhões a mais do que depositaram na caderneta de poupança, segundo informações divulgadas pelo Banco Central. Ao longo do mês, as retiradas somaram R$ 359,17 bilhões, enquanto os depósitos alcançaram R$ 344,43 bilhões. Trata-se do pior desempenho para o período desde o início da série histórica, em 1995.\n\nA saída líquida em novembro superou o resultado negativo de outubro, de R$ 8,88 bilhões, e ficou cerca de cinco vezes acima da registrada em novembro de 2025, de R$ 2,86 bilhões. No acumulado de janeiro a novembro, a poupança soma R$ 90,05 bilhões em perdas líquidas, montante que já ultrapassa o total retirado ao longo de todo o ano anterior.\n\nO patamar atual da taxa básica de juros, a Selic, fixada em 13,75% ao ano, diminui a atratividade da poupança. Isso acontece porque outros investimentos, a exemplo de títulos públicos e aplicações vinculadas ao CDI, oferecem remunerações superiores.",
+        "afeta": "Com os juros elevados, as pessoas encontram rendimentos maiores em opções como títulos públicos e investimentos atrelados ao CDI do que na caderneta de poupança.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
-        "data_publicacao": "2026-12-04T18:16:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
+        "data_publicacao": "2026-12-09T13:41:00",
         "glossario": [
           {
-            "term": "Anexo C",
-            "meaning": "Parte do Tratado de Itaipu que estabelece as regras financeiras e a forma de cobrança pela eletricidade gerada pela usina."
+            "term": "Selic",
+            "meaning": "Taxa básica de juros da economia brasileira, utilizada pelo Banco Central para controlar a inflação e orientar o mercado financeiro."
           },
           {
-            "term": "Tarifa",
-            "meaning": "Valor fixado para pagar por um serviço público, como o fornecimento de energia elétrica."
+            "term": "CDI",
+            "meaning": "Sigla para Certificado de Depósito Interbancário, taxa de empréstimos entre bancos que serve de referência de rentabilidade para vários investimentos."
+          },
+          {
+            "term": "Copom",
+            "meaning": "Comitê de Política Monetária, grupo do Banco Central que define a taxa Selic."
           }
         ]
       }
     ],
-    "brasil": [],
-    "mundo": [
+    "brasil": [
       {
-        "id": "89caf85874b5",
+        "id": "c0eb0f962e11",
         "categoria": "BRASIL",
-        "titulo": "Brasil faz primeira oferta de títulos da dívida pública no mercado chinês",
-        "subtitulo": "O Tesouro Nacional iniciou a venda de títulos na China em moeda local. A operação pode captar até 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões.",
-        "texto": "O Tesouro Nacional anunciou a primeira oferta de títulos da dívida pública brasileira no mercado chinês. A operação envolve os chamados Panda Bonds, que são papéis emitidos por instituições estrangeiras dentro da China e negociados na moeda local, o yuan. O valor total pode alcançar 5 bilhões de iuanes, o equivalente a cerca de R$ 4,25 bilhões, com prazos de pagamento de três e cinco anos.\n\nA operação começou a ser estruturada em junho de 2026, quando o governo brasileiro enviou a documentação inicial aos reguladores da China. Na avaliação de risco da agência local China Lianhe Credit Rating, o Brasil recebeu nota AAA com perspectiva estável. A ação segue uma linha de diversificação iniciada mais cedo no ano, após uma captação realizada no mercado europeu em abril.\n\nA medida cumpre metas do Plano Anual de Financiamento de 2026 do Tesouro Nacional. O objetivo é atrair novos investidores para os títulos brasileiros, variar as moedas em que o país capta recursos e criar uma referência formal para futuros negócios no mercado financeiro chinês.",
-        "afeta": "",
+        "titulo": "Copom mantém taxa Selic em 13,75% ao ano pela segunda vez consecutiva",
+        "subtitulo": "O Banco Central manteve os juros básicos em 13,75% ao ano devido a incertezas com a inflação, a taxa de câmbio e o cenário externo.",
+        "texto": "O Comitê de Política Monetária (Copom), órgão do Banco Central que define os juros, decidiu manter a taxa Selic em 13,75% ao ano por decisão unânime. Essa é a segunda reunião consecutiva em que a taxa básica de juros da economia não sofre alterações.\n\nA taxa esteve em 15% ao ano entre junho de 2025 e março de 2026, nível que representava a maior taxa em quase duas décadas, passando depois por cinco cortes até setembro. O Banco Central interrompeu as reduções diante do aumento de incertezas causadas pela guerra no Oriente Médio, pelo fenômeno climático El Niño, pela recente instabilidade cambial e pela elevação dos juros básicos nos Estados Unidos.\n\nA Selic funciona como a taxa de referência para a economia brasileira e é o principal instrumento da autoridade monetária para conter a alta dos preços. Atualmente, o IPCA-15 acumulado em doze meses está em 4,64%, patamar acima do teto de 4,5% estabelecido pelo sistema de metas de inflação.",
+        "afeta": "A manutenção da Selic em nível alto mantém o crédito mais caro para os consumidores, o que desestimula as compras e favorece a poupança. Para as empresas: Com custos de empréstimos e financiamentos elevados, as empresas encontram crédito mais caro, o que freia a produção e os investimentos.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-anuncia-primeira-oferta-de-titulos-da-divida-no-mercado-chines",
-        "data_publicacao": "2026-12-08T13:30:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
+        "data_publicacao": "2026-12-09T21:57:00",
         "glossario": [
           {
-            "term": "Panda Bonds",
-            "meaning": "Títulos da dívida emitidos por governos ou empresas de fora da China dentro do mercado chinês e denominados na moeda do país."
+            "term": "Copom",
+            "meaning": "Comitê de Política Monetária do Banco Central, responsável por definir os juros básicos do país."
           },
           {
-            "term": "Bookbuilding",
-            "meaning": "Processo em que os bancos consultam os investidores interessados para medir a procura e definir a taxa de juros e o preço final dos títulos."
+            "term": "Taxa Selic",
+            "meaning": "Taxa básica de juros da economia brasileira, que serve de referência para outras taxas de mercado."
+          },
+          {
+            "term": "Federal Reserve (Fed)",
+            "meaning": "Banco Central dos Estados Unidos, órgão que define a política monetária norte-americana."
+          },
+          {
+            "term": "IPCA",
+            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, indicador oficial que mede a inflação no Brasil."
           }
         ]
       },
       {
-        "id": "c3b6df6bf626",
+        "id": "962cb77058b0",
         "categoria": "BRASIL",
-        "titulo": "Governo cria linhas de crédito com juros menores para renegociar dívidas no campo",
-        "subtitulo": "Produtores rurais e cooperativas que perderam renda por eventos climáticos extremos ou queda de preços poderão renegociar dívidas com taxas entre 5% e 12% ao ano.",
-        "texto": "A Lei nº 15.577/2026 autorizou a contratação de novas linhas de crédito para produtores rurais e cooperativas agropecuárias renegociarem suas dívidas. A medida atende quem sofreu perdas de safra ou queda na renda, oferecendo juros que variam de 5% a 12% ao ano e prazos de pagamento de até dez anos.\n\nA regra busca diminuir os prejuízos causados por eventos climáticos extremos, como secas, enchentes, geadas e vendavais, além da desvalorização de produtos agrícolas. Para ter acesso, é preciso comprovar que houve perdas em pelo menos duas safras entre 2019 e 2025, com redução mínima de renda de 30% — ou de 25% nas regiões da Sudam, Sudene e Sudeco.\n\nA iniciativa dá fôlego financeiro a agricultores endividados sem impedi-los de tomar novos financiamentos nem colocá-los diretamente em listas de restrição ao crédito. Além disso, a lei autoriza a União a participar de um fundo garantidor para dar suporte a operações de quem foi prejudicado pelo clima.",
-        "afeta": "Agricultores familiares do Pronaf poderão financiar até R$ 400 mil ou R$ 500 mil com juros de 5% a 6% ao ano, ganhando até dois anos de carência para começar a quitar o principal da dívida. Para as empresas: Cooperativas e médios ou grandes produtores rurais terão limites de crédito de até R$ 8 milhões para reorganizar compromissos financeiros vencidos ou a vencer.",
+        "titulo": "Poupança registra retirada recorde de R$ 14,74 bilhões em novembro",
+        "subtitulo": "Os saques na caderneta superaram os depósitos em R$ 14,74 bilhões no mês passado. Esse foi o pior resultado para novembro desde 1995.",
+        "texto": "Em novembro, os brasileiros sacaram R$ 14,74 bilhões a mais do que depositaram na caderneta de poupança, segundo informações divulgadas pelo Banco Central. Ao longo do mês, as retiradas somaram R$ 359,17 bilhões, enquanto os depósitos alcançaram R$ 344,43 bilhões. Trata-se do pior desempenho para o período desde o início da série histórica, em 1995.\n\nA saída líquida em novembro superou o resultado negativo de outubro, de R$ 8,88 bilhões, e ficou cerca de cinco vezes acima da registrada em novembro de 2025, de R$ 2,86 bilhões. No acumulado de janeiro a novembro, a poupança soma R$ 90,05 bilhões em perdas líquidas, montante que já ultrapassa o total retirado ao longo de todo o ano anterior.\n\nO patamar atual da taxa básica de juros, a Selic, fixada em 13,75% ao ano, diminui a atratividade da poupança. Isso acontece porque outros investimentos, a exemplo de títulos públicos e aplicações vinculadas ao CDI, oferecem remunerações superiores.",
+        "afeta": "Com os juros elevados, as pessoas encontram rendimentos maiores em opções como títulos públicos e investimentos atrelados ao CDI do que na caderneta de poupança.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-amplia-renegociacao-de-divida-rural-entenda",
-        "data_publicacao": "2026-12-08T12:11:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
+        "data_publicacao": "2026-12-09T13:41:00",
         "glossario": [
           {
-            "term": "Amortização",
-            "meaning": "Pagamento gradual do valor original de uma dívida, sem contar os juros."
+            "term": "Selic",
+            "meaning": "Taxa básica de juros da economia brasileira, utilizada pelo Banco Central para controlar a inflação e orientar o mercado financeiro."
           },
           {
-            "term": "Carência",
-            "meaning": "Tempo de espera concedido antes de o devedor começar a pagar as parcelas principais do empréstimo."
+            "term": "CDI",
+            "meaning": "Sigla para Certificado de Depósito Interbancário, taxa de empréstimos entre bancos que serve de referência de rentabilidade para vários investimentos."
           },
           {
-            "term": "CMN",
-            "meaning": "Conselho Monetário Nacional, órgão responsável por fixar diretrizes e normas para o sistema financeiro do país."
+            "term": "Copom",
+            "meaning": "Comitê de Política Monetária, grupo do Banco Central que define a taxa Selic."
+          }
+        ]
+      },
+      {
+        "id": "e3e190f0a16b",
+        "categoria": "POLÍTICA",
+        "titulo": "Relator retira imposto de renda mínimo do agro e altera pacote fiscal na Câmara",
+        "subtitulo": "O deputado Claudio Cajado retirou a taxa de 10% sobre produtores rurais de alta renda, mas manteve tributos sobre grandes empresas de tecnologia, bancos e investimentos.",
+        "texto": "O relator do pacote fiscal na Câmara dos Deputados, Claudio Cajado, retirou do projeto de lei a cobrança de um Imposto de Renda mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Em razão dessa alteração, a arrecadação prevista com a proposta será menor.\n\nA medida integra o projeto de lei 6155/2026, analisado em regime de urgência pelos deputados. O parecer também reuniu regras de uma medida provisória sobre o Imposto Seletivo, tributo voltado a itens nocivos à saúde ou à natureza que entrará em vigor a partir de fevereiro de 2027.\n\nA decisão mexe nas contas do plano econômico do governo ao reduzir o valor que se pretendia arrecadar com o setor rural, mantendo a cobrança sobre o setor financeiro e serviços de tecnologia.",
+        "afeta": "Pessoas físicas que investirem em papéis como LCI, CRI, LCA e CRA emitidos após a publicação da lei passarão a pagar 5% de Imposto de Renda sobre os ganhos. Para as empresas: Os bancos terão aumento de 20% para 25% na alíquota da CSLL, enquanto grandes companhias de tecnologia que faturam mais de R$ 3 bilhões globais por ano pagarão 5% sobre a receita bruta brasileira.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+        "data_publicacao": "2026-12-09T22:49:00",
+        "glossario": [
+          {
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, tributo federal pago pelas empresas com base no lucro que obtêm."
           },
           {
-            "term": "Fundo garantidor",
-            "meaning": "Reserva de recursos criada para cobrir eventuais calotes e facilitar a concessão de crédito pelos bancos."
+            "term": "LCI e LCA",
+            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, títulos de investimento de renda fixa ligados à moradia e ao campo."
+          },
+          {
+            "term": "CIDE-Digital",
+            "meaning": "Contribuição criada para cobrar impostos sobre os serviços prestados por grandes plataformas virtuais no país."
+          }
+        ]
+      }
+    ],
+    "mundo": [
+      {
+        "id": "a2100ae040d6",
+        "categoria": "BRASIL",
+        "titulo": "Emprego na indústria recua 0,5% em outubro e atinge o menor nível em mais de dois anos",
+        "subtitulo": "O emprego industrial caiu pelo terceiro mês seguido e atingiu o menor patamar desde julho de 2024, de acordo com dados divulgados pela CNI.",
+        "texto": "O número de trabalhadores empregados na indústria de transformação caiu 0,5% em outubro na comparação com setembro, segundo os Indicadores Industriais da CNI (Confederação Nacional da Indústria). Esta foi a terceira queda consecutiva do indicador, que já acumula um recuo de 1,1% desde agosto e chegou ao nível mais baixo registrado desde julho de 2024.\n\nO resultado negativo no emprego acompanha a perda de ritmo geral do setor no mesmo mês. Em outubro, o faturamento das fábricas caiu 1,3%, as horas trabalhadas recuaram 0,2% e o uso das instalações industriais baixou para 76,1%. Na comparação com outubro de 2025, a perda de postos de trabalho no setor foi de 1,3%.\n\nSegundo a CNI, o fechamento de postos de trabalho decorre da baixa atividade fabril e do pessimismo dos empresários. A entidade também afirma que a forte entrada de produtos importados, por vezes em condições desleais, gerou acúmulo de mercadorias encalhadas no estoque, o que levou à desaceleração da produção e, por consequência, ao corte de empregos.",
+        "afeta": "Os profissionais da indústria enfrentaram um recuo de 0,4% no rendimento médio e de 0,9% na massa salarial total em outubro, em meio a um mercado com menos contratações. Para as empresas: As fábricas operaram com menor ritmo de produção, faturamento em queda de 1,3% no mês e estoques acumulados diante da forte concorrência de itens importados.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
+        "data_publicacao": "2026-12-09T20:58:00",
+        "glossario": [
+          {
+            "term": "CNI",
+            "meaning": "Confederação Nacional da Indústria, organização que representa os interesses dos empresários e das fábricas no país."
+          },
+          {
+            "term": "Massa salarial",
+            "meaning": "Soma de todos os salários pagos aos trabalhadores de um setor em determinado período."
+          },
+          {
+            "term": "Utilização da capacidade instalada",
+            "meaning": "Percentual que mostra quanto das máquinas e do espaço das fábricas está sendo realmente usado na produção."
+          }
+        ]
+      },
+      {
+        "id": "a6976576ae88",
+        "categoria": "MUNDO",
+        "titulo": "Exército dos EUA executa Nidal Hasan por fuzilamento após massacre em base militar",
+        "subtitulo": "Nidal Hasan foi executado por pelotão de fuzilamento no Texas pelo ataque de 2009. Esta foi a primeira execução das Forças Armadas dos EUA em 65 anos.",
+        "texto": "Um pelotão de fuzilamento do Exército dos Estados Unidos executou Nidal Hasan, de 56 anos, em uma base militar no Texas. Hasan recebeu a sentença de pena de morte por ter assassinado 13 pessoas e ferido 31 na base de Fort Hood, no ano de 2009.\n\nHasan admitiu o ataque e alegou durante o julgamento em 2013 que agiu em defesa de combatentes no Afeganistão. A execução ocorreu no sábado após a Suprema Corte dos Estados Unidos e outros tribunais federais rejeitarem os recursos de última hora apresentados pela defesa.\n\nO caso representa a primeira execução conduzida pelas Forças Armadas norte-americanas em 65 anos e o primeiro fuzilamento pelo Exército desde a Segunda Guerra Mundial. A aplicação do método gerou divisões políticas e jurídicas sobre o uso desse tipo de punição no país.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
+        "data_publicacao": "2026-12-06T19:39:00",
+        "glossario": [
+          {
+            "term": "Pelotão de fuzilamento",
+            "meaning": "Grupo militar escalado para aplicar uma sentença de morte por meio de disparos com armas de fogo."
+          },
+          {
+            "term": "Suprema Corte",
+            "meaning": "O mais alto tribunal de justiça dos Estados Unidos, responsável pela última palavra na interpretação das leis federais."
           }
         ]
       },
       {
         "id": "edddc6620451",
         "categoria": "MUNDO",
-        "titulo": "Lula viaja ao Uruguai para a 69ª Cúpula do Mercosul e debate acordo com a União Europeia",
-        "subtitulo": "O presidente Lula participa da 69ª Cúpula do Mercosul, em Montevidéu. O evento marca a troca da presidência do bloco e ajustes no acordo comercial com a União Europeia.",
-        "texto": "O presidente Luiz Inácio Lula da Silva viaja nesta quinta-feira (3) para Montevidéu, no Uruguai, a fim de participar da 69ª Cúpula de Chefes de Estado do Mercosul. O evento reúne líderes dos cinco países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia.\n\nA cúpula formaliza a passagem da liderança do bloco do Uruguai para a Argentina. O encontro acontece em um momento de relações diplomáticas rebaixadas entre Brasil e Argentina, além da recente posse do novo presidente paraguaio, Pedro Alliana.\n\nA reunião serve para o bloco ajustar a execução do acordo comercial com a União Europeia, que já entrou em vigor. O governo brasileiro também usará o fórum para apresentar seus planos de integração regional.",
-        "afeta": "Para as empresas: O bloco busca coordenar a aplicação do acordo comercial com a União Europeia, tema que já foi debatido em fórum empresarial no Uruguai.",
+        "titulo": "Lula viaja a Montevidéu para a 69ª Cúpula do Mercosul e debate acordo com a União Europeia",
+        "subtitulo": "O presidente Lula participa da reunião do Mercosul no Uruguai. O evento discute a aplicação do acordo com a União Europeia e formaliza a nova presidência do bloco.",
+        "texto": "O presidente Luiz Inácio Lula da Silva viaja nesta quinta-feira (3) a Montevidéu, no Uruguai, a fim de participar da 69ª Cúpula de Chefes de Estado do Mercosul. A reunião conta com a presença dos líderes dos cinco países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia.\n\nO evento marca a transferência da presidência do bloco comercial do Uruguai para a Argentina. A cúpula também registra o primeiro encontro no mesmo ambiente entre Lula e o presidente argentino, Javier Milei, após desentendimentos e o rebaixamento das relações diplomáticas entre os dois países.\n\nO encontro permite ajustar a implementação do acordo comercial entre o Mercosul e a União Europeia, que já se encontra em vigor, além de apresentar propostas brasileiras de integração regional.",
+        "afeta": "Para as empresas: Empresas que negociam entre os dois blocos acompanham o andamento da implementação das regras do acordo comercial entre o Mercosul e a União Europeia.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
         "data_publicacao": "2026-12-03T18:26:00",
         "glossario": [
           {
             "term": "Mercosul",
-            "meaning": "Bloco de integração econômica e política formado por países da América do Sul para facilitar o comércio regional."
+            "meaning": "Mercado Comum do Sul, bloco de integração econômica formado por Brasil, Argentina, Uruguai, Paraguai e Bolívia."
           },
           {
-            "term": "Cúpula de Chefes de Estado",
-            "meaning": "Encontro oficial de governantes para debater diretrizes e fechar acordos internacionais."
+            "term": "União Europeia (UE)",
+            "meaning": "Bloco político e econômico que reúne diversos países da Europa."
           }
         ]
       }
@@ -173,70 +257,134 @@
       {
         "id": "4d985bcad265",
         "categoria": "MUNDO",
-        "titulo": "Brasil e Paraguai priorizam revisão financeira do acordo da Usina de Itaipu",
-        "subtitulo": "Lula e o presidente do Paraguai definiram como prioridade a conclusão do Anexo C de Itaipu, que fixa as regras de preços e o fornecimento de energia.",
-        "texto": "O presidente Luiz Inácio Lula da Silva e o presidente do Paraguai, Pedro Alliana, definiram como prioridade a conclusão do Anexo C do Tratado de Itaipu. Os líderes se reuniram em Montevidéu, durante a 69ª Cúpula do Mercosul, para avançar no documento que define a estrutura financeira da hidrelétrica e os critérios de cobrança pelo serviço elétrico.\n\nAssinado em 1973, o Tratado de Itaipu previa uma revisão dessas bases financeiras depois de 50 anos. A energia gerada é dividida meio a meio entre os dois países. Como os paraguaios não gastam toda a fatia de 50% a que têm direito, eles defendem o aumento da tarifa cobrada pelo excedente. Já o Brasil busca o caminho contrário, a fim de garantir energia mais em conta.\n\nO acordo é essencial para trazer previsibilidade sobre a oferta de eletricidade e definir o preço final do serviço. O debate tem peso relevante para a matriz energética nacional, visto que a usina de Itaipu responde por cerca de 8% de toda a energia gasta no Brasil.",
-        "afeta": "A definição do valor da tarifa pode afetar o bolso dos consumidores brasileiros, já que o objetivo do governo federal na negociação é garantir eletricidade mais barata.",
+        "titulo": "Brasil e Paraguai tratam revisão do acordo de Itaipu como prioridade",
+        "subtitulo": "Lula e o presidente paraguaio Pedro Alliana negociam regras financeiras de Itaipu para definir preços e garantir previsibilidade na energia.",
+        "texto": "O presidente Luiz Inácio Lula da Silva se reuniu com o presidente do Paraguai, Pedro Alliana, e ambos colocaram a conclusão do Anexo C do Tratado de Itaipu como prioridade. A reunião ocorreu na manhã de sexta-feira (4), em Montevidéu, durante a 69ª Cúpula do Mercosul.\n\nAssinado em 1973, o Tratado de Itaipu dividiu a produção da usina igualmente entre os dois países e determinou uma renegociação após 50 anos. Como os paraguaios não utilizam toda a cota de 50% a que têm direito, eles querem elevar a tarifa de venda, enquanto o Brasil busca baixar o preço para quem consome a energia no país.\n\nA conclusão do Anexo C vai definir as bases financeiras da usina hidrelétrica, as regras de prestação dos serviços e o valor cobrado pela eletricidade. O acordo busca garantir previsibilidade para o fornecimento de energia, lembrando que Itaipu abastece cerca de 8% do consumo brasileiro.",
+        "afeta": "O governo brasileiro negocia para garantir energia mais barata para a população, já que a usina representa cerca de 8% da eletricidade consumida no país.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
         "data_publicacao": "2026-12-04T18:16:00",
         "glossario": [
           {
             "term": "Anexo C",
-            "meaning": "Parte do Tratado de Itaipu que estabelece as regras financeiras e a forma de cobrança pela eletricidade gerada pela usina."
+            "meaning": "Parte do Tratado de Itaipu que define as regras financeiras, os custos e o modo de precificar a energia gerada pela usina."
           },
           {
-            "term": "Tarifa",
-            "meaning": "Valor fixado para pagar por um serviço público, como o fornecimento de energia elétrica."
-          }
-        ]
-      }
-    ],
-    "geopolitica": [],
-    "bolsas": [
-      {
-        "id": "3bbc87fe360f",
-        "categoria": "BRASIL",
-        "titulo": "Brasil supera média latino-americana na contratação de jovens sem experiência profissional",
-        "subtitulo": "No Brasil, 27% das empresas dão vagas a iniciantes sem experiência prévia, superando a média regional de 17,9%, segundo pesquisa da Junior Achievement e ManpowerGroup.",
-        "texto": "No Brasil, 27% das empresas oferecem postos de trabalho para jovens sem experiência, taxa que supera a média de 17,9% registrada na América Latina. Os dados constam na pesquisa Jovens Talentos e Empresas 2026, realizada pela Junior Achievement Americas em parceria com o ManpowerGroup. O estudo também apontou que 79,7% das vagas abertas no país são para empregos estruturados ou permanentes, ante 71,6% na média regional.\n\nO levantamento consultou 7.465 jovens e 641 empregadores na América Latina e Caribe, incluindo 624 jovens e 74 empresas brasileiras. Em 2025, o desemprego entre pessoas de 15 a 24 anos no Brasil foi de 14%, taxa intermediária na comparação com a média de 12% da região. Atualmente, 69,7% dos jovens brasileiros participantes afirmam procurar oportunidades profissionais e 20,7% tentam ingressar no primeiro emprego.\n\nSegundo a pesquisa, as companhias mostram maior disposição para concluir o treinamento desses trabalhadores dentro do negócio e aproveitá-los em setores como atendimento e inovação. O cenário reflete um ambiente dinâmico: 85% das empresas ouvidas no país fizeram contratações recentes e 73% pretendem abrir novos postos de trabalho em breve.",
-        "afeta": "Jovens em início de carreira contam com maior abertura no mercado nacional, já que 52,6% das empresas consultadas admitem candidatos de 18 a 21 anos sem exigir experiência prévia. Para as empresas: As empresas buscam suprir a falta de mão de obra qualificada investindo na formação interna e valorizam profissionais com facilidade de aprendizado e adaptação.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-emprega-mais-jovens-inexperientes-que-paises-da-america-latina",
-        "data_publicacao": "2026-12-08T12:36:00",
-        "glossario": [
-          {
-            "term": "soft skills",
-            "meaning": "Habilidades pessoais e comportamentais, como facilidade para trabalhar em equipe e se comunicar bem no trabalho."
-          },
-          {
-            "term": "emprego estruturado",
-            "meaning": "Posto de trabalho formal, permanente e organizado dentro das funções da empresa."
+            "term": "Tratado de Itaipu",
+            "meaning": "Acordo firmado em 1973 entre Brasil e Paraguai para regular a parceria e o funcionamento da hidrelétrica binacional."
           }
         ]
       },
       {
-        "id": "dceebcbd7032",
-        "categoria": "BRASIL",
-        "titulo": "Brasil registra 320 casos de passageiros indisciplinados em voos após aperto em regras",
-        "subtitulo": "O país somou 320 ocorrências entre setembro e novembro. Novas punições incluem multas de até R$ 17,5 mil e proibição de voar por até 12 meses.",
-        "texto": "O Brasil teve 320 registros de passageiros indisciplinados em voos entre setembro e novembro. Do total contabilizado, 48 casos foram classificados como graves e três como gravíssimos, segundo levantamento da Associação Brasileira das Empresas Aéreas (Abear) com dados da Agência Nacional de Aviação Civil (Anac).\n\nOs registros ocorreram no período de estreia de normas mais duras contra a má conduta a bordo. Pelas regras da Anac, infrações graves ou gravíssimas podem gerar multas de até R$ 17,5 mil, cancelamento da viagem e inclusão do infrator em uma lista nacional que proíbe o embarque por até 12 meses.\n\nO controle busca preservar a segurança dos voos e a ordem nas operações aéreas. Com as novas medidas, atitudes como agressões, ameaças à tripulação ou danos à aeronave deixam de ser tratadas apenas internamente e passam a restringir o acesso do infrator a todas as companhias de voos domésticos.",
-        "afeta": "Viajantes que cometerem infrações podem pagar multas de até R$ 17,5 mil e ficar impedidos de comprar passagens ou embarcar em voos nacionais regulares por até um ano. Para as empresas: As empresas aéreas precisam barrar a venda de passagens e o embarque de quem foi suspenso, sob pena de pagar multa de R$ 70 mil se deixarem de cumprir a punição obrigatória.",
-        "fonte_nome": "g1 Economia",
-        "fonte_url": "https://g1.globo.com/economia/noticia/2026/12/08/brasil-registra-320-casos-de-passageiros-indisciplinados-em-voos-desde-setembro.ghtml",
-        "data_publicacao": "2026-12-08T17:46:37",
+        "id": "4073f5bd2d90",
+        "categoria": "POLÍTICA",
+        "titulo": "Comissão do Senado aprova projeto que torna feminicídio e estupro crimes imprescritíveis",
+        "subtitulo": "A Comissão de Constituição e Justiça do Senado aprovou proposta para que crimes de estupro e feminicídio não prescrevam com o passar dos anos.",
+        "texto": "A Comissão de Constituição e Justiça do Senado aprovou um projeto de lei que torna imprescritíveis os crimes de feminicídio, estupro e estupro de vulnerável. O texto agora segue para a Câmara dos Deputados, a menos que seja apresentado um recurso para votação no plenário do Senado.\n\nA proposta inicial da senadora licenciada Leila Barros incluía apenas os crimes de estupro. O relator, senador Fabiano Contarato, adicionou o feminicídio ao texto e citou dados que apontam cerca de 87 mil estupros no país em 2024, além de pesquisa do Ipea indicando que só 8,5% desses casos chegam às autoridades.\n\nA alteração impede que os crimes deixem de ser punidos pela passagem do tempo. Os parlamentares ressaltaram que fatores como medo e dependência financeira costumam atrasar a denúncia feita pelas vítimas.",
+        "afeta": "Caso a medida vire lei, as vítimas poderão denunciar os agressores em qualquer época, sem o risco de o prazo legal de punição expirar.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
+        "data_publicacao": "2026-12-09T20:13:00",
         "glossario": [
           {
-            "term": "Anac",
-            "meaning": "Agência Nacional de Aviação Civil, órgão federal que regula e fiscaliza as atividades de aviação civil no país."
+            "term": "Imprescritível",
+            "meaning": "Crime que pode ser julgado e punido a qualquer momento, sem prazo de validade na Justiça."
           },
           {
-            "term": "Abear",
-            "meaning": "Associação Brasileira das Empresas Aéreas, entidade que reúne companhias de aviação do país."
+            "term": "Decisão terminativa",
+            "meaning": "Aprovação em comissão que dispensa a votação de todos os senadores no plenário, exceto se houver recurso."
+          }
+        ]
+      },
+      {
+        "id": "74afb5e3ef9e",
+        "categoria": "POLÍTICA",
+        "titulo": "Comissão do Senado aprova taxa de 10,5% para a CBS a partir de 2027",
+        "subtitulo": "A Comissão de Assuntos Econômicos do Senado aprovou a taxa de 10,5% para o novo tributo federal sobre o consumo, abaixo do cálculo do TCU. O texto segue para o plenário.",
+        "texto": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), que começa a valer em 2027. O percentual ficou abaixo dos 11,3% estimados pelo Tribunal de Contas da União (TCU). A proposta foi apresentada pelo relator Eduardo Braga após acordo com o Ministério da Fazenda e ainda depende de votação no plenário do Senado.\n\nA CBS é o novo imposto federal criado pela reforma tributária para substituir o PIS, a Cofins e parte do Imposto sobre Produtos Industrializados (IPI). Para baixar a alíquota em relação ao cálculo do TCU, o relator considerou que haverá menos perdas por sonegação e inadimplência devido a novos mecanismos de fiscalização, além de usar apenas o ano de 2024 como base para as contas.\n\nA definição dessa taxa serve como referência para o novo modelo de cobrança sobre o consumo no país a partir de 2027. Segundo o Ministério da Fazenda, a taxa de 10,5% mantém o nível atual de arrecadação do governo sem exigir mudanças no orçamento, sendo que o percentual será recalculado em 2028 com base nos dados do primeiro ano de funcionamento.",
+        "afeta": "Para a cesta padrão de compras das famílias, a alíquota média efetiva estimada pelo relatório é de 7,1%, considerando reduções e isenções previstas para itens como remédios e cesta básica. Para as empresas: As empresas terão um sistema que permite abater tributos recolhidos nas etapas anteriores da produção e passarão a contar, de forma gradual a partir de 2027, com o recolhimento automático de impostos nas transações financeiras.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027",
+        "data_publicacao": "2026-12-09T18:43:00",
+        "glossario": [
+          {
+            "term": "CBS",
+            "meaning": "Contribuição sobre Bens e Serviços, novo tributo federal sobre o consumo criado pela reforma tributária."
           },
           {
-            "term": "No-fly list",
-            "meaning": "Lista oficial com os nomes de passageiros proibidos temporariamente de viajar em aeronaves comerciais."
+            "term": "Alíquota de referência",
+            "meaning": "Percentual padrão usado como base para calcular quanto de imposto será cobrado sobre produtos e serviços."
+          },
+          {
+            "term": "Split payment",
+            "meaning": "Sistema eletrônico que separa e recolhe o valor do imposto na hora em que o pagamento da compra é realizado."
+          }
+        ]
+      }
+    ],
+    "geopolitica": [
+      {
+        "id": "3ed72de81f2b",
+        "categoria": "MUNDO",
+        "titulo": "Ataque aéreo de Israel mata líder militar do Hamas na cidade de Gaza",
+        "subtitulo": "Forças israelenses confirmaram a morte de Nafez Sbeih em bombardeio na Faixa de Gaza. A ação deixou seis mortos, incluindo duas crianças, e 12 feridos.",
+        "texto": "As forças armadas de Israel realizaram um ataque aéreo na madrugada de domingo que atingiu um prédio residencial na cidade de Gaza e matou Nafez Sbeih, líder da ala armada do Hamas. Representantes do grupo palestino confirmaram a morte do líder e de outro integrante, Malek Shubair. O ataque também provocou a morte de outras pessoas no local, entre elas duas crianças de 6 e 17 anos, além de ferir 12 pessoas.\n\nIsrael e o Hamas acertaram um cessar-fogo com mediação dos Estados Unidos em outubro de 2025, mas os dois lados acusam um ao outro de desrespeitar o acordo. Desde o início do conflito armado em outubro de 2023, mais de 74 mil palestinos morreram em Gaza, sendo 1.739 mortes registradas após o início do cessar-fogo, conforme dados do Ministério da Saúde local. Do lado israelense, cerca de 1,2 mil pessoas foram mortas no ataque inicial de 2023.\n\nO episódio marca a eliminação do quinto líder militar do Hamas por Israel desde o início da guerra e demonstra a fragilidade da trégua em vigor, em meio a operações militares contínuas e acusações mútuas de descumprimento do cessar-fogo na região.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
+        "data_publicacao": "2026-12-06T20:04:00",
+        "glossario": [
+          {
+            "term": "Hamas",
+            "meaning": "Organização política e militar palestina que atua na Faixa de Gaza."
+          },
+          {
+            "term": "Cessar-fogo",
+            "meaning": "Acordo firmado entre partes em conflito para suspender temporariamente ou encerrar ações armadas."
+          }
+        ]
+      },
+      {
+        "id": "ca615f2a0b8d",
+        "categoria": "MUNDO",
+        "titulo": "Corte de apelação de Paris confirma condenação de Nicolas Sarkozy",
+        "subtitulo": "A Justiça francesa manteve a condenação do ex-presidente Nicolas Sarkozy por conspiração criminosa em caso sobre verbas eleitorais da Líbia.",
+        "texto": "O Tribunal de Apelação de Paris confirmou a condenação do ex-presidente da França Nicolas Sarkozy por conspiração criminosa. O caso envolve tentativas de levantar recursos na Líbia para sua campanha política. Ao mesmo tempo, a corte julgou Sarkozy inocente da acusação de corrupção, apontando a imunidade presidencial da qual ele dispunha na época.\n\nSarkozy governou a França de 2007 a 2012 e sempre negou ter cometido irregularidades. Ele se tornou o primeiro líder francês do pós-guerra a ser preso após receber uma pena de cinco anos em 2025. O político passou 20 dias na prisão La Santé, em Paris, até ser liberado para aguardar a análise do recurso sobre o suposto recebimento de milhões da Líbia na gestão de Muammar Kaddafi.\n\nA resolução do tribunal conclui anos de litígios judiciais a respeito do financiamento da campanha presidencial de 2007. Embora o juiz Olivier Géron tenha descartado a prisão imediata de Sarkozy e de outros envolvidos, o ex-presidente ainda corre o risco de voltar à cadeia em data posterior.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
+        "data_publicacao": "2026-11-30T16:52:00",
+        "glossario": [
+          {
+            "term": "Imunidade presidencial",
+            "meaning": "Proteção jurídica que resguarda o chefe de Estado contra certos processos judiciais durante o exercício do cargo."
+          },
+          {
+            "term": "Corte de apelação",
+            "meaning": "Tribunal que reexamina julgamentos e recursos contra decisões tomadas por instâncias anteriores."
+          }
+        ]
+      }
+    ],
+    "bolsas": [
+      {
+        "id": "c56f2a7d4fe9",
+        "categoria": "BRASIL",
+        "titulo": "Sul e Sudeste reúnem 70% dos data centers em funcionamento no Brasil",
+        "subtitulo": "Um estudo inédito mostra que o Brasil possui 535 data centers espalhados por 128 cidades, com forte concentração nas regiões Sul e Sudeste.",
+        "texto": "Um levantamento inédito do Cetic.br e do NIC.br revelou que o Brasil conta com 535 data centers em operação em 128 municípios. As regiões Sul e Sudeste concentram 70% dessas estruturas, reunindo a maior parte das unidades mais novas e os centros de processamento de grande porte.\n\nAs empresas escolhem locais com conexões robustas de internet, fornecimento estável de energia e acesso à água para o resfriamento das máquinas. Em razão desses fatores, 89 instalações de grande porte estão concentradas nas cidades de São Paulo, Campinas e Rio de Janeiro, enquanto Fortaleza se consolida como a principal referência na Região Nordeste.\n\nA busca por processamento e armazenamento digital cresce em ritmo acelerado com o avanço da inteligência artificial e da computação em nuvem. No entanto, essas instalações geram impactos territoriais devido ao alto consumo de eletricidade e água, além de a comunidade científica enfrentar limitações e filas para acessar equipamentos públicos modernos.",
+        "afeta": "A expansão dessas estruturas gerou pouco impacto no número de vagas diretas de trabalho, que subiu 11% entre 2015 e 2024 e manteve o foco em profissionais de tecnologia da informação altamente qualificados. Para as empresas: O crescimento do setor pode estimular negócios de construção civil, refrigeração e transmissão de energia, mas também tende a pressionar os fornecedores nacionais de equipamentos.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
+        "data_publicacao": "2026-12-09T15:31:00",
+        "glossario": [
+          {
+            "term": "Data center",
+            "meaning": "Local físico preparado para abrigar servidores e sistemas que armazenam, processam e distribuem dados digitais."
+          },
+          {
+            "term": "Serviço de nuvem",
+            "meaning": "Modelo que permite guardar arquivos e rodar programas pela internet sem depender da memória física do próprio computador."
           }
         ]
       }

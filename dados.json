@@ -1,254 +1,205 @@
 {
-  "atualizado_em_utc": "2026-12-10T00:53:19Z",
+  "atualizado_em_utc": "2026-12-11T03:23:57Z",
   "editorias": {
     "hoje": [
       {
-        "id": "c0eb0f962e11",
+        "id": "84e518944fee",
         "categoria": "BRASIL",
-        "titulo": "Copom mantém taxa Selic em 13,75% ao ano pela segunda vez consecutiva",
-        "subtitulo": "O Banco Central manteve os juros básicos em 13,75% ao ano devido a incertezas com a inflação, a taxa de câmbio e o cenário externo.",
-        "texto": "O Comitê de Política Monetária (Copom), órgão do Banco Central que define os juros, decidiu manter a taxa Selic em 13,75% ao ano por decisão unânime. Essa é a segunda reunião consecutiva em que a taxa básica de juros da economia não sofre alterações.\n\nA taxa esteve em 15% ao ano entre junho de 2025 e março de 2026, nível que representava a maior taxa em quase duas décadas, passando depois por cinco cortes até setembro. O Banco Central interrompeu as reduções diante do aumento de incertezas causadas pela guerra no Oriente Médio, pelo fenômeno climático El Niño, pela recente instabilidade cambial e pela elevação dos juros básicos nos Estados Unidos.\n\nA Selic funciona como a taxa de referência para a economia brasileira e é o principal instrumento da autoridade monetária para conter a alta dos preços. Atualmente, o IPCA-15 acumulado em doze meses está em 4,64%, patamar acima do teto de 4,5% estabelecido pelo sistema de metas de inflação.",
-        "afeta": "A manutenção da Selic em nível alto mantém o crédito mais caro para os consumidores, o que desestimula as compras e favorece a poupança. Para as empresas: Com custos de empréstimos e financiamentos elevados, as empresas encontram crédito mais caro, o que freia a produção e os investimentos.",
+        "titulo": "Trabuco confirma permanência dos chefes da Receita Federal e da PGFN",
+        "subtitulo": "O futuro ministro da Fazenda decidiu manter Robinson Barreirinhas na Receita Federal e Anelize Ruas na PGFN durante a próxima gestão.",
+        "texto": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, manterá Robinson Barreirinhas no comando da Receita Federal e Anelize Lenzi Ruas de Almeida na liderança da Procuradoria-Geral da Fazenda Nacional (PGFN). A permanência de ambos foi confirmada pelo Ministério da Fazenda em comunicado oficial nesta quinta-feira (10).\n\nRobinson Barreirinhas atua há quatro anos no cargo e conduz a aplicação da reforma tributária sobre o consumo. Já Anelize Ruas é servidora de carreira da PGFN, órgão que recuperou R$ 66,1 bilhões em dívidas em 2025, além de R$ 1,9 bilhão referentes ao Fundo de Garantia do Tempo de Serviço (FGTS).\n\nA decisão dá continuidade às ações em curso no governo federal, como o combate a fraudes fiscais, a recuperação de valores devidos aos cofres públicos e a execução das novas regras tributárias do país.",
+        "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-        "data_publicacao": "2026-12-09T21:57:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+        "data_publicacao": "2026-12-10T21:53:00",
         "glossario": [
           {
-            "term": "Copom",
-            "meaning": "Comitê de Política Monetária do Banco Central, responsável por definir os juros básicos do país."
+            "term": "PGFN",
+            "meaning": "Procuradoria-Geral da Fazenda Nacional, órgão que cobra valores devidos ao governo federal e representa a União em questões fiscais."
           },
           {
-            "term": "Taxa Selic",
-            "meaning": "Taxa básica de juros da economia brasileira, que serve de referência para outras taxas de mercado."
-          },
-          {
-            "term": "Federal Reserve (Fed)",
-            "meaning": "Banco Central dos Estados Unidos, órgão que define a política monetária norte-americana."
-          },
-          {
-            "term": "IPCA",
-            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, indicador oficial que mede a inflação no Brasil."
+            "term": "Dívida ativa",
+            "meaning": "Registro oficial de dívidas que pessoas ou empresas acumularam com o governo após o prazo de pagamento vencer."
           }
         ]
       },
       {
-        "id": "a2100ae040d6",
+        "id": "b3b72102daa6",
         "categoria": "BRASIL",
-        "titulo": "Emprego na indústria recua 0,5% em outubro e atinge o menor nível em mais de dois anos",
-        "subtitulo": "O emprego industrial caiu pelo terceiro mês seguido e atingiu o menor patamar desde julho de 2024, de acordo com dados divulgados pela CNI.",
-        "texto": "O número de trabalhadores empregados na indústria de transformação caiu 0,5% em outubro na comparação com setembro, segundo os Indicadores Industriais da CNI (Confederação Nacional da Indústria). Esta foi a terceira queda consecutiva do indicador, que já acumula um recuo de 1,1% desde agosto e chegou ao nível mais baixo registrado desde julho de 2024.\n\nO resultado negativo no emprego acompanha a perda de ritmo geral do setor no mesmo mês. Em outubro, o faturamento das fábricas caiu 1,3%, as horas trabalhadas recuaram 0,2% e o uso das instalações industriais baixou para 76,1%. Na comparação com outubro de 2025, a perda de postos de trabalho no setor foi de 1,3%.\n\nSegundo a CNI, o fechamento de postos de trabalho decorre da baixa atividade fabril e do pessimismo dos empresários. A entidade também afirma que a forte entrada de produtos importados, por vezes em condições desleais, gerou acúmulo de mercadorias encalhadas no estoque, o que levou à desaceleração da produção e, por consequência, ao corte de empregos.",
-        "afeta": "Os profissionais da indústria enfrentaram um recuo de 0,4% no rendimento médio e de 0,9% na massa salarial total em outubro, em meio a um mercado com menos contratações. Para as empresas: As fábricas operaram com menor ritmo de produção, faturamento em queda de 1,3% no mês e estoques acumulados diante da forte concorrência de itens importados.",
+        "titulo": "INSS alerta para tentativas de golpe na prova de vida de aposentados e pensionistas",
+        "subtitulo": "O INSS avisou que não liga nem envia links pedindo dados para a prova de vida e orienta beneficiários a buscarem apenas canais oficiais.",
+        "texto": "O Instituto Nacional do Seguro Social (INSS) emitiu um alerta sobre o aumento de tentativas de golpe envolvendo a prova de vida. O órgão destacou que não faz ligações telefônicas, não envia links solicitando comprovação e não manda representantes às residências dos segurados para pedir senhas, documentos ou dados bancários.\n\nAtualmente, a confirmação ocorre de maneira automática pelo cruzamento de bancos de dados públicos. Em 2026, mais de 22,4 milhões de benefícios foram validados pelo compartilhamento de dados com a Justiça Eleitoral. O órgão esclareceu que a presença na votação serve como comprovação, mas a ausência nas urnas não bloqueia e nem cancela o benefício.\n\nCriminosos usam o medo do corte de renda para enganar segurados com mensagens falsas e links perigosos. Conhecer as regras de segurança impede que beneficiários entreguem dados confidenciais a golpistas ou façam pagamentos indevidos para liberar um direito legítimo.",
+        "afeta": "Aposentados e pensionistas precisam ignorar mensagens com links suspeitos e conferir a situação cadastral diretamente pelo aplicativo Meu INSS ou pelo telefone 135.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
-        "data_publicacao": "2026-12-09T20:58:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+        "data_publicacao": "2026-12-10T20:54:00",
         "glossario": [
           {
-            "term": "CNI",
-            "meaning": "Confederação Nacional da Indústria, organização que representa os interesses dos empresários e das fábricas no país."
+            "term": "Prova de vida",
+            "meaning": "Procedimento periódico que comprova que a pessoa que recebe o benefício está viva para manter os pagamentos regulares."
           },
           {
-            "term": "Massa salarial",
-            "meaning": "Soma de todos os salários pagos aos trabalhadores de um setor em determinado período."
-          },
-          {
-            "term": "Utilização da capacidade instalada",
-            "meaning": "Percentual que mostra quanto das máquinas e do espaço das fábricas está sendo realmente usado na produção."
+            "term": "CadÚnico",
+            "meaning": "Cadastro Único, registro do governo federal que reúne dados sobre famílias de baixa renda no Brasil."
           }
         ]
       },
       {
-        "id": "c56f2a7d4fe9",
+        "id": "525e81822bb6",
         "categoria": "BRASIL",
-        "titulo": "Sul e Sudeste reúnem 70% dos data centers em funcionamento no Brasil",
-        "subtitulo": "Um estudo inédito mostra que o Brasil possui 535 data centers espalhados por 128 cidades, com forte concentração nas regiões Sul e Sudeste.",
-        "texto": "Um levantamento inédito do Cetic.br e do NIC.br revelou que o Brasil conta com 535 data centers em operação em 128 municípios. As regiões Sul e Sudeste concentram 70% dessas estruturas, reunindo a maior parte das unidades mais novas e os centros de processamento de grande porte.\n\nAs empresas escolhem locais com conexões robustas de internet, fornecimento estável de energia e acesso à água para o resfriamento das máquinas. Em razão desses fatores, 89 instalações de grande porte estão concentradas nas cidades de São Paulo, Campinas e Rio de Janeiro, enquanto Fortaleza se consolida como a principal referência na Região Nordeste.\n\nA busca por processamento e armazenamento digital cresce em ritmo acelerado com o avanço da inteligência artificial e da computação em nuvem. No entanto, essas instalações geram impactos territoriais devido ao alto consumo de eletricidade e água, além de a comunidade científica enfrentar limitações e filas para acessar equipamentos públicos modernos.",
-        "afeta": "A expansão dessas estruturas gerou pouco impacto no número de vagas diretas de trabalho, que subiu 11% entre 2015 e 2024 e manteve o foco em profissionais de tecnologia da informação altamente qualificados. Para as empresas: O crescimento do setor pode estimular negócios de construção civil, refrigeração e transmissão de energia, mas também tende a pressionar os fornecedores nacionais de equipamentos.",
+        "titulo": "Câmara do DF aprova projetos para vender ou federalizar o BRB",
+        "subtitulo": "Deputados distritais autorizaram a transferência do controle do BRB para o governo federal ou a venda para o setor privado. Medida busca socorrer o banco após crise.",
+        "texto": "A Câmara Legislativa do Distrito Federal aprovou dois projetos enviados pelo governo local que permitem repassar o controle acionário do Banco de Brasília (BRB) para uma instituição federal ou vendê-lo para o setor privado. O projeto de lei foi aprovado em definitivo, enquanto a proposta de emenda à Lei Orgânica passou em primeiro turno e deve ter uma segunda votação.\n\nA iniciativa tenta reorganizar o BRB após o banco sofrer perdas bilionárias em negócios com o Banco Master, caso investigado pela Polícia Federal desde o fim de 2025. Por causa da crise e da falta de publicação do balanço daquele ano, a instituição teve o registro de companhia aberta suspenso pela Comissão de Valores Mobiliários (CVM).\n\nO processo decide o futuro da instituição responsável pelas contas públicas do Distrito Federal e por programas de fomento da região. O texto aprovado prioriza passar a instituição para o governo federal, mas autoriza a venda direta a empresas particulares se essa primeira opção não der certo.",
+        "afeta": "Para os funcionários concursados do banco, o projeto aprovado exige a manutenção de todos os contratos e proíbe demissões sem justa causa. Para as empresas: Empresas privadas interessadas em adquirir o banco poderão assumir o negócio quitando dívidas ou injetando recursos para recuperar a instituição, caso a opção federal não se concretize.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
-        "data_publicacao": "2026-12-09T15:31:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
+        "data_publicacao": "2026-12-10T14:55:00",
         "glossario": [
           {
-            "term": "Data center",
-            "meaning": "Local físico preparado para abrigar servidores e sistemas que armazenam, processam e distribuem dados digitais."
+            "term": "Federalização",
+            "meaning": "Processo em que o governo federal ou um órgão da União assume o controle de uma instituição ou empresa que pertencia a um estado ou ao Distrito Federal."
           },
           {
-            "term": "Serviço de nuvem",
-            "meaning": "Modelo que permite guardar arquivos e rodar programas pela internet sem depender da memória física do próprio computador."
+            "term": "CVM",
+            "meaning": "Comissão de Valores Mobiliários, órgão público que fiscaliza e regulamenta o mercado financeiro e a negociação de ações de empresas no Brasil."
           }
         ]
       },
       {
-        "id": "962cb77058b0",
+        "id": "63a831db8c1d",
         "categoria": "BRASIL",
-        "titulo": "Poupança registra retirada recorde de R$ 14,74 bilhões em novembro",
-        "subtitulo": "Os saques na caderneta superaram os depósitos em R$ 14,74 bilhões no mês passado. Esse foi o pior resultado para novembro desde 1995.",
-        "texto": "Em novembro, os brasileiros sacaram R$ 14,74 bilhões a mais do que depositaram na caderneta de poupança, segundo informações divulgadas pelo Banco Central. Ao longo do mês, as retiradas somaram R$ 359,17 bilhões, enquanto os depósitos alcançaram R$ 344,43 bilhões. Trata-se do pior desempenho para o período desde o início da série histórica, em 1995.\n\nA saída líquida em novembro superou o resultado negativo de outubro, de R$ 8,88 bilhões, e ficou cerca de cinco vezes acima da registrada em novembro de 2025, de R$ 2,86 bilhões. No acumulado de janeiro a novembro, a poupança soma R$ 90,05 bilhões em perdas líquidas, montante que já ultrapassa o total retirado ao longo de todo o ano anterior.\n\nO patamar atual da taxa básica de juros, a Selic, fixada em 13,75% ao ano, diminui a atratividade da poupança. Isso acontece porque outros investimentos, a exemplo de títulos públicos e aplicações vinculadas ao CDI, oferecem remunerações superiores.",
-        "afeta": "Com os juros elevados, as pessoas encontram rendimentos maiores em opções como títulos públicos e investimentos atrelados ao CDI do que na caderneta de poupança.",
+        "titulo": "Proibição de propaganda de bets faz setor de serviços cair 0,3% em outubro",
+        "subtitulo": "O setor de serviços recuou 0,3% em outubro após o fim da publicidade de apostas online, que atingiu TVs, portais e agências.",
+        "texto": "O setor de serviços no Brasil recuou 0,3% em outubro na comparação com setembro, de acordo com a Pesquisa Mensal de Serviços do IBGE. Três dos cinco segmentos acompanhados registraram queda, puxados principalmente pela retração nos setores de publicidade e comunicação.\n\nA proibição das apostas virtuais começou a valer no país em 25 de setembro. As empresas do segmento de apostas investiam quantias elevadas em anúncios, que eram fontes relevantes de receita para canais de televisão aberta, portais de notícias e agências de mídia digital.\n\nO setor de serviços serve como termômetro da economia porque concentra atividades que geram muitos empregos. Com a queda de outubro, o setor ficou 1% abaixo do seu ápice histórico, alcançado em outubro de 2025, desacelerando o crescimento acumulado no período de doze meses.",
+        "afeta": "Especialistas apontam que a renda antes direcionada a apostas tende a ir para outras compras, poupança ou quitação de dívidas, embora o IBGE ressalte que ainda não há como confirmar para onde esse dinheiro foi. Para as empresas: Veículos de mídia, como TVs abertas e provedores de conteúdo na internet, além de agências de publicidade digital, perderam receitas importantes com o término das propagandas de apostas.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
-        "data_publicacao": "2026-12-09T13:41:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
+        "data_publicacao": "2026-12-10T14:21:00",
         "glossario": [
           {
-            "term": "Selic",
-            "meaning": "Taxa básica de juros da economia brasileira, utilizada pelo Banco Central para controlar a inflação e orientar o mercado financeiro."
+            "term": "Pesquisa Mensal de Serviços (PMS)",
+            "meaning": "Levantamento feito pelo IBGE que acompanha todo mês o faturamento e a evolução do setor de serviços no país."
           },
           {
-            "term": "CDI",
-            "meaning": "Sigla para Certificado de Depósito Interbancário, taxa de empréstimos entre bancos que serve de referência de rentabilidade para vários investimentos."
-          },
-          {
-            "term": "Copom",
-            "meaning": "Comitê de Política Monetária, grupo do Banco Central que define a taxa Selic."
+            "term": "Bets",
+            "meaning": "Empresas que atuavam oferecendo apostas esportivas e jogos pela internet."
           }
         ]
       }
     ],
     "brasil": [
       {
-        "id": "c0eb0f962e11",
+        "id": "84e518944fee",
         "categoria": "BRASIL",
-        "titulo": "Copom mantém taxa Selic em 13,75% ao ano pela segunda vez consecutiva",
-        "subtitulo": "O Banco Central manteve os juros básicos em 13,75% ao ano devido a incertezas com a inflação, a taxa de câmbio e o cenário externo.",
-        "texto": "O Comitê de Política Monetária (Copom), órgão do Banco Central que define os juros, decidiu manter a taxa Selic em 13,75% ao ano por decisão unânime. Essa é a segunda reunião consecutiva em que a taxa básica de juros da economia não sofre alterações.\n\nA taxa esteve em 15% ao ano entre junho de 2025 e março de 2026, nível que representava a maior taxa em quase duas décadas, passando depois por cinco cortes até setembro. O Banco Central interrompeu as reduções diante do aumento de incertezas causadas pela guerra no Oriente Médio, pelo fenômeno climático El Niño, pela recente instabilidade cambial e pela elevação dos juros básicos nos Estados Unidos.\n\nA Selic funciona como a taxa de referência para a economia brasileira e é o principal instrumento da autoridade monetária para conter a alta dos preços. Atualmente, o IPCA-15 acumulado em doze meses está em 4,64%, patamar acima do teto de 4,5% estabelecido pelo sistema de metas de inflação.",
-        "afeta": "A manutenção da Selic em nível alto mantém o crédito mais caro para os consumidores, o que desestimula as compras e favorece a poupança. Para as empresas: Com custos de empréstimos e financiamentos elevados, as empresas encontram crédito mais caro, o que freia a produção e os investimentos.",
+        "titulo": "Trabuco confirma permanência dos chefes da Receita Federal e da PGFN",
+        "subtitulo": "O futuro ministro da Fazenda decidiu manter Robinson Barreirinhas na Receita Federal e Anelize Ruas na PGFN durante a próxima gestão.",
+        "texto": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, manterá Robinson Barreirinhas no comando da Receita Federal e Anelize Lenzi Ruas de Almeida na liderança da Procuradoria-Geral da Fazenda Nacional (PGFN). A permanência de ambos foi confirmada pelo Ministério da Fazenda em comunicado oficial nesta quinta-feira (10).\n\nRobinson Barreirinhas atua há quatro anos no cargo e conduz a aplicação da reforma tributária sobre o consumo. Já Anelize Ruas é servidora de carreira da PGFN, órgão que recuperou R$ 66,1 bilhões em dívidas em 2025, além de R$ 1,9 bilhão referentes ao Fundo de Garantia do Tempo de Serviço (FGTS).\n\nA decisão dá continuidade às ações em curso no governo federal, como o combate a fraudes fiscais, a recuperação de valores devidos aos cofres públicos e a execução das novas regras tributárias do país.",
+        "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/copom-mantem-juros-basicos-em-1375-ao-ano-por-segunda-vez-seguida",
-        "data_publicacao": "2026-12-09T21:57:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
+        "data_publicacao": "2026-12-10T21:53:00",
         "glossario": [
           {
-            "term": "Copom",
-            "meaning": "Comitê de Política Monetária do Banco Central, responsável por definir os juros básicos do país."
+            "term": "PGFN",
+            "meaning": "Procuradoria-Geral da Fazenda Nacional, órgão que cobra valores devidos ao governo federal e representa a União em questões fiscais."
           },
           {
-            "term": "Taxa Selic",
-            "meaning": "Taxa básica de juros da economia brasileira, que serve de referência para outras taxas de mercado."
-          },
-          {
-            "term": "Federal Reserve (Fed)",
-            "meaning": "Banco Central dos Estados Unidos, órgão que define a política monetária norte-americana."
-          },
-          {
-            "term": "IPCA",
-            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, indicador oficial que mede a inflação no Brasil."
+            "term": "Dívida ativa",
+            "meaning": "Registro oficial de dívidas que pessoas ou empresas acumularam com o governo após o prazo de pagamento vencer."
           }
         ]
       },
       {
-        "id": "962cb77058b0",
-        "categoria": "BRASIL",
-        "titulo": "Poupança registra retirada recorde de R$ 14,74 bilhões em novembro",
-        "subtitulo": "Os saques na caderneta superaram os depósitos em R$ 14,74 bilhões no mês passado. Esse foi o pior resultado para novembro desde 1995.",
-        "texto": "Em novembro, os brasileiros sacaram R$ 14,74 bilhões a mais do que depositaram na caderneta de poupança, segundo informações divulgadas pelo Banco Central. Ao longo do mês, as retiradas somaram R$ 359,17 bilhões, enquanto os depósitos alcançaram R$ 344,43 bilhões. Trata-se do pior desempenho para o período desde o início da série histórica, em 1995.\n\nA saída líquida em novembro superou o resultado negativo de outubro, de R$ 8,88 bilhões, e ficou cerca de cinco vezes acima da registrada em novembro de 2025, de R$ 2,86 bilhões. No acumulado de janeiro a novembro, a poupança soma R$ 90,05 bilhões em perdas líquidas, montante que já ultrapassa o total retirado ao longo de todo o ano anterior.\n\nO patamar atual da taxa básica de juros, a Selic, fixada em 13,75% ao ano, diminui a atratividade da poupança. Isso acontece porque outros investimentos, a exemplo de títulos públicos e aplicações vinculadas ao CDI, oferecem remunerações superiores.",
-        "afeta": "Com os juros elevados, as pessoas encontram rendimentos maiores em opções como títulos públicos e investimentos atrelados ao CDI do que na caderneta de poupança.",
+        "id": "7bd681889dfe",
+        "categoria": "POLÍTICA",
+        "titulo": "Senado aprova pacote fiscal com taxa para gigantes da tecnologia e texto volta à Câmara",
+        "subtitulo": "O Senado aprovou projeto que cria tributo para grandes plataformas digitais e taxa investimentos antes isentos. A proposta volta para análise dos deputados federais.",
+        "texto": "O Senado aprovou o projeto de lei do novo pacote fiscal do governo por 47 votos a 25. A proposta taxa grandes empresas de tecnologia, eleva a tributação dos bancos e começa a cobrar Imposto de Renda de pessoas físicas sobre papéis como LCI, LCA, CRI e CRA. Como o relator fez alterações de mérito, o texto precisará ser votado novamente pela Câmara dos Deputados.\n\nA proposta faz parte de um plano do governo federal para aumentar as receitas públicas, com expectativa de arrecadar cerca de R$ 18 bilhões no próximo ano. O texto já tinha passado pela Câmara, mas recebeu mudanças no Senado, incluindo novas regras de desconto na taxa para serviços digitais considerados essenciais.\n\nA medida busca atualizar as regras tributárias para a economia digital global e reforçar o caixa do governo federal. Segundo o texto, apenas grandes grupos empresariais internacionais serão atingidos pelo novo tributo digital, além de prever maior contribuição de instituições financeiras.",
+        "afeta": "Pessoas físicas que investirem em novos títulos imobiliários e do agronegócio (LCI, LCA, CRI e CRA) passarão a pagar 5% de Imposto de Renda sobre os rendimentos. As aplicações feitas antes da publicação da lei continuam isentas. Para as empresas: Grandes empresas de tecnologia com faturamento global superior a R$ 3 bilhões pagarão uma taxa geral de 5% sobre a receita bruta obtida no Brasil. Já os bancos terão a alíquota da CSLL elevada de 20% para 25%.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/poupanca-tem-maior-retirada-em-novembro-desde-1995",
-        "data_publicacao": "2026-12-09T13:41:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara",
+        "data_publicacao": "2026-12-10T20:35:00",
         "glossario": [
           {
-            "term": "Selic",
-            "meaning": "Taxa básica de juros da economia brasileira, utilizada pelo Banco Central para controlar a inflação e orientar o mercado financeiro."
+            "term": "Cide-Digital",
+            "meaning": "Contribuição sobre Serviços Digitais criada para cobrar tributo sobre a receita obtida no país por grandes companhias de tecnologia."
           },
           {
-            "term": "CDI",
-            "meaning": "Sigla para Certificado de Depósito Interbancário, taxa de empréstimos entre bancos que serve de referência de rentabilidade para vários investimentos."
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, um imposto federal pago pelas empresas sobre o resultado positivo de seus negócios."
           },
           {
-            "term": "Copom",
-            "meaning": "Comitê de Política Monetária, grupo do Banco Central que define a taxa Selic."
+            "term": "LCI e LCA",
+            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, tipos de investimento em renda fixa voltados a financiar esses dois setores da economia."
           }
         ]
       },
       {
         "id": "e3e190f0a16b",
         "categoria": "POLÍTICA",
-        "titulo": "Relator retira imposto de renda mínimo do agro e altera pacote fiscal na Câmara",
-        "subtitulo": "O deputado Claudio Cajado retirou a taxa de 10% sobre produtores rurais de alta renda, mas manteve tributos sobre grandes empresas de tecnologia, bancos e investimentos.",
-        "texto": "O relator do pacote fiscal na Câmara dos Deputados, Claudio Cajado, retirou do projeto de lei a cobrança de um Imposto de Renda mínimo de 10% para produtores rurais com renda anual superior a R$ 600 mil. Em razão dessa alteração, a arrecadação prevista com a proposta será menor.\n\nA medida integra o projeto de lei 6155/2026, analisado em regime de urgência pelos deputados. O parecer também reuniu regras de uma medida provisória sobre o Imposto Seletivo, tributo voltado a itens nocivos à saúde ou à natureza que entrará em vigor a partir de fevereiro de 2027.\n\nA decisão mexe nas contas do plano econômico do governo ao reduzir o valor que se pretendia arrecadar com o setor rural, mantendo a cobrança sobre o setor financeiro e serviços de tecnologia.",
-        "afeta": "Pessoas físicas que investirem em papéis como LCI, CRI, LCA e CRA emitidos após a publicação da lei passarão a pagar 5% de Imposto de Renda sobre os ganhos. Para as empresas: Os bancos terão aumento de 20% para 25% na alíquota da CSLL, enquanto grandes companhias de tecnologia que faturam mais de R$ 3 bilhões globais por ano pagarão 5% sobre a receita bruta brasileira.",
+        "titulo": "Relator retira imposto para produtores rurais de alta renda do pacote fiscal",
+        "subtitulo": "O relator Claudio Cajado retirou a tributação mínima sobre o agro do pacote fiscal. A proposta mantém cobranças sobre grandes empresas de tecnologia e bancos.",
+        "texto": "O deputado Claudio Cajado, relator do novo pacote fiscal na Câmara dos Deputados, retirou do texto a cobrança de um Imposto de Renda mínimo de 10% para produtores rurais com rendimento anual superior a R$ 600 mil. Em razão dessa alteração, o total de arrecadação previsto pelo governo com a medida deve diminuir.\n\nA mudança integra o relatório do projeto de lei 6155/2026, que tramita com prioridade no plenário. O texto também absorveu regras do Imposto Seletivo, tributo criado para desestimular o consumo de produtos nocivos à saúde e à natureza a partir de 2 de fevereiro de 2027, mantendo cobrança de 37,5% sobre produtos derivados do tabaco.\n\nA proposta define como o governo vai arrecadar recursos no país. Apesar de abrir mão da tributação sobre os produtores rurais de alta renda, o projeto preserva novas cobranças para cobrir as contas públicas, direcionadas a bancos, grandes companhias digitais e investidores pessoas físicas.",
+        "afeta": "Pessoas físicas que aplicarem em títulos como LCI, LCA, CRI e CRA passarão a pagar 5% de Imposto de Renda, ficando preservada a isenção de papéis emitidos antes da publicação da norma. Para as empresas: Os bancos terão elevação da Contribuição Social sobre o Lucro Líquido de 20% para 25%, enquanto plataformas digitais com receita global acima de R$ 3 bilhões pagarão tributo de até 5% no país.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
         "data_publicacao": "2026-12-09T22:49:00",
         "glossario": [
           {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, tributo federal pago pelas empresas com base no lucro que obtêm."
+            "term": "LCI e LCA",
+            "meaning": "Títulos de investimentos usados para direcionar recursos aos setores imobiliário e agropecuário."
           },
           {
-            "term": "LCI e LCA",
-            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, títulos de investimento de renda fixa ligados à moradia e ao campo."
+            "term": "CRI e CRA",
+            "meaning": "Papéis emitidos no mercado financeiro lastreados em dívidas dos setores de imóveis e agronegócio."
+          },
+          {
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, imposto federal cobrado sobre o ganho financeiro final das empresas."
           },
           {
             "term": "CIDE-Digital",
-            "meaning": "Contribuição criada para cobrar impostos sobre os serviços prestados por grandes plataformas virtuais no país."
+            "meaning": "Tributo proposto para incidir sobre o faturamento de grandes plataformas de tecnologia que atuam no Brasil."
           }
         ]
       }
     ],
     "mundo": [
       {
-        "id": "a2100ae040d6",
-        "categoria": "BRASIL",
-        "titulo": "Emprego na indústria recua 0,5% em outubro e atinge o menor nível em mais de dois anos",
-        "subtitulo": "O emprego industrial caiu pelo terceiro mês seguido e atingiu o menor patamar desde julho de 2024, de acordo com dados divulgados pela CNI.",
-        "texto": "O número de trabalhadores empregados na indústria de transformação caiu 0,5% em outubro na comparação com setembro, segundo os Indicadores Industriais da CNI (Confederação Nacional da Indústria). Esta foi a terceira queda consecutiva do indicador, que já acumula um recuo de 1,1% desde agosto e chegou ao nível mais baixo registrado desde julho de 2024.\n\nO resultado negativo no emprego acompanha a perda de ritmo geral do setor no mesmo mês. Em outubro, o faturamento das fábricas caiu 1,3%, as horas trabalhadas recuaram 0,2% e o uso das instalações industriais baixou para 76,1%. Na comparação com outubro de 2025, a perda de postos de trabalho no setor foi de 1,3%.\n\nSegundo a CNI, o fechamento de postos de trabalho decorre da baixa atividade fabril e do pessimismo dos empresários. A entidade também afirma que a forte entrada de produtos importados, por vezes em condições desleais, gerou acúmulo de mercadorias encalhadas no estoque, o que levou à desaceleração da produção e, por consequência, ao corte de empregos.",
-        "afeta": "Os profissionais da indústria enfrentaram um recuo de 0,4% no rendimento médio e de 0,9% na massa salarial total em outubro, em meio a um mercado com menos contratações. Para as empresas: As fábricas operaram com menor ritmo de produção, faturamento em queda de 1,3% no mês e estoques acumulados diante da forte concorrência de itens importados.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/emprego-na-industria-cai-05-e-atinge-menor-nivel-em-dois-anos",
-        "data_publicacao": "2026-12-09T20:58:00",
-        "glossario": [
-          {
-            "term": "CNI",
-            "meaning": "Confederação Nacional da Indústria, organização que representa os interesses dos empresários e das fábricas no país."
-          },
-          {
-            "term": "Massa salarial",
-            "meaning": "Soma de todos os salários pagos aos trabalhadores de um setor em determinado período."
-          },
-          {
-            "term": "Utilização da capacidade instalada",
-            "meaning": "Percentual que mostra quanto das máquinas e do espaço das fábricas está sendo realmente usado na produção."
-          }
-        ]
-      },
-      {
-        "id": "a6976576ae88",
+        "id": "e73a1effadbd",
         "categoria": "MUNDO",
-        "titulo": "Exército dos EUA executa Nidal Hasan por fuzilamento após massacre em base militar",
-        "subtitulo": "Nidal Hasan foi executado por pelotão de fuzilamento no Texas pelo ataque de 2009. Esta foi a primeira execução das Forças Armadas dos EUA em 65 anos.",
-        "texto": "Um pelotão de fuzilamento do Exército dos Estados Unidos executou Nidal Hasan, de 56 anos, em uma base militar no Texas. Hasan recebeu a sentença de pena de morte por ter assassinado 13 pessoas e ferido 31 na base de Fort Hood, no ano de 2009.\n\nHasan admitiu o ataque e alegou durante o julgamento em 2013 que agiu em defesa de combatentes no Afeganistão. A execução ocorreu no sábado após a Suprema Corte dos Estados Unidos e outros tribunais federais rejeitarem os recursos de última hora apresentados pela defesa.\n\nO caso representa a primeira execução conduzida pelas Forças Armadas norte-americanas em 65 anos e o primeiro fuzilamento pelo Exército desde a Segunda Guerra Mundial. A aplicação do método gerou divisões políticas e jurídicas sobre o uso desse tipo de punição no país.",
+        "titulo": "2026 pode se tornar o ano mais quente da história, aponta serviço climático europeu",
+        "subtitulo": "Novembro teve aquecimento recorde e elevou em mais de 70% as chances de 2026 ser o ano mais quente já registrado no planeta.",
+        "texto": "O Serviço de Mudanças Climáticas Copernicus, da União Europeia, informou que 2026 tem mais de 70% de chance de igualar ou ultrapassar 2024 como o ano mais quente já registrado. A projeção subiu após novembro marcar temperaturas 2,05 °C acima da média observada entre 1850 e 1900.\n\nAté hoje, 2024 foi o ano mais quente do registro histórico, sendo o primeiro a superar 1,5 °C acima dos patamares anteriores à industrialização. As temperaturas extremas em 2026 foram agravadas por um fenômeno El Niño bastante intenso e por alterações no vórtice polar do Ártico, em meio a negociações climáticas da ONU que terminaram sem acordo político.\n\nSegundo a comunidade científica, ultrapassar o limite de 1,5 °C eleva o risco de eventos graves, como secas, queimadas florestais e inundações. Apesar do marco histórico em novembro, o diretor do serviço climático destacou que a meta do Acordo de Paris de conter o aquecimento global em 1,5 °C ainda não está totalmente fora de alcance.",
         "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
-        "data_publicacao": "2026-12-06T19:39:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
+        "data_publicacao": "2026-12-10T12:41:00",
         "glossario": [
           {
-            "term": "Pelotão de fuzilamento",
-            "meaning": "Grupo militar escalado para aplicar uma sentença de morte por meio de disparos com armas de fogo."
+            "term": "El Niño",
+            "meaning": "Padrão climático natural caracterizado pelo aquecimento das águas do Oceano Pacífico que altera as temperaturas e chuvas no planeta."
           },
           {
-            "term": "Suprema Corte",
-            "meaning": "O mais alto tribunal de justiça dos Estados Unidos, responsável pela última palavra na interpretação das leis federais."
+            "term": "Níveis pré-industriais",
+            "meaning": "Período de referência entre 1850 e 1900 usado para comparar o clima antes da grande queima de combustíveis pelas indústrias humanas."
           }
         ]
       },
       {
-        "id": "edddc6620451",
+        "id": "c523a461d737",
         "categoria": "MUNDO",
-        "titulo": "Lula viaja a Montevidéu para a 69ª Cúpula do Mercosul e debate acordo com a União Europeia",
-        "subtitulo": "O presidente Lula participa da reunião do Mercosul no Uruguai. O evento discute a aplicação do acordo com a União Europeia e formaliza a nova presidência do bloco.",
-        "texto": "O presidente Luiz Inácio Lula da Silva viaja nesta quinta-feira (3) a Montevidéu, no Uruguai, a fim de participar da 69ª Cúpula de Chefes de Estado do Mercosul. A reunião conta com a presença dos líderes dos cinco países-membros: Brasil, Argentina, Uruguai, Paraguai e Bolívia.\n\nO evento marca a transferência da presidência do bloco comercial do Uruguai para a Argentina. A cúpula também registra o primeiro encontro no mesmo ambiente entre Lula e o presidente argentino, Javier Milei, após desentendimentos e o rebaixamento das relações diplomáticas entre os dois países.\n\nO encontro permite ajustar a implementação do acordo comercial entre o Mercosul e a União Europeia, que já se encontra em vigor, além de apresentar propostas brasileiras de integração regional.",
-        "afeta": "Para as empresas: Empresas que negociam entre os dois blocos acompanham o andamento da implementação das regras do acordo comercial entre o Mercosul e a União Europeia.",
+        "titulo": "Papa Leão condena ataques contra templos cristãos palestinos na Cisjordânia",
+        "subtitulo": "O papa Leão classificou como racistas as agressões de colonos israelenses contra igrejas e defendeu a liberdade religiosa para a população palestina.",
+        "texto": "O papa Leão condenou ataques incendiários realizados por colonos israelenses contra igrejas cristãs na Cisjordânia. Durante sua audiência no Vaticano, o pontífice chamou os episódios de racistas e defendeu o direito dos palestinos de viverem em paz e com liberdade religiosa.\n\nA fala ocorreu após militantes incendiarem a entrada de uma igreja católica, o carro de um sacerdote e tentarem queimar um mosteiro histórico na vila de Taybeh. As Forças Armadas de Israel condenaram os ataques e informaram que procuram os autores das ações.\n\nO posicionamento destaca o aumento da violência de colonos na região. Além disso, a menção direta ao termo racismo foi apontada como incomum nas manifestações públicas do pontífice.",
+        "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
-        "data_publicacao": "2026-12-03T18:26:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
+        "data_publicacao": "2026-12-02T13:18:00",
         "glossario": [
           {
-            "term": "Mercosul",
-            "meaning": "Mercado Comum do Sul, bloco de integração econômica formado por Brasil, Argentina, Uruguai, Paraguai e Bolívia."
-          },
-          {
-            "term": "União Europeia (UE)",
-            "meaning": "Bloco político e econômico que reúne diversos países da Europa."
+            "term": "Cisjordânia",
+            "meaning": "Território palestino localizado a oeste do rio Jordão que se encontra sob ocupação militar israelense."
           }
         ]
       }
@@ -257,134 +208,145 @@
       {
         "id": "4d985bcad265",
         "categoria": "MUNDO",
-        "titulo": "Brasil e Paraguai tratam revisão do acordo de Itaipu como prioridade",
-        "subtitulo": "Lula e o presidente paraguaio Pedro Alliana negociam regras financeiras de Itaipu para definir preços e garantir previsibilidade na energia.",
-        "texto": "O presidente Luiz Inácio Lula da Silva se reuniu com o presidente do Paraguai, Pedro Alliana, e ambos colocaram a conclusão do Anexo C do Tratado de Itaipu como prioridade. A reunião ocorreu na manhã de sexta-feira (4), em Montevidéu, durante a 69ª Cúpula do Mercosul.\n\nAssinado em 1973, o Tratado de Itaipu dividiu a produção da usina igualmente entre os dois países e determinou uma renegociação após 50 anos. Como os paraguaios não utilizam toda a cota de 50% a que têm direito, eles querem elevar a tarifa de venda, enquanto o Brasil busca baixar o preço para quem consome a energia no país.\n\nA conclusão do Anexo C vai definir as bases financeiras da usina hidrelétrica, as regras de prestação dos serviços e o valor cobrado pela eletricidade. O acordo busca garantir previsibilidade para o fornecimento de energia, lembrando que Itaipu abastece cerca de 8% do consumo brasileiro.",
-        "afeta": "O governo brasileiro negocia para garantir energia mais barata para a população, já que a usina representa cerca de 8% da eletricidade consumida no país.",
+        "titulo": "Lula e presidente do Paraguai definem revisão do acordo de Itaipu como prioridade",
+        "subtitulo": "Os governos de Brasil e Paraguai buscam fechar o Anexo C do Tratado de Itaipu para definir novas regras financeiras e preços da energia gerada pela usina.",
+        "texto": "O presidente Luiz Inácio Lula da Silva e o presidente do Paraguai, Pedro Alliana, se reuniram em Montevidéu e colocaram a conclusão do Anexo C do Tratado de Itaipu como prioridade. Essa parte do documento estabelece as bases financeiras da hidrelétrica binacional, além de regras para a cobrança e a prestação dos serviços de eletricidade.\n\nCriado em 1973, o Tratado de Itaipu previa uma revisão do Anexo C depois de 50 anos. A produção da usina é dividida igualmente entre as duas nações. Como os paraguaios não utilizam toda a cota de 50% a que têm direito, o país vizinho quer elevar as tarifas. Em contrapartida, o governo brasileiro defende preços menores para a população, já que Itaipu fornece cerca de 8% de toda a energia gasta no Brasil.\n\nA finalização do acordo é importante para trazer previsibilidade sobre a disponibilidade da energia e definir se o custo da eletricidade que chega ao Brasil vai subir ou baixar.",
+        "afeta": "A posição defendida pelo Brasil busca garantir uma tarifa mais baixa, o que pode aliviar a conta de luz dos consumidores.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
         "data_publicacao": "2026-12-04T18:16:00",
         "glossario": [
           {
             "term": "Anexo C",
-            "meaning": "Parte do Tratado de Itaipu que define as regras financeiras, os custos e o modo de precificar a energia gerada pela usina."
+            "meaning": "Parte do Tratado de Itaipu que define os custos, a tarifa e a gestão financeira da usina."
           },
           {
             "term": "Tratado de Itaipu",
-            "meaning": "Acordo firmado em 1973 entre Brasil e Paraguai para regular a parceria e o funcionamento da hidrelétrica binacional."
+            "meaning": "Acordo assinado em 1973 entre Brasil e Paraguai para viabilizar e administrar a usina hidrelétrica conjunta."
           }
         ]
       },
       {
-        "id": "4073f5bd2d90",
+        "id": "09e13e46b408",
         "categoria": "POLÍTICA",
-        "titulo": "Comissão do Senado aprova projeto que torna feminicídio e estupro crimes imprescritíveis",
-        "subtitulo": "A Comissão de Constituição e Justiça do Senado aprovou proposta para que crimes de estupro e feminicídio não prescrevam com o passar dos anos.",
-        "texto": "A Comissão de Constituição e Justiça do Senado aprovou um projeto de lei que torna imprescritíveis os crimes de feminicídio, estupro e estupro de vulnerável. O texto agora segue para a Câmara dos Deputados, a menos que seja apresentado um recurso para votação no plenário do Senado.\n\nA proposta inicial da senadora licenciada Leila Barros incluía apenas os crimes de estupro. O relator, senador Fabiano Contarato, adicionou o feminicídio ao texto e citou dados que apontam cerca de 87 mil estupros no país em 2024, além de pesquisa do Ipea indicando que só 8,5% desses casos chegam às autoridades.\n\nA alteração impede que os crimes deixem de ser punidos pela passagem do tempo. Os parlamentares ressaltaram que fatores como medo e dependência financeira costumam atrasar a denúncia feita pelas vítimas.",
-        "afeta": "Caso a medida vire lei, as vítimas poderão denunciar os agressores em qualquer época, sem o risco de o prazo legal de punição expirar.",
+        "titulo": "Câmara dos Deputados começa a analisar PEC do ajuste fiscal aprovada no Senado",
+        "subtitulo": "A proposta cria medidas de corte de gastos se a dívida pública subir e prevê economizar ao menos R$ 78,4 bilhões por ano.",
+        "texto": "A Câmara dos Deputados iniciou a discussão da PEC 26/2026, texto que muda regras orçamentárias e administrativas caso a dívida pública cresça em proporção ao PIB. O presidente da Casa, Hugo Motta, decidiu anexar o projeto à PEC da reforma da Previdência para acelerar a votação diretamente em plenário, medida que gerou contestações de deputados.\n\nA proposta chegou à Câmara logo após ser aprovada pelo Senado. O relator no Senado, Camilo Santana, fez modificações antes do envio, como a retirada de pontos sobre a jornada de trabalho 5x2 e a garantia de que saúde e educação fiquem livres dos cortes de 30% em despesas de custeio administrativo.\n\nO governo calcula que o conjunto de medidas trará uma redução de pelo menos R$ 78,4 bilhões em despesas anuais e reforçará o resultado primário. Pelas regras da PEC, o crescimento dos gastos públicos ficaria limitado a 1,8% acima da inflação caso a dívida avance, abaixo do limite atual de até 2,5%.",
+        "afeta": "A proposta preserva a saúde e a educação do corte de 30% nas despesas de custeio e prevê que ao menos 8% do Fundeb seja aplicado em vagas escolares de tempo integral. Para as empresas: Empresas poderão voltar a doar para campanhas eleitorais em anos de aumento da dívida pública sobre o PIB, e regras mais rígidas de habilitação poderão ser cobradas para acesso a benefícios fiscais.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-proposta-que-torna-feminicidio-e-estupro-imprescritiveis",
-        "data_publicacao": "2026-12-09T20:13:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
+        "data_publicacao": "2026-12-11T00:39:00",
         "glossario": [
           {
-            "term": "Imprescritível",
-            "meaning": "Crime que pode ser julgado e punido a qualquer momento, sem prazo de validade na Justiça."
+            "term": "PEC",
+            "meaning": "Proposta de Emenda à Constituição, mecanismo legislativo usado para alterar a lei máxima do país."
           },
           {
-            "term": "Decisão terminativa",
-            "meaning": "Aprovação em comissão que dispensa a votação de todos os senadores no plenário, exceto se houver recurso."
+            "term": "PIB",
+            "meaning": "Produto Interno Bruto, a soma de todas as riquezas e serviços produzidos no país."
+          },
+          {
+            "term": "Resultado primário",
+            "meaning": "A diferença entre o que o governo arrecada e o que ele gasta, sem levar em conta o pagamento dos juros da dívida."
+          },
+          {
+            "term": "Fundeb",
+            "meaning": "Fundo de Manutenção e Desenvolvimento da Educação Básica, que reúne recursos públicos destinados às escolas de educação básica."
           }
         ]
       },
       {
-        "id": "74afb5e3ef9e",
+        "id": "b4c1865f94c6",
         "categoria": "POLÍTICA",
-        "titulo": "Comissão do Senado aprova taxa de 10,5% para a CBS a partir de 2027",
-        "subtitulo": "A Comissão de Assuntos Econômicos do Senado aprovou a taxa de 10,5% para o novo tributo federal sobre o consumo, abaixo do cálculo do TCU. O texto segue para o plenário.",
-        "texto": "A Comissão de Assuntos Econômicos (CAE) do Senado aprovou a alíquota de referência de 10,5% para a Contribuição sobre Bens e Serviços (CBS), que começa a valer em 2027. O percentual ficou abaixo dos 11,3% estimados pelo Tribunal de Contas da União (TCU). A proposta foi apresentada pelo relator Eduardo Braga após acordo com o Ministério da Fazenda e ainda depende de votação no plenário do Senado.\n\nA CBS é o novo imposto federal criado pela reforma tributária para substituir o PIS, a Cofins e parte do Imposto sobre Produtos Industrializados (IPI). Para baixar a alíquota em relação ao cálculo do TCU, o relator considerou que haverá menos perdas por sonegação e inadimplência devido a novos mecanismos de fiscalização, além de usar apenas o ano de 2024 como base para as contas.\n\nA definição dessa taxa serve como referência para o novo modelo de cobrança sobre o consumo no país a partir de 2027. Segundo o Ministério da Fazenda, a taxa de 10,5% mantém o nível atual de arrecadação do governo sem exigir mudanças no orçamento, sendo que o percentual será recalculado em 2028 com base nos dados do primeiro ano de funcionamento.",
-        "afeta": "Para a cesta padrão de compras das famílias, a alíquota média efetiva estimada pelo relatório é de 7,1%, considerando reduções e isenções previstas para itens como remédios e cesta básica. Para as empresas: As empresas terão um sistema que permite abater tributos recolhidos nas etapas anteriores da produção e passarão a contar, de forma gradual a partir de 2027, com o recolhimento automático de impostos nas transações financeiras.",
+        "titulo": "Lula afirma que enviará projeto ao Congresso para regular supersalários no serviço público",
+        "subtitulo": "O governo quer regulamentar rendimentos do funcionalismo que superam o teto de R$ 46.366,19 mensais, após o tema entrar no pacote fiscal aprovado em novembro.",
+        "texto": "O presidente Luiz Inácio Lula da Silva anunciou que enviará ao Congresso Nacional um projeto de lei para regular os supersalários no serviço público. O objetivo é conter os pagamentos que ultrapassam o teto constitucional, fixado atualmente em R$ 46.366,19 por mês, quantia correspondente ao salário dos ministros do Supremo Tribunal Federal (STF).\n\nA declaração ocorreu na quinta-feira (10), durante a cerimônia de diplomação do presidente no Tribunal Superior Eleitoral (TSE). A proposta de limitar esses valores já constava no pacote inicial de ajuste fiscal do governo, aprovado pelo Parlamento no fim de novembro, que estabeleceu um prazo de 60 dias para o Legislativo aprovar regras sobre o assunto.\n\nA proposta atende a uma exigência fixada pelo próprio Congresso para criar regras sobre remunerações elevadas no setor público. Segundo o presidente, a intenção é aproveitar os trabalhos de deputados e senadores para discutir esses valores e estabelecer um novo padrão de organização política no país.",
+        "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-do-senado-aprova-cbs-de-105-para-2027",
-        "data_publicacao": "2026-12-09T18:43:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+        "data_publicacao": "2026-12-10T22:40:00",
         "glossario": [
           {
-            "term": "CBS",
-            "meaning": "Contribuição sobre Bens e Serviços, novo tributo federal sobre o consumo criado pela reforma tributária."
+            "term": "Teto constitucional",
+            "meaning": "Valor máximo que um servidor público pode receber por mês, igual ao rendimento dos ministros do STF."
           },
           {
-            "term": "Alíquota de referência",
-            "meaning": "Percentual padrão usado como base para calcular quanto de imposto será cobrado sobre produtos e serviços."
+            "term": "Supersalários",
+            "meaning": "Ganhos no setor público que superam o limite salarial estabelecido pela Constituição."
           },
           {
-            "term": "Split payment",
-            "meaning": "Sistema eletrônico que separa e recolhe o valor do imposto na hora em que o pagamento da compra é realizado."
+            "term": "Ajuste fiscal",
+            "meaning": "Conjunto de ações do governo voltadas a organizar despesas e equilibrar as contas públicas."
+          },
+          {
+            "term": "TSE",
+            "meaning": "Tribunal Superior Eleitoral, corte responsável por organizar eleições e oficializar os eleitos."
           }
         ]
       }
     ],
-    "geopolitica": [
-      {
-        "id": "3ed72de81f2b",
-        "categoria": "MUNDO",
-        "titulo": "Ataque aéreo de Israel mata líder militar do Hamas na cidade de Gaza",
-        "subtitulo": "Forças israelenses confirmaram a morte de Nafez Sbeih em bombardeio na Faixa de Gaza. A ação deixou seis mortos, incluindo duas crianças, e 12 feridos.",
-        "texto": "As forças armadas de Israel realizaram um ataque aéreo na madrugada de domingo que atingiu um prédio residencial na cidade de Gaza e matou Nafez Sbeih, líder da ala armada do Hamas. Representantes do grupo palestino confirmaram a morte do líder e de outro integrante, Malek Shubair. O ataque também provocou a morte de outras pessoas no local, entre elas duas crianças de 6 e 17 anos, além de ferir 12 pessoas.\n\nIsrael e o Hamas acertaram um cessar-fogo com mediação dos Estados Unidos em outubro de 2025, mas os dois lados acusam um ao outro de desrespeitar o acordo. Desde o início do conflito armado em outubro de 2023, mais de 74 mil palestinos morreram em Gaza, sendo 1.739 mortes registradas após o início do cessar-fogo, conforme dados do Ministério da Saúde local. Do lado israelense, cerca de 1,2 mil pessoas foram mortas no ataque inicial de 2023.\n\nO episódio marca a eliminação do quinto líder militar do Hamas por Israel desde o início da guerra e demonstra a fragilidade da trégua em vigor, em meio a operações militares contínuas e acusações mútuas de descumprimento do cessar-fogo na região.",
-        "afeta": "",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
-        "data_publicacao": "2026-12-06T20:04:00",
-        "glossario": [
-          {
-            "term": "Hamas",
-            "meaning": "Organização política e militar palestina que atua na Faixa de Gaza."
-          },
-          {
-            "term": "Cessar-fogo",
-            "meaning": "Acordo firmado entre partes em conflito para suspender temporariamente ou encerrar ações armadas."
-          }
-        ]
-      },
-      {
-        "id": "ca615f2a0b8d",
-        "categoria": "MUNDO",
-        "titulo": "Corte de apelação de Paris confirma condenação de Nicolas Sarkozy",
-        "subtitulo": "A Justiça francesa manteve a condenação do ex-presidente Nicolas Sarkozy por conspiração criminosa em caso sobre verbas eleitorais da Líbia.",
-        "texto": "O Tribunal de Apelação de Paris confirmou a condenação do ex-presidente da França Nicolas Sarkozy por conspiração criminosa. O caso envolve tentativas de levantar recursos na Líbia para sua campanha política. Ao mesmo tempo, a corte julgou Sarkozy inocente da acusação de corrupção, apontando a imunidade presidencial da qual ele dispunha na época.\n\nSarkozy governou a França de 2007 a 2012 e sempre negou ter cometido irregularidades. Ele se tornou o primeiro líder francês do pós-guerra a ser preso após receber uma pena de cinco anos em 2025. O político passou 20 dias na prisão La Santé, em Paris, até ser liberado para aguardar a análise do recurso sobre o suposto recebimento de milhões da Líbia na gestão de Muammar Kaddafi.\n\nA resolução do tribunal conclui anos de litígios judiciais a respeito do financiamento da campanha presidencial de 2007. Embora o juiz Olivier Géron tenha descartado a prisão imediata de Sarkozy e de outros envolvidos, o ex-presidente ainda corre o risco de voltar à cadeia em data posterior.",
-        "afeta": "",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/corte-de-apelacao-de-paris-mantem-condenacao-de-sarkozy",
-        "data_publicacao": "2026-11-30T16:52:00",
-        "glossario": [
-          {
-            "term": "Imunidade presidencial",
-            "meaning": "Proteção jurídica que resguarda o chefe de Estado contra certos processos judiciais durante o exercício do cargo."
-          },
-          {
-            "term": "Corte de apelação",
-            "meaning": "Tribunal que reexamina julgamentos e recursos contra decisões tomadas por instâncias anteriores."
-          }
-        ]
-      }
-    ],
+    "geopolitica": [],
     "bolsas": [
       {
-        "id": "c56f2a7d4fe9",
+        "id": "b3b72102daa6",
         "categoria": "BRASIL",
-        "titulo": "Sul e Sudeste reúnem 70% dos data centers em funcionamento no Brasil",
-        "subtitulo": "Um estudo inédito mostra que o Brasil possui 535 data centers espalhados por 128 cidades, com forte concentração nas regiões Sul e Sudeste.",
-        "texto": "Um levantamento inédito do Cetic.br e do NIC.br revelou que o Brasil conta com 535 data centers em operação em 128 municípios. As regiões Sul e Sudeste concentram 70% dessas estruturas, reunindo a maior parte das unidades mais novas e os centros de processamento de grande porte.\n\nAs empresas escolhem locais com conexões robustas de internet, fornecimento estável de energia e acesso à água para o resfriamento das máquinas. Em razão desses fatores, 89 instalações de grande porte estão concentradas nas cidades de São Paulo, Campinas e Rio de Janeiro, enquanto Fortaleza se consolida como a principal referência na Região Nordeste.\n\nA busca por processamento e armazenamento digital cresce em ritmo acelerado com o avanço da inteligência artificial e da computação em nuvem. No entanto, essas instalações geram impactos territoriais devido ao alto consumo de eletricidade e água, além de a comunidade científica enfrentar limitações e filas para acessar equipamentos públicos modernos.",
-        "afeta": "A expansão dessas estruturas gerou pouco impacto no número de vagas diretas de trabalho, que subiu 11% entre 2015 e 2024 e manteve o foco em profissionais de tecnologia da informação altamente qualificados. Para as empresas: O crescimento do setor pode estimular negócios de construção civil, refrigeração e transmissão de energia, mas também tende a pressionar os fornecedores nacionais de equipamentos.",
+        "titulo": "INSS alerta para tentativas de golpe na prova de vida de aposentados e pensionistas",
+        "subtitulo": "O INSS avisou que não liga nem envia links pedindo dados para a prova de vida e orienta beneficiários a buscarem apenas canais oficiais.",
+        "texto": "O Instituto Nacional do Seguro Social (INSS) emitiu um alerta sobre o aumento de tentativas de golpe envolvendo a prova de vida. O órgão destacou que não faz ligações telefônicas, não envia links solicitando comprovação e não manda representantes às residências dos segurados para pedir senhas, documentos ou dados bancários.\n\nAtualmente, a confirmação ocorre de maneira automática pelo cruzamento de bancos de dados públicos. Em 2026, mais de 22,4 milhões de benefícios foram validados pelo compartilhamento de dados com a Justiça Eleitoral. O órgão esclareceu que a presença na votação serve como comprovação, mas a ausência nas urnas não bloqueia e nem cancela o benefício.\n\nCriminosos usam o medo do corte de renda para enganar segurados com mensagens falsas e links perigosos. Conhecer as regras de segurança impede que beneficiários entreguem dados confidenciais a golpistas ou façam pagamentos indevidos para liberar um direito legítimo.",
+        "afeta": "Aposentados e pensionistas precisam ignorar mensagens com links suspeitos e conferir a situação cadastral diretamente pelo aplicativo Meu INSS ou pelo telefone 135.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sul-e-sudeste-concentram-data-centers-no-pais-mostra-pesquisa",
-        "data_publicacao": "2026-12-09T15:31:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+        "data_publicacao": "2026-12-10T20:54:00",
         "glossario": [
           {
-            "term": "Data center",
-            "meaning": "Local físico preparado para abrigar servidores e sistemas que armazenam, processam e distribuem dados digitais."
+            "term": "Prova de vida",
+            "meaning": "Procedimento periódico que comprova que a pessoa que recebe o benefício está viva para manter os pagamentos regulares."
           },
           {
-            "term": "Serviço de nuvem",
-            "meaning": "Modelo que permite guardar arquivos e rodar programas pela internet sem depender da memória física do próprio computador."
+            "term": "CadÚnico",
+            "meaning": "Cadastro Único, registro do governo federal que reúne dados sobre famílias de baixa renda no Brasil."
+          }
+        ]
+      },
+      {
+        "id": "525e81822bb6",
+        "categoria": "BRASIL",
+        "titulo": "Câmara do DF aprova projetos para vender ou federalizar o BRB",
+        "subtitulo": "Deputados distritais autorizaram a transferência do controle do BRB para o governo federal ou a venda para o setor privado. Medida busca socorrer o banco após crise.",
+        "texto": "A Câmara Legislativa do Distrito Federal aprovou dois projetos enviados pelo governo local que permitem repassar o controle acionário do Banco de Brasília (BRB) para uma instituição federal ou vendê-lo para o setor privado. O projeto de lei foi aprovado em definitivo, enquanto a proposta de emenda à Lei Orgânica passou em primeiro turno e deve ter uma segunda votação.\n\nA iniciativa tenta reorganizar o BRB após o banco sofrer perdas bilionárias em negócios com o Banco Master, caso investigado pela Polícia Federal desde o fim de 2025. Por causa da crise e da falta de publicação do balanço daquele ano, a instituição teve o registro de companhia aberta suspenso pela Comissão de Valores Mobiliários (CVM).\n\nO processo decide o futuro da instituição responsável pelas contas públicas do Distrito Federal e por programas de fomento da região. O texto aprovado prioriza passar a instituição para o governo federal, mas autoriza a venda direta a empresas particulares se essa primeira opção não der certo.",
+        "afeta": "Para os funcionários concursados do banco, o projeto aprovado exige a manutenção de todos os contratos e proíbe demissões sem justa causa. Para as empresas: Empresas privadas interessadas em adquirir o banco poderão assumir o negócio quitando dívidas ou injetando recursos para recuperar a instituição, caso a opção federal não se concretize.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
+        "data_publicacao": "2026-12-10T14:55:00",
+        "glossario": [
+          {
+            "term": "Federalização",
+            "meaning": "Processo em que o governo federal ou um órgão da União assume o controle de uma instituição ou empresa que pertencia a um estado ou ao Distrito Federal."
+          },
+          {
+            "term": "CVM",
+            "meaning": "Comissão de Valores Mobiliários, órgão público que fiscaliza e regulamenta o mercado financeiro e a negociação de ações de empresas no Brasil."
+          }
+        ]
+      },
+      {
+        "id": "63a831db8c1d",
+        "categoria": "BRASIL",
+        "titulo": "Proibição de propaganda de bets faz setor de serviços cair 0,3% em outubro",
+        "subtitulo": "O setor de serviços recuou 0,3% em outubro após o fim da publicidade de apostas online, que atingiu TVs, portais e agências.",
+        "texto": "O setor de serviços no Brasil recuou 0,3% em outubro na comparação com setembro, de acordo com a Pesquisa Mensal de Serviços do IBGE. Três dos cinco segmentos acompanhados registraram queda, puxados principalmente pela retração nos setores de publicidade e comunicação.\n\nA proibição das apostas virtuais começou a valer no país em 25 de setembro. As empresas do segmento de apostas investiam quantias elevadas em anúncios, que eram fontes relevantes de receita para canais de televisão aberta, portais de notícias e agências de mídia digital.\n\nO setor de serviços serve como termômetro da economia porque concentra atividades que geram muitos empregos. Com a queda de outubro, o setor ficou 1% abaixo do seu ápice histórico, alcançado em outubro de 2025, desacelerando o crescimento acumulado no período de doze meses.",
+        "afeta": "Especialistas apontam que a renda antes direcionada a apostas tende a ir para outras compras, poupança ou quitação de dívidas, embora o IBGE ressalte que ainda não há como confirmar para onde esse dinheiro foi. Para as empresas: Veículos de mídia, como TVs abertas e provedores de conteúdo na internet, além de agências de publicidade digital, perderam receitas importantes com o término das propagandas de apostas.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
+        "data_publicacao": "2026-12-10T14:21:00",
+        "glossario": [
+          {
+            "term": "Pesquisa Mensal de Serviços (PMS)",
+            "meaning": "Levantamento feito pelo IBGE que acompanha todo mês o faturamento e a evolução do setor de serviços no país."
+          },
+          {
+            "term": "Bets",
+            "meaning": "Empresas que atuavam oferecendo apostas esportivas e jogos pela internet."
           }
         ]
       }

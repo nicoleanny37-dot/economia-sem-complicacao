@@ -1,205 +1,250 @@
 {
-  "atualizado_em_utc": "2026-12-11T03:23:57Z",
+  "atualizado_em_utc": "2026-12-12T03:17:48Z",
   "editorias": {
     "hoje": [
       {
-        "id": "84e518944fee",
+        "id": "cd89b46c87a4",
         "categoria": "BRASIL",
-        "titulo": "Trabuco confirma permanência dos chefes da Receita Federal e da PGFN",
-        "subtitulo": "O futuro ministro da Fazenda decidiu manter Robinson Barreirinhas na Receita Federal e Anelize Ruas na PGFN durante a próxima gestão.",
-        "texto": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, manterá Robinson Barreirinhas no comando da Receita Federal e Anelize Lenzi Ruas de Almeida na liderança da Procuradoria-Geral da Fazenda Nacional (PGFN). A permanência de ambos foi confirmada pelo Ministério da Fazenda em comunicado oficial nesta quinta-feira (10).\n\nRobinson Barreirinhas atua há quatro anos no cargo e conduz a aplicação da reforma tributária sobre o consumo. Já Anelize Ruas é servidora de carreira da PGFN, órgão que recuperou R$ 66,1 bilhões em dívidas em 2025, além de R$ 1,9 bilhão referentes ao Fundo de Garantia do Tempo de Serviço (FGTS).\n\nA decisão dá continuidade às ações em curso no governo federal, como o combate a fraudes fiscais, a recuperação de valores devidos aos cofres públicos e a execução das novas regras tributárias do país.",
-        "afeta": "",
+        "titulo": "Dólar cai para R$ 5,75 na sexta-feira com pacote fiscal, mas fecha a semana em alta",
+        "subtitulo": "O dólar encerrou a sexta-feira cotado a R$ 5,75 após o avanço do pacote fiscal no Brasil, mas acumulou alta de 0,74% na semana.",
+        "texto": "Na sexta-feira (11), o dólar comercial caiu 0,54% e fechou a R$ 5,75. Apesar do alívio no dia, a moeda norte-americana acumulou valorização de 0,74% na semana. Já o Ibovespa, principal índice da bolsa brasileira, recuou 0,24% na sessão e encerrou a semana com perda acumulada de 3%.\n\nO recuo da moeda foi motivado pela perda de força do dólar no exterior e pela conclusão da votação do pacote fiscal no Congresso brasileiro, com a promulgação da proposta que limita despesas públicas. Em contrapartida, a bolsa brasileira foi pressionada pela desvalorização do petróleo no exterior, que caiu cerca de 6% devido à redução de tensões no Oriente Médio.\n\nO movimento reflete como a aprovação de regras fiscais no Brasil e o alívio nas tensões geopolíticas internacionais influenciam diretamente a cotação das moedas e o desempenho do mercado financeiro nacional.",
+        "afeta": "Para as empresas: As ações da Petrobras caíram cerca de 4% no dia, impactadas diretamente pelo tombo dos preços internacionais do petróleo.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
-        "data_publicacao": "2026-12-10T21:53:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+        "data_publicacao": "2026-12-11T22:49:00",
         "glossario": [
           {
-            "term": "PGFN",
-            "meaning": "Procuradoria-Geral da Fazenda Nacional, órgão que cobra valores devidos ao governo federal e representa a União em questões fiscais."
+            "term": "Ibovespa",
+            "meaning": "Índice que mede o desempenho médio das ações mais negociadas na bolsa de valores brasileira."
           },
           {
-            "term": "Dívida ativa",
-            "meaning": "Registro oficial de dívidas que pessoas ou empresas acumularam com o governo após o prazo de pagamento vencer."
+            "term": "Ajuste fiscal",
+            "meaning": "Conjunto de ações do governo voltadas a controlar despesas e equilibrar as contas públicas."
+          },
+          {
+            "term": "Petróleo tipo Brent",
+            "meaning": "Tipo de petróleo extraído no Mar do Norte que serve como padrão para os preços no mercado internacional."
           }
         ]
       },
       {
-        "id": "b3b72102daa6",
+        "id": "11ae0345341b",
         "categoria": "BRASIL",
-        "titulo": "INSS alerta para tentativas de golpe na prova de vida de aposentados e pensionistas",
-        "subtitulo": "O INSS avisou que não liga nem envia links pedindo dados para a prova de vida e orienta beneficiários a buscarem apenas canais oficiais.",
-        "texto": "O Instituto Nacional do Seguro Social (INSS) emitiu um alerta sobre o aumento de tentativas de golpe envolvendo a prova de vida. O órgão destacou que não faz ligações telefônicas, não envia links solicitando comprovação e não manda representantes às residências dos segurados para pedir senhas, documentos ou dados bancários.\n\nAtualmente, a confirmação ocorre de maneira automática pelo cruzamento de bancos de dados públicos. Em 2026, mais de 22,4 milhões de benefícios foram validados pelo compartilhamento de dados com a Justiça Eleitoral. O órgão esclareceu que a presença na votação serve como comprovação, mas a ausência nas urnas não bloqueia e nem cancela o benefício.\n\nCriminosos usam o medo do corte de renda para enganar segurados com mensagens falsas e links perigosos. Conhecer as regras de segurança impede que beneficiários entreguem dados confidenciais a golpistas ou façam pagamentos indevidos para liberar um direito legítimo.",
-        "afeta": "Aposentados e pensionistas precisam ignorar mensagens com links suspeitos e conferir a situação cadastral diretamente pelo aplicativo Meu INSS ou pelo telefone 135.",
+        "titulo": "Ministério do Trabalho regulamenta regras da escala 5x2 e protege salários",
+        "subtitulo": "Nova portaria do Ministério do Trabalho garante que quem ganha por hora ou produção não tenha corte no salário com a escala 5x2 e amplia regras de folgas.",
+        "texto": "O Ministério do Trabalho e Emprego (MTE) publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma estabelece que trabalhadores remunerados por hora, dia, tarefa ou peça não podem ter redução no rendimento mensal por causa da diminuição de horas trabalhadas, além de ampliar as possibilidades de compensação de descansos por acordos coletivos.\n\nA medida detalha regras da Emenda Constitucional 141/2026, que assegura dois dias de descanso remunerado na semana e reduz o limite da jornada de 44 para 42 horas a partir de 16 de dezembro de 2026, chegando a 40 horas em dezembro de 2027. O Supremo Tribunal Federal (STF) também pautou o julgamento de ações sobre essa transição.\n\nSegundo dados do governo presentes no texto, cerca de 14,8 milhões de trabalhadores que estão na escala 6x1 são diretamente afetados. A regulamentação define como o cálculo dos rendimentos deve se manter estável e dá parâmetros formais para que categorias com necessidades operacionais específicas possam se adaptar.",
+        "afeta": "Trabalhadores pagos por hora, dia ou produção terão o valor da unidade reajustado para que a remuneração mensal total não caia com a redução das horas de serviço. Para as empresas: Empresas com condições operacionais específicas ou trabalhadores alojados poderão negociar compensações de descanso com sindicatos em um prazo de transição de 180 dias.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
-        "data_publicacao": "2026-12-10T20:54:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+        "data_publicacao": "2026-12-11T22:30:00",
         "glossario": [
           {
-            "term": "Prova de vida",
-            "meaning": "Procedimento periódico que comprova que a pessoa que recebe o benefício está viva para manter os pagamentos regulares."
+            "term": "Escala 5x2",
+            "meaning": "Regime de trabalho em que a pessoa atua por cinco dias na semana e tem direito a dois dias de descanso."
           },
           {
-            "term": "CadÚnico",
-            "meaning": "Cadastro Único, registro do governo federal que reúne dados sobre famílias de baixa renda no Brasil."
+            "term": "Acordo coletivo",
+            "meaning": "Negociação formal realizada entre sindicatos de trabalhadores e empresas para definir condições de trabalho."
+          },
+          {
+            "term": "STF",
+            "meaning": "Supremo Tribunal Federal, a mais alta corte de Justiça do Brasil, responsável por interpretar a Constituição."
           }
         ]
       },
       {
-        "id": "525e81822bb6",
+        "id": "c09775b4b133",
         "categoria": "BRASIL",
-        "titulo": "Câmara do DF aprova projetos para vender ou federalizar o BRB",
-        "subtitulo": "Deputados distritais autorizaram a transferência do controle do BRB para o governo federal ou a venda para o setor privado. Medida busca socorrer o banco após crise.",
-        "texto": "A Câmara Legislativa do Distrito Federal aprovou dois projetos enviados pelo governo local que permitem repassar o controle acionário do Banco de Brasília (BRB) para uma instituição federal ou vendê-lo para o setor privado. O projeto de lei foi aprovado em definitivo, enquanto a proposta de emenda à Lei Orgânica passou em primeiro turno e deve ter uma segunda votação.\n\nA iniciativa tenta reorganizar o BRB após o banco sofrer perdas bilionárias em negócios com o Banco Master, caso investigado pela Polícia Federal desde o fim de 2025. Por causa da crise e da falta de publicação do balanço daquele ano, a instituição teve o registro de companhia aberta suspenso pela Comissão de Valores Mobiliários (CVM).\n\nO processo decide o futuro da instituição responsável pelas contas públicas do Distrito Federal e por programas de fomento da região. O texto aprovado prioriza passar a instituição para o governo federal, mas autoriza a venda direta a empresas particulares se essa primeira opção não der certo.",
-        "afeta": "Para os funcionários concursados do banco, o projeto aprovado exige a manutenção de todos os contratos e proíbe demissões sem justa causa. Para as empresas: Empresas privadas interessadas em adquirir o banco poderão assumir o negócio quitando dívidas ou injetando recursos para recuperar a instituição, caso a opção federal não se concretize.",
+        "titulo": "CMN amplia limite de crédito para estados e municípios em R$ 1 bilhão",
+        "subtitulo": "O Conselho Monetário Nacional autorizou mais R$ 1 bilhão em empréstimos para governos locais, elevando o teto anual para R$ 32,625 bilhões.",
+        "texto": "O Conselho Monetário Nacional (CMN) aprovou a ampliação em R$ 1 bilhão no limite global para operações de crédito de estados, municípios e Distrito Federal até o final do ano. Com a decisão, o teto anual total passou de R$ 31,625 bilhões para R$ 32,625 bilhões.\n\nDe acordo com o Ministério da Fazenda, os limites previstos para governos locais estavam quase esgotados. Os recursos são fruto de uma redistribuição de R$ 7,49 bilhões de espaço fiscal identificado pelo Tesouro Nacional em entes que participam de programas de ajuste, sem criação de dinheiro novo. O governo já havia remanejado R$ 1 bilhão em novembro e liberou a segunda metade agora.\n\nO aumento reforça o limite de financiamentos que contam com a garantia da União, que subiu de R$ 11 bilhões para R$ 12 bilhões. Esse tipo de operação facilita a tomada de crédito pelos governos locais, pois o Tesouro Nacional cobre eventuais calotes e diminui o risco assumido pelos bancos.",
+        "afeta": "Para as empresas: As instituições financeiras contam com menor risco de calote ao conceder financiamentos para estados e municípios apoiados pela garantia da União.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
-        "data_publicacao": "2026-12-10T14:55:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+        "data_publicacao": "2026-12-11T21:32:00",
         "glossario": [
           {
-            "term": "Federalização",
-            "meaning": "Processo em que o governo federal ou um órgão da União assume o controle de uma instituição ou empresa que pertencia a um estado ou ao Distrito Federal."
+            "term": "CMN",
+            "meaning": "Conselho Monetário Nacional, colegiado que define as regras e diretrizes da política monetária e de crédito no Brasil."
           },
           {
-            "term": "CVM",
-            "meaning": "Comissão de Valores Mobiliários, órgão público que fiscaliza e regulamenta o mercado financeiro e a negociação de ações de empresas no Brasil."
+            "term": "Garantia da União",
+            "meaning": "Compromisso em que o Tesouro Nacional assume a responsabilidade de pagar a dívida se o estado ou município não honrar o empréstimo."
           }
         ]
       },
       {
-        "id": "63a831db8c1d",
+        "id": "23a87a77f4ea",
         "categoria": "BRASIL",
-        "titulo": "Proibição de propaganda de bets faz setor de serviços cair 0,3% em outubro",
-        "subtitulo": "O setor de serviços recuou 0,3% em outubro após o fim da publicidade de apostas online, que atingiu TVs, portais e agências.",
-        "texto": "O setor de serviços no Brasil recuou 0,3% em outubro na comparação com setembro, de acordo com a Pesquisa Mensal de Serviços do IBGE. Três dos cinco segmentos acompanhados registraram queda, puxados principalmente pela retração nos setores de publicidade e comunicação.\n\nA proibição das apostas virtuais começou a valer no país em 25 de setembro. As empresas do segmento de apostas investiam quantias elevadas em anúncios, que eram fontes relevantes de receita para canais de televisão aberta, portais de notícias e agências de mídia digital.\n\nO setor de serviços serve como termômetro da economia porque concentra atividades que geram muitos empregos. Com a queda de outubro, o setor ficou 1% abaixo do seu ápice histórico, alcançado em outubro de 2025, desacelerando o crescimento acumulado no período de doze meses.",
-        "afeta": "Especialistas apontam que a renda antes direcionada a apostas tende a ir para outras compras, poupança ou quitação de dívidas, embora o IBGE ressalte que ainda não há como confirmar para onde esse dinheiro foi. Para as empresas: Veículos de mídia, como TVs abertas e provedores de conteúdo na internet, além de agências de publicidade digital, perderam receitas importantes com o término das propagandas de apostas.",
+        "titulo": "Aneel aprova Tarifa Hora Certa com preço de energia variável conforme o horário",
+        "subtitulo": "A nova regra começa em 2028 para quem consome a partir de 500 kWh por mês e não deve atingir a maioria das residências brasileiras.",
+        "texto": "A Agência Nacional de Energia Elétrica (Aneel), órgão regulador do setor, aprovou a Tarifa Hora Certa, sistema em que o valor cobrado pela energia varia conforme o momento do dia. A nova cobrança começará a ser aplicada em abril de 2028 para unidades conectadas em baixa tensão que consomem a partir de 500 quilowatt-hora por mês (kWh/mês), atingindo cerca de 5,7 milhões de consumidores de forma gradual até 2031.\n\nA mudança ocorre por causa do avanço das usinas eólicas e solares no país. A micro e minigeração distribuída, formada principalmente por painéis solares em telhados, saltou de 3,01 gigawatts em 2020 para mais de 55 gigawatts em 2026. Esse crescimento gera muita energia barata durante o dia, mas exige o acionamento de usinas termelétricas, que têm custo maior, para atender à alta demanda no início da noite.\n\nA regra busca incentivar o uso da rede elétrica em momentos de menor procura e diminuir o desperdício de fontes renováveis. Com três faixas de valores (ponta, intermediária e fora de ponta), quem transfere o consumo para horários mais baratos consegue reduzir a conta, enquanto quem concentra o gasto nos horários de maior demanda paga mais.",
+        "afeta": "A maioria das famílias não sentirá impacto direto, já que o consumo médio residencial no Brasil é de 160 kWh por mês e beneficiários da Tarifa Social ficaram de fora. Casas que consomem acima do limite poderão economizar se adaptarem suas rotinas para fora dos horários de pico. Para as empresas: Comércios, frigoríficos, bares e pequenas indústrias poderão pagar menos na fatura de luz caso consigam reprogramar suas atividades e maquinários para períodos fora do horário de ponta.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
-        "data_publicacao": "2026-12-10T14:21:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+        "data_publicacao": "2026-12-11T21:16:00",
         "glossario": [
           {
-            "term": "Pesquisa Mensal de Serviços (PMS)",
-            "meaning": "Levantamento feito pelo IBGE que acompanha todo mês o faturamento e a evolução do setor de serviços no país."
+            "term": "Aneel",
+            "meaning": "Agência reguladora do governo responsável por fiscalizar e definir regras para o setor de energia elétrica no Brasil."
           },
           {
-            "term": "Bets",
-            "meaning": "Empresas que atuavam oferecendo apostas esportivas e jogos pela internet."
+            "term": "Quilowatt-hora (kWh)",
+            "meaning": "Unidade de medida que calcula a quantidade de energia elétrica consumida em um período."
+          },
+          {
+            "term": "Horário de ponta",
+            "meaning": "Período de três horas consecutivas, geralmente no início da noite, em que a rede elétrica tem maior demanda e a energia fica mais cara."
           }
         ]
       }
     ],
     "brasil": [
       {
-        "id": "84e518944fee",
+        "id": "c09775b4b133",
         "categoria": "BRASIL",
-        "titulo": "Trabuco confirma permanência dos chefes da Receita Federal e da PGFN",
-        "subtitulo": "O futuro ministro da Fazenda decidiu manter Robinson Barreirinhas na Receita Federal e Anelize Ruas na PGFN durante a próxima gestão.",
-        "texto": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, manterá Robinson Barreirinhas no comando da Receita Federal e Anelize Lenzi Ruas de Almeida na liderança da Procuradoria-Geral da Fazenda Nacional (PGFN). A permanência de ambos foi confirmada pelo Ministério da Fazenda em comunicado oficial nesta quinta-feira (10).\n\nRobinson Barreirinhas atua há quatro anos no cargo e conduz a aplicação da reforma tributária sobre o consumo. Já Anelize Ruas é servidora de carreira da PGFN, órgão que recuperou R$ 66,1 bilhões em dívidas em 2025, além de R$ 1,9 bilhão referentes ao Fundo de Garantia do Tempo de Serviço (FGTS).\n\nA decisão dá continuidade às ações em curso no governo federal, como o combate a fraudes fiscais, a recuperação de valores devidos aos cofres públicos e a execução das novas regras tributárias do país.",
+        "titulo": "CMN amplia limite de crédito para estados e municípios em R$ 1 bilhão",
+        "subtitulo": "O Conselho Monetário Nacional autorizou mais R$ 1 bilhão em empréstimos para governos locais, elevando o teto anual para R$ 32,625 bilhões.",
+        "texto": "O Conselho Monetário Nacional (CMN) aprovou a ampliação em R$ 1 bilhão no limite global para operações de crédito de estados, municípios e Distrito Federal até o final do ano. Com a decisão, o teto anual total passou de R$ 31,625 bilhões para R$ 32,625 bilhões.\n\nDe acordo com o Ministério da Fazenda, os limites previstos para governos locais estavam quase esgotados. Os recursos são fruto de uma redistribuição de R$ 7,49 bilhões de espaço fiscal identificado pelo Tesouro Nacional em entes que participam de programas de ajuste, sem criação de dinheiro novo. O governo já havia remanejado R$ 1 bilhão em novembro e liberou a segunda metade agora.\n\nO aumento reforça o limite de financiamentos que contam com a garantia da União, que subiu de R$ 11 bilhões para R$ 12 bilhões. Esse tipo de operação facilita a tomada de crédito pelos governos locais, pois o Tesouro Nacional cobre eventuais calotes e diminui o risco assumido pelos bancos.",
+        "afeta": "Para as empresas: As instituições financeiras contam com menor risco de calote ao conceder financiamentos para estados e municípios apoiados pela garantia da União.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
+        "data_publicacao": "2026-12-11T21:32:00",
+        "glossario": [
+          {
+            "term": "CMN",
+            "meaning": "Conselho Monetário Nacional, colegiado que define as regras e diretrizes da política monetária e de crédito no Brasil."
+          },
+          {
+            "term": "Garantia da União",
+            "meaning": "Compromisso em que o Tesouro Nacional assume a responsabilidade de pagar a dívida se o estado ou município não honrar o empréstimo."
+          }
+        ]
+      },
+      {
+        "id": "bbc7895daa61",
+        "categoria": "BRASIL",
+        "titulo": "INPC sobe 0,41% em novembro e acumula alta de 4,89% em 12 meses",
+        "subtitulo": "Puxado pelo custo da comida, o indicador que orienta o reajuste do salário mínimo acelerou e acumulou 4,89% em 12 meses até novembro.",
+        "texto": "O Índice Nacional de Preços ao Consumidor (INPC) registrou alta de 0,41% em novembro, de acordo com o Instituto Brasileiro de Geografia e Estatística (IBGE). Com esse resultado, a inflação acumulada pelo indicador em 12 meses subiu para 4,89%, superando a marca de 4,49% observada em outubro.\n\nA alta de novembro foi puxada principalmente pelo preço dos produtos alimentícios, que tiveram avanço de 1,73% no mês, enquanto os itens não alimentícios registraram leve recuo de 0,02%. O INPC mede o custo de vida de famílias com rendimento entre um e cinco salários mínimos, grupo em que a alimentação tem peso maior no orçamento, representando cerca de 25% do índice.\n\nO indicador é importante porque serve de referência direta para o reajuste do salário mínimo, que considera o resultado apurado até novembro. O índice também define a correção de benefícios da Previdência Social acima do piso, do teto do Instituto Nacional do Seguro Social (INSS) e do seguro-desemprego com base no acumulado até dezembro.",
+        "afeta": "Trabalhadores e aposentados sentem a alta nos itens básicos do supermercado e têm seus salários ou benefícios ajustados com base nas variações medidas por esse indicador. Para as empresas: Empregadores utilizam o índice acumulado como base para negociar reajustes com categorias de trabalhadores e para calcular a correção obrigatória do salário mínimo.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inpc-inflacao-que-corrige-salarios-acumula-489-em-12-meses",
+        "data_publicacao": "2026-12-11T14:33:00",
+        "glossario": [
+          {
+            "term": "INPC",
+            "meaning": "Índice que mede a variação de preços para famílias que recebem entre um e cinco salários mínimos."
+          },
+          {
+            "term": "IPCA",
+            "meaning": "Índice considerado a inflação oficial do país, que pesquisa lares com renda entre um e 40 salários mínimos."
+          },
+          {
+            "term": "IBGE",
+            "meaning": "Órgão público responsável pela coleta de dados e pelo cálculo dos principais indicadores econômicos do Brasil."
+          }
+        ]
+      },
+      {
+        "id": "f417f925b028",
+        "categoria": "BRASIL",
+        "titulo": "Atividade econômica do Brasil cresce 0,1% em outubro, aponta Banco Central",
+        "subtitulo": "O IBC-Br, indicador do Banco Central que mede a atividade econômica, teve leve alta de 0,1% em outubro na comparação com setembro. No acumulado do ano, o avanço é de 1,2%.",
+        "texto": "A economia brasileira cresceu 0,1% em outubro na comparação com setembro, segundo o Índice de Atividade Econômica do Banco Central (IBC-Br). O resultado considera dados com ajuste sazonal, método que retira fatores típicos de certas épocas do ano para permitir uma comparação direta entre os meses.\n\nNo mês analisado, a agropecuária teve recuo de 0,1% e a indústria caiu 0,2%, enquanto o setor de serviços permaneceu estável e os impostos sobre produtos subiram 0,3%. Além disso, no trimestre formado por agosto, setembro e outubro, o indicador teve queda de 0,4% na comparação com o período de maio a julho.\n\nO IBC-Br serve para acompanhar o ritmo da produção nacional de forma mais frequente e antecipada do que o Produto Interno Bruto (PIB), o indicador oficial medido pelo IBGE.",
         "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fazenda-trabuco-mantera-chefes-da-receita-federal-e-da-pgfn",
-        "data_publicacao": "2026-12-10T21:53:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/atividade-economica-cresce-01-em-outubro-informa-bc",
+        "data_publicacao": "2026-12-11T14:03:00",
         "glossario": [
           {
-            "term": "PGFN",
-            "meaning": "Procuradoria-Geral da Fazenda Nacional, órgão que cobra valores devidos ao governo federal e representa a União em questões fiscais."
+            "term": "IBC-Br",
+            "meaning": "Índice mensal do Banco Central que mede a produção da agropecuária, da indústria e dos serviços para acompanhar a atividade econômica."
           },
           {
-            "term": "Dívida ativa",
-            "meaning": "Registro oficial de dívidas que pessoas ou empresas acumularam com o governo após o prazo de pagamento vencer."
-          }
-        ]
-      },
-      {
-        "id": "7bd681889dfe",
-        "categoria": "POLÍTICA",
-        "titulo": "Senado aprova pacote fiscal com taxa para gigantes da tecnologia e texto volta à Câmara",
-        "subtitulo": "O Senado aprovou projeto que cria tributo para grandes plataformas digitais e taxa investimentos antes isentos. A proposta volta para análise dos deputados federais.",
-        "texto": "O Senado aprovou o projeto de lei do novo pacote fiscal do governo por 47 votos a 25. A proposta taxa grandes empresas de tecnologia, eleva a tributação dos bancos e começa a cobrar Imposto de Renda de pessoas físicas sobre papéis como LCI, LCA, CRI e CRA. Como o relator fez alterações de mérito, o texto precisará ser votado novamente pela Câmara dos Deputados.\n\nA proposta faz parte de um plano do governo federal para aumentar as receitas públicas, com expectativa de arrecadar cerca de R$ 18 bilhões no próximo ano. O texto já tinha passado pela Câmara, mas recebeu mudanças no Senado, incluindo novas regras de desconto na taxa para serviços digitais considerados essenciais.\n\nA medida busca atualizar as regras tributárias para a economia digital global e reforçar o caixa do governo federal. Segundo o texto, apenas grandes grupos empresariais internacionais serão atingidos pelo novo tributo digital, além de prever maior contribuição de instituições financeiras.",
-        "afeta": "Pessoas físicas que investirem em novos títulos imobiliários e do agronegócio (LCI, LCA, CRI e CRA) passarão a pagar 5% de Imposto de Renda sobre os rendimentos. As aplicações feitas antes da publicação da lei continuam isentas. Para as empresas: Grandes empresas de tecnologia com faturamento global superior a R$ 3 bilhões pagarão uma taxa geral de 5% sobre a receita bruta obtida no Brasil. Já os bancos terão a alíquota da CSLL elevada de 20% para 25%.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-muda-pl-que-taxa-plataformas-digitais-e-texto-voltara-camara",
-        "data_publicacao": "2026-12-10T20:35:00",
-        "glossario": [
-          {
-            "term": "Cide-Digital",
-            "meaning": "Contribuição sobre Serviços Digitais criada para cobrar tributo sobre a receita obtida no país por grandes companhias de tecnologia."
+            "term": "Ajuste sazonal",
+            "meaning": "Cálculo estatístico que elimina variações previsíveis de épocas específicas do ano, como festas de fim de ano ou feriados."
           },
           {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, um imposto federal pago pelas empresas sobre o resultado positivo de seus negócios."
-          },
-          {
-            "term": "LCI e LCA",
-            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, tipos de investimento em renda fixa voltados a financiar esses dois setores da economia."
-          }
-        ]
-      },
-      {
-        "id": "e3e190f0a16b",
-        "categoria": "POLÍTICA",
-        "titulo": "Relator retira imposto para produtores rurais de alta renda do pacote fiscal",
-        "subtitulo": "O relator Claudio Cajado retirou a tributação mínima sobre o agro do pacote fiscal. A proposta mantém cobranças sobre grandes empresas de tecnologia e bancos.",
-        "texto": "O deputado Claudio Cajado, relator do novo pacote fiscal na Câmara dos Deputados, retirou do texto a cobrança de um Imposto de Renda mínimo de 10% para produtores rurais com rendimento anual superior a R$ 600 mil. Em razão dessa alteração, o total de arrecadação previsto pelo governo com a medida deve diminuir.\n\nA mudança integra o relatório do projeto de lei 6155/2026, que tramita com prioridade no plenário. O texto também absorveu regras do Imposto Seletivo, tributo criado para desestimular o consumo de produtos nocivos à saúde e à natureza a partir de 2 de fevereiro de 2027, mantendo cobrança de 37,5% sobre produtos derivados do tabaco.\n\nA proposta define como o governo vai arrecadar recursos no país. Apesar de abrir mão da tributação sobre os produtores rurais de alta renda, o projeto preserva novas cobranças para cobrir as contas públicas, direcionadas a bancos, grandes companhias digitais e investidores pessoas físicas.",
-        "afeta": "Pessoas físicas que aplicarem em títulos como LCI, LCA, CRI e CRA passarão a pagar 5% de Imposto de Renda, ficando preservada a isenção de papéis emitidos antes da publicação da norma. Para as empresas: Os bancos terão elevação da Contribuição Social sobre o Lucro Líquido de 20% para 25%, enquanto plataformas digitais com receita global acima de R$ 3 bilhões pagarão tributo de até 5% no país.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
-        "data_publicacao": "2026-12-09T22:49:00",
-        "glossario": [
-          {
-            "term": "LCI e LCA",
-            "meaning": "Títulos de investimentos usados para direcionar recursos aos setores imobiliário e agropecuário."
-          },
-          {
-            "term": "CRI e CRA",
-            "meaning": "Papéis emitidos no mercado financeiro lastreados em dívidas dos setores de imóveis e agronegócio."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, imposto federal cobrado sobre o ganho financeiro final das empresas."
-          },
-          {
-            "term": "CIDE-Digital",
-            "meaning": "Tributo proposto para incidir sobre o faturamento de grandes plataformas de tecnologia que atuam no Brasil."
+            "term": "PIB",
+            "meaning": "Produto Interno Bruto, indicador oficial do IBGE que soma todos os bens e serviços produzidos no país."
           }
         ]
       }
     ],
     "mundo": [
       {
-        "id": "e73a1effadbd",
-        "categoria": "MUNDO",
-        "titulo": "2026 pode se tornar o ano mais quente da história, aponta serviço climático europeu",
-        "subtitulo": "Novembro teve aquecimento recorde e elevou em mais de 70% as chances de 2026 ser o ano mais quente já registrado no planeta.",
-        "texto": "O Serviço de Mudanças Climáticas Copernicus, da União Europeia, informou que 2026 tem mais de 70% de chance de igualar ou ultrapassar 2024 como o ano mais quente já registrado. A projeção subiu após novembro marcar temperaturas 2,05 °C acima da média observada entre 1850 e 1900.\n\nAté hoje, 2024 foi o ano mais quente do registro histórico, sendo o primeiro a superar 1,5 °C acima dos patamares anteriores à industrialização. As temperaturas extremas em 2026 foram agravadas por um fenômeno El Niño bastante intenso e por alterações no vórtice polar do Ártico, em meio a negociações climáticas da ONU que terminaram sem acordo político.\n\nSegundo a comunidade científica, ultrapassar o limite de 1,5 °C eleva o risco de eventos graves, como secas, queimadas florestais e inundações. Apesar do marco histórico em novembro, o diretor do serviço climático destacou que a meta do Acordo de Paris de conter o aquecimento global em 1,5 °C ainda não está totalmente fora de alcance.",
-        "afeta": "",
+        "id": "11ae0345341b",
+        "categoria": "BRASIL",
+        "titulo": "Ministério do Trabalho regulamenta regras da escala 5x2 e protege salários",
+        "subtitulo": "Nova portaria do Ministério do Trabalho garante que quem ganha por hora ou produção não tenha corte no salário com a escala 5x2 e amplia regras de folgas.",
+        "texto": "O Ministério do Trabalho e Emprego (MTE) publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma estabelece que trabalhadores remunerados por hora, dia, tarefa ou peça não podem ter redução no rendimento mensal por causa da diminuição de horas trabalhadas, além de ampliar as possibilidades de compensação de descansos por acordos coletivos.\n\nA medida detalha regras da Emenda Constitucional 141/2026, que assegura dois dias de descanso remunerado na semana e reduz o limite da jornada de 44 para 42 horas a partir de 16 de dezembro de 2026, chegando a 40 horas em dezembro de 2027. O Supremo Tribunal Federal (STF) também pautou o julgamento de ações sobre essa transição.\n\nSegundo dados do governo presentes no texto, cerca de 14,8 milhões de trabalhadores que estão na escala 6x1 são diretamente afetados. A regulamentação define como o cálculo dos rendimentos deve se manter estável e dá parâmetros formais para que categorias com necessidades operacionais específicas possam se adaptar.",
+        "afeta": "Trabalhadores pagos por hora, dia ou produção terão o valor da unidade reajustado para que a remuneração mensal total não caia com a redução das horas de serviço. Para as empresas: Empresas com condições operacionais específicas ou trabalhadores alojados poderão negociar compensações de descanso com sindicatos em um prazo de transição de 180 dias.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/2026-pode-ser-o-ano-mais-quente-ja-registrado-diz-servico-climatico",
-        "data_publicacao": "2026-12-10T12:41:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+        "data_publicacao": "2026-12-11T22:30:00",
         "glossario": [
           {
-            "term": "El Niño",
-            "meaning": "Padrão climático natural caracterizado pelo aquecimento das águas do Oceano Pacífico que altera as temperaturas e chuvas no planeta."
+            "term": "Escala 5x2",
+            "meaning": "Regime de trabalho em que a pessoa atua por cinco dias na semana e tem direito a dois dias de descanso."
           },
           {
-            "term": "Níveis pré-industriais",
-            "meaning": "Período de referência entre 1850 e 1900 usado para comparar o clima antes da grande queima de combustíveis pelas indústrias humanas."
+            "term": "Acordo coletivo",
+            "meaning": "Negociação formal realizada entre sindicatos de trabalhadores e empresas para definir condições de trabalho."
+          },
+          {
+            "term": "STF",
+            "meaning": "Supremo Tribunal Federal, a mais alta corte de Justiça do Brasil, responsável por interpretar a Constituição."
           }
         ]
       },
       {
-        "id": "c523a461d737",
-        "categoria": "MUNDO",
-        "titulo": "Papa Leão condena ataques contra templos cristãos palestinos na Cisjordânia",
-        "subtitulo": "O papa Leão classificou como racistas as agressões de colonos israelenses contra igrejas e defendeu a liberdade religiosa para a população palestina.",
-        "texto": "O papa Leão condenou ataques incendiários realizados por colonos israelenses contra igrejas cristãs na Cisjordânia. Durante sua audiência no Vaticano, o pontífice chamou os episódios de racistas e defendeu o direito dos palestinos de viverem em paz e com liberdade religiosa.\n\nA fala ocorreu após militantes incendiarem a entrada de uma igreja católica, o carro de um sacerdote e tentarem queimar um mosteiro histórico na vila de Taybeh. As Forças Armadas de Israel condenaram os ataques e informaram que procuram os autores das ações.\n\nO posicionamento destaca o aumento da violência de colonos na região. Além disso, a menção direta ao termo racismo foi apontada como incomum nas manifestações públicas do pontífice.",
-        "afeta": "",
+        "id": "f2cff19e3303",
+        "categoria": "BRASIL",
+        "titulo": "Confiança da indústria sobe para 42,2 pontos em dezembro, mas setor fecha dois anos no pessimismo",
+        "subtitulo": "O índice de confiança da indústria avançou dois pontos em dezembro, mas continua abaixo de 50 pontos e completa dois anos seguidos em nível pessimista.",
+        "texto": "O Índice de Confiança do Empresário Industrial (Icei), medido pela Confederação Nacional da Indústria (CNI), subiu dois pontos em dezembro de 2026 e chegou a 42,2 pontos. O indicador varia de zero a 100 pontos, e qualquer resultado abaixo de 50 pontos sinaliza pessimismo no setor.\n\nA indústria brasileira encerra 2026 acumulando dois anos sem registrar confiança. A última vez em que o indicador ficou acima dos 50 pontos ocorreu em dezembro de 2024, quando atingiu 50,1 pontos. Desde então, a pontuação acumula uma queda de 7,9 pontos.\n\nSegundo a CNI, a taxa básica de juros elevada é o principal motivo para o desânimo dos empresários. A Selic permaneceu em 15% ao ano por quase nove meses e está em 13,75%, encarecendo empréstimos, adiando investimentos e reduzindo a demanda do mercado.",
+        "afeta": "Os juros elevados encarecem o crédito no país e reduzem o ritmo de consumo das famílias. Para as empresas: As indústrias encontram mais dificuldade para financiar operações e realizar novos investimentos devido ao custo alto dos empréstimos.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-leao-critica-ataques-racistas-contra-igrejas-palestinas",
-        "data_publicacao": "2026-12-02T13:18:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
+        "data_publicacao": "2026-12-11T20:31:00",
         "glossario": [
           {
-            "term": "Cisjordânia",
-            "meaning": "Território palestino localizado a oeste do rio Jordão que se encontra sob ocupação militar israelense."
+            "term": "Icei",
+            "meaning": "Índice que mede a confiança dos empresários da indústria em uma escala de zero a 100 pontos."
+          },
+          {
+            "term": "Selic",
+            "meaning": "Taxa básica de juros da economia brasileira, que serve de referência para o custo do crédito."
+          },
+          {
+            "term": "CNI",
+            "meaning": "Confederação Nacional da Indústria, organização que representa as empresas do setor industrial no Brasil."
+          }
+        ]
+      },
+      {
+        "id": "181276f9d0a6",
+        "categoria": "BRASIL",
+        "titulo": "Governo bloqueia mais de 126 mil sites de apostas ilegais e 383 aplicativos em 2026",
+        "subtitulo": "O governo federal divulgou que retirou do ar mais de 126 mil sites e 383 aplicativos irregulares de apostas em 2026, além de fechar centenas de contas bancárias suspeitas.",
+        "texto": "O governo federal bloqueou mais de 126 mil sites irregulares de apostas e removeu 383 aplicativos ao longo de 2026. As ações foram coordenadas pelo Ministério da Justiça e Segurança Pública, que também enviou cerca de 1,6 mil notificações a bancos sobre transações suspeitas e encerrou centenas de contas bancárias ligadas a atividades clandestinas.\n\nA fiscalização ganhou força após a publicação da Medida Provisória 1.394/2026, editada em setembro. A norma proibiu a oferta, o funcionamento e a publicidade de apostas de quota fixa no país, as chamadas bets. A partir dessa medida, a Agência Nacional de Telecomunicações (Anatel) começou a enviar as ordens de bloqueio diretamente para as empresas de telecomunicações.\n\nA atuação do poder público tem como meta travar a circulação de recursos ilegais e apurar possíveis crimes financeiros. A Polícia Federal conduz investigações sobre esquemas de lavagem de dinheiro, remessas ao exterior por meio de criptoativos e a participação de 87 empresas no apoio a operadores clandestinos.",
+        "afeta": "Os cidadãos deixam de ter acesso aos endereços e aplicativos bloqueados e passam a ter mais proteção contra publicidades enganosas com a exigência de regras de transparência em grandes plataformas digitais. Para as empresas: Instituições financeiras e de pagamento ficam proibidas de processar movimentações para apostas ilegais, e plataformas com mais de 1 milhão de usuários ativos precisam manter um arquivo público dos anúncios que veiculam.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026",
+        "data_publicacao": "2026-12-11T20:29:00",
+        "glossario": [
+          {
+            "term": "Apostas de quota fixa",
+            "meaning": "Modalidade de aposta na qual o jogador sabe com antecedência quanto receberá de retorno caso acerte o resultado final."
+          },
+          {
+            "term": "Medida Provisória (MP)",
+            "meaning": "Regra editada pelo presidente da República com força imediata de lei, que precisa de aprovação posterior do Congresso Nacional."
+          },
+          {
+            "term": "Evasão de divisas",
+            "meaning": "Crime financeiro que consiste em enviar dinheiro para o exterior de forma oculta e sem declarar às autoridades."
           }
         ]
       }
@@ -208,145 +253,188 @@
       {
         "id": "4d985bcad265",
         "categoria": "MUNDO",
-        "titulo": "Lula e presidente do Paraguai definem revisão do acordo de Itaipu como prioridade",
-        "subtitulo": "Os governos de Brasil e Paraguai buscam fechar o Anexo C do Tratado de Itaipu para definir novas regras financeiras e preços da energia gerada pela usina.",
-        "texto": "O presidente Luiz Inácio Lula da Silva e o presidente do Paraguai, Pedro Alliana, se reuniram em Montevidéu e colocaram a conclusão do Anexo C do Tratado de Itaipu como prioridade. Essa parte do documento estabelece as bases financeiras da hidrelétrica binacional, além de regras para a cobrança e a prestação dos serviços de eletricidade.\n\nCriado em 1973, o Tratado de Itaipu previa uma revisão do Anexo C depois de 50 anos. A produção da usina é dividida igualmente entre as duas nações. Como os paraguaios não utilizam toda a cota de 50% a que têm direito, o país vizinho quer elevar as tarifas. Em contrapartida, o governo brasileiro defende preços menores para a população, já que Itaipu fornece cerca de 8% de toda a energia gasta no Brasil.\n\nA finalização do acordo é importante para trazer previsibilidade sobre a disponibilidade da energia e definir se o custo da eletricidade que chega ao Brasil vai subir ou baixar.",
-        "afeta": "A posição defendida pelo Brasil busca garantir uma tarifa mais baixa, o que pode aliviar a conta de luz dos consumidores.",
+        "titulo": "Brasil e Paraguai colocam como prioridade a revisão do acordo de Itaipu",
+        "subtitulo": "Lula e o presidente paraguaio Pedro Alliana negociam o Anexo C de Itaipu. O Brasil busca energia mais barata, e o Paraguai quer tarifas maiores.",
+        "texto": "O presidente Luiz Inácio Lula da Silva se reuniu em Montevidéu com o presidente do Paraguai, Pedro Alliana. Os dois líderes definiram como prioridade fechar a revisão do Anexo C do Tratado de Itaipu, trecho que define os custos financeiros da usina e as regras para definir o preço da energia.\n\nAssinado em 1973, o Tratado de Itaipu previa a revisão dessa parte financeira após 50 anos. Cada país tem direito a metade da energia gerada. Como o Paraguai não consome toda a sua cota de 50%, ele vende o excedente e quer aumentar a tarifa, enquanto o Brasil defende preços menores para abastecer seu mercado.\n\nA usina de Itaipu fornece cerca de 8% de toda a energia elétrica consumida no Brasil. A decisão final sobre as tarifas afeta diretamente o custo dessa eletricidade e traz previsibilidade sobre o fornecimento de energia para os dois países.",
+        "afeta": "O governo brasileiro busca baratear o custo da energia produzida em Itaipu para fornecer eletricidade a preços menores para a população.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
         "data_publicacao": "2026-12-04T18:16:00",
         "glossario": [
           {
             "term": "Anexo C",
-            "meaning": "Parte do Tratado de Itaipu que define os custos, a tarifa e a gestão financeira da usina."
+            "meaning": "Parte do Tratado de Itaipu que estabelece as regras financeiras e a forma de calcular o preço da energia vendida pela usina."
           },
           {
-            "term": "Tratado de Itaipu",
-            "meaning": "Acordo assinado em 1973 entre Brasil e Paraguai para viabilizar e administrar a usina hidrelétrica conjunta."
+            "term": "Cúpula do Mercosul",
+            "meaning": "Encontro oficial entre líderes dos países que formam o bloco econômico da América do Sul."
           }
         ]
       },
       {
-        "id": "09e13e46b408",
+        "id": "9d0a18842416",
         "categoria": "POLÍTICA",
-        "titulo": "Câmara dos Deputados começa a analisar PEC do ajuste fiscal aprovada no Senado",
-        "subtitulo": "A proposta cria medidas de corte de gastos se a dívida pública subir e prevê economizar ao menos R$ 78,4 bilhões por ano.",
-        "texto": "A Câmara dos Deputados iniciou a discussão da PEC 26/2026, texto que muda regras orçamentárias e administrativas caso a dívida pública cresça em proporção ao PIB. O presidente da Casa, Hugo Motta, decidiu anexar o projeto à PEC da reforma da Previdência para acelerar a votação diretamente em plenário, medida que gerou contestações de deputados.\n\nA proposta chegou à Câmara logo após ser aprovada pelo Senado. O relator no Senado, Camilo Santana, fez modificações antes do envio, como a retirada de pontos sobre a jornada de trabalho 5x2 e a garantia de que saúde e educação fiquem livres dos cortes de 30% em despesas de custeio administrativo.\n\nO governo calcula que o conjunto de medidas trará uma redução de pelo menos R$ 78,4 bilhões em despesas anuais e reforçará o resultado primário. Pelas regras da PEC, o crescimento dos gastos públicos ficaria limitado a 1,8% acima da inflação caso a dívida avance, abaixo do limite atual de até 2,5%.",
-        "afeta": "A proposta preserva a saúde e a educação do corte de 30% nas despesas de custeio e prevê que ao menos 8% do Fundeb seja aplicado em vagas escolares de tempo integral. Para as empresas: Empresas poderão voltar a doar para campanhas eleitorais em anos de aumento da dívida pública sobre o PIB, e regras mais rígidas de habilitação poderão ser cobradas para acesso a benefícios fiscais.",
+        "titulo": "Congresso promulga Emenda Constitucional 143 com medidas de ajuste fiscal",
+        "subtitulo": "O Congresso promulgou a Emenda Constitucional 143 para conter a dívida pública, com estimativa de impacto fiscal de R$ 1 trilhão em dez anos.",
+        "texto": "O Congresso Nacional promulgou a Emenda Constitucional 143, de 2026, que reúne uma série de regras de ajuste fiscal na economia. O texto limita o crescimento real dos gastos federais a 1,8% ao ano, corta recursos eleitorais e estabelece novas regras orçamentárias e tributárias.\n\nA medida foi promulgada em sessão com a presença dos presidentes do Senado, Davi Alcolumbre, e da Câmara, Hugo Motta, além de ministros de Estado. As novas regras alteram normas administrativas e fiscais a fim de frear o avanço do endividamento do governo.\n\nSegundo o relator da proposta na Câmara, deputado Mauro Benevides Filho, as ações visam conter a dívida pública. O impacto estimado das medidas atinge R$ 1 trilhão ao longo de dez anos.",
+        "afeta": "Gastos federais com saúde e educação continuam preservados, e a partir de 2027 ao menos 8% do Fundeb irá para matrículas em tempo integral. A emenda também prevê novas regras para o recebimento de precatórios. Para as empresas: Empresas voltam a ter permissão para doar a campanhas eleitorais, sob condições que a lei definir. Além disso, o pacote prevê corte de 20% em benefícios tributários e tributação sobre grandes empresas de tecnologia.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-comeca-analisar-pec-do-ajuste-fiscal",
-        "data_publicacao": "2026-12-11T00:39:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+        "data_publicacao": "2026-12-11T23:08:00",
         "glossario": [
           {
-            "term": "PEC",
-            "meaning": "Proposta de Emenda à Constituição, mecanismo legislativo usado para alterar a lei máxima do país."
+            "term": "Ajuste fiscal",
+            "meaning": "Conjunto de ações adotadas pelo governo para controlar despesas e equilibrar as contas públicas."
           },
           {
-            "term": "PIB",
-            "meaning": "Produto Interno Bruto, a soma de todas as riquezas e serviços produzidos no país."
-          },
-          {
-            "term": "Resultado primário",
-            "meaning": "A diferença entre o que o governo arrecada e o que ele gasta, sem levar em conta o pagamento dos juros da dívida."
+            "term": "Precatórios",
+            "meaning": "Dívidas do governo com pessoas físicas ou jurídicas reconhecidas após decisão final da Justiça."
           },
           {
             "term": "Fundeb",
-            "meaning": "Fundo de Manutenção e Desenvolvimento da Educação Básica, que reúne recursos públicos destinados às escolas de educação básica."
+            "meaning": "Fundo de Manutenção e Desenvolvimento da Educação Básica, voltado para financiar a educação pública."
+          },
+          {
+            "term": "Big techs",
+            "meaning": "Grandes empresas globais do setor de tecnologia e serviços digitais."
           }
         ]
       },
       {
-        "id": "b4c1865f94c6",
+        "id": "0809c0b7d307",
         "categoria": "POLÍTICA",
-        "titulo": "Lula afirma que enviará projeto ao Congresso para regular supersalários no serviço público",
-        "subtitulo": "O governo quer regulamentar rendimentos do funcionalismo que superam o teto de R$ 46.366,19 mensais, após o tema entrar no pacote fiscal aprovado em novembro.",
-        "texto": "O presidente Luiz Inácio Lula da Silva anunciou que enviará ao Congresso Nacional um projeto de lei para regular os supersalários no serviço público. O objetivo é conter os pagamentos que ultrapassam o teto constitucional, fixado atualmente em R$ 46.366,19 por mês, quantia correspondente ao salário dos ministros do Supremo Tribunal Federal (STF).\n\nA declaração ocorreu na quinta-feira (10), durante a cerimônia de diplomação do presidente no Tribunal Superior Eleitoral (TSE). A proposta de limitar esses valores já constava no pacote inicial de ajuste fiscal do governo, aprovado pelo Parlamento no fim de novembro, que estabeleceu um prazo de 60 dias para o Legislativo aprovar regras sobre o assunto.\n\nA proposta atende a uma exigência fixada pelo próprio Congresso para criar regras sobre remunerações elevadas no setor público. Segundo o presidente, a intenção é aproveitar os trabalhos de deputados e senadores para discutir esses valores e estabelecer um novo padrão de organização política no país.",
-        "afeta": "",
+        "titulo": "Câmara aprova PEC do ajuste fiscal e retira teto para repasses a estados e educação",
+        "subtitulo": "A Câmara dos Deputados concluiu a votação da PEC do ajuste fiscal, mas derrubou regras que limitavam repasses aos municípios, estados e à educação básica.",
+        "texto": "A Câmara dos Deputados aprovou em segundo turno a Proposta de Emenda à Constituição (PEC) 26/2026, conhecida como PEC do ajuste fiscal, por 362 votos a 121. Durante a votação de destaques do texto enviado pelo Senado, os deputados retiraram a regra que limitava repasses a estados, municípios e à educação, além de descartarem um teto para doações de empresas em eleições e mudanças no pagamento de precatórios.\n\nA proposta faz parte da segunda etapa do plano do governo federal para controlar gastos públicos sempre que a dívida do país subir em relação ao Produto Interno Bruto (PIB). O Senado havia incluído limites para as transferências federais até 2030, mas a Câmara rejeitou essas travas antes de enviar a emenda para promulgação.\n\nA decisão preserva o formato atual de envio de verbas federais para serviços locais e para o ensino básico. Ao mesmo tempo, o texto principal cria um freio geral: quando a dívida crescer, as despesas públicas federais só poderão subir até 1,8% acima da inflação, gerando uma economia estimada pelo governo em cerca de R$ 78 bilhões por ano a partir de 2027.",
+        "afeta": "Os recursos federais destinados a serviços públicos nos municípios e à educação básica não sofrerão o teto que havia sido sugerido pelo Senado. Para as empresas: O texto final permitiu doações eleitorais por pessoas jurídicas nos termos da lei, sem criar um teto fixo de 30% diretamente na Constituição.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
-        "data_publicacao": "2026-12-10T22:40:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/limite-de-repasse-para-estados-e-municipios-fica-fora-do-ajuste-fiscal",
+        "data_publicacao": "2026-12-11T18:35:00",
         "glossario": [
           {
-            "term": "Teto constitucional",
-            "meaning": "Valor máximo que um servidor público pode receber por mês, igual ao rendimento dos ministros do STF."
+            "term": "FPE e FPM",
+            "meaning": "Fundos pelos quais o governo federal repassa recursos para ajudar no custeio de serviços em estados e municípios."
           },
           {
-            "term": "Supersalários",
-            "meaning": "Ganhos no setor público que superam o limite salarial estabelecido pela Constituição."
+            "term": "Fundeb",
+            "meaning": "Fundo que reúne recursos públicos para financiar e valorizar a educação básica no país."
           },
           {
-            "term": "Ajuste fiscal",
-            "meaning": "Conjunto de ações do governo voltadas a organizar despesas e equilibrar as contas públicas."
-          },
-          {
-            "term": "TSE",
-            "meaning": "Tribunal Superior Eleitoral, corte responsável por organizar eleições e oficializar os eleitos."
+            "term": "Precatórios",
+            "meaning": "Dívidas que o poder público é obrigado a pagar após condenações finais da Justiça."
           }
         ]
       }
     ],
-    "geopolitica": [],
+    "geopolitica": [
+      {
+        "id": "e1c130ca8318",
+        "categoria": "MUNDO",
+        "titulo": "Irã proíbe passagem pelo Estreito de Ormuz de navios com escala em Israel",
+        "subtitulo": "O Irã anunciou que vai vetar por 24 meses a navegação pelo Estreito de Ormuz de navios que façam paradas em portos israelenses a partir de 2027.",
+        "texto": "A Autoridade do Estreito do Golfo Pérsico anunciou que, a partir de 1º de janeiro de 2027, embarcações que fizerem escala em portos israelenses não poderão transitar pelo Estreito de Ormuz durante 24 meses. A proibição também segue em vigor para navios com ligação com Israel por origem, destino, propriedade ou fretamento.\n\nA restrição ocorre nove meses após o começo da guerra e amplia a tensão entre Irã e Estados Unidos. Conforme o Gabinete Britânico de Operações de Comércio Marítimo, a região teve 31 ocorrências marítimas em novembro, das quais 27 foram consideradas ataques, além de nove casos registrados no início de dezembro.\n\nO Estreito de Ormuz é considerado uma rota essencial para o transporte mundial de energia, e o governo iraniano busca manter o canal bloqueado a fim de pressionar as autoridades norte-americanas.",
+        "afeta": "Para as empresas: Empresas com navios que façam escala em Israel ou tenham vínculos de carga e propriedade com o país não poderão usar essa rota marítima por dois anos.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
+        "data_publicacao": "2026-12-11T11:53:00",
+        "glossario": [
+          {
+            "term": "Estreito de Ormuz",
+            "meaning": "Canal marítimo estratégico por onde passa parte expressiva do comércio mundial de energia."
+          },
+          {
+            "term": "Fretamento",
+            "meaning": "Contrato de aluguel de uma embarcação inteira ou de parte dela para transporte de mercadorias."
+          }
+        ]
+      },
+      {
+        "id": "3ed72de81f2b",
+        "categoria": "MUNDO",
+        "titulo": "Ataque de Israel mata líder da ala militar do Hamas na cidade de Gaza",
+        "subtitulo": "Forças israelenses confirmaram a morte do comandante Nafez Sbeih em ataque aéreo. A ação atingiu prédio residencial e deixou seis mortos e 12 feridos.",
+        "texto": "As forças armadas de Israel mataram Nafez Sbeih, líder da ala armada do Hamas, durante ataque aéreo realizado na madrugada de domingo na cidade de Gaza. O governo do Hamas confirmou a perda do comandante. Profissionais de saúde e moradores locais relataram que o bombardeio atingiu um prédio residencial, provocando a morte de seis pessoas, incluindo duas crianças, além de deixar 12 feridos.\n\nCom essa operação, Israel já soma cinco líderes da ala armada do Hamas mortos desde outubro de 2023, data do ataque do grupo contra o território israelense. As ações militares continuam ocorrendo com frequência, apesar de um acordo de cessar-fogo mediado pelos Estados Unidos em outubro de 2025, do qual ambas as partes trocam acusações de desrespeito às regras.\n\nO episódio reflete o prolongamento do conflito e a fragilidade do cessar-fogo em vigor. Mais de 74 mil palestinos morreram em Gaza desde o começo da guerra, sendo 1.739 após o acordo de trégua, enquanto os ataques iniciais de 2023 causaram cerca de 1,2 mil mortes em território israelense.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
+        "data_publicacao": "2026-12-06T20:04:00",
+        "glossario": [
+          {
+            "term": "Hamas",
+            "meaning": "Organização política e militar que atua na Faixa de Gaza."
+          },
+          {
+            "term": "Cessar-fogo",
+            "meaning": "Acordo temporário entre grupos em guerra para suspender ataques e hostilidades."
+          }
+        ]
+      }
+    ],
     "bolsas": [
       {
-        "id": "b3b72102daa6",
+        "id": "cd89b46c87a4",
         "categoria": "BRASIL",
-        "titulo": "INSS alerta para tentativas de golpe na prova de vida de aposentados e pensionistas",
-        "subtitulo": "O INSS avisou que não liga nem envia links pedindo dados para a prova de vida e orienta beneficiários a buscarem apenas canais oficiais.",
-        "texto": "O Instituto Nacional do Seguro Social (INSS) emitiu um alerta sobre o aumento de tentativas de golpe envolvendo a prova de vida. O órgão destacou que não faz ligações telefônicas, não envia links solicitando comprovação e não manda representantes às residências dos segurados para pedir senhas, documentos ou dados bancários.\n\nAtualmente, a confirmação ocorre de maneira automática pelo cruzamento de bancos de dados públicos. Em 2026, mais de 22,4 milhões de benefícios foram validados pelo compartilhamento de dados com a Justiça Eleitoral. O órgão esclareceu que a presença na votação serve como comprovação, mas a ausência nas urnas não bloqueia e nem cancela o benefício.\n\nCriminosos usam o medo do corte de renda para enganar segurados com mensagens falsas e links perigosos. Conhecer as regras de segurança impede que beneficiários entreguem dados confidenciais a golpistas ou façam pagamentos indevidos para liberar um direito legítimo.",
-        "afeta": "Aposentados e pensionistas precisam ignorar mensagens com links suspeitos e conferir a situação cadastral diretamente pelo aplicativo Meu INSS ou pelo telefone 135.",
+        "titulo": "Dólar cai para R$ 5,75 na sexta-feira com pacote fiscal, mas fecha a semana em alta",
+        "subtitulo": "O dólar encerrou a sexta-feira cotado a R$ 5,75 após o avanço do pacote fiscal no Brasil, mas acumulou alta de 0,74% na semana.",
+        "texto": "Na sexta-feira (11), o dólar comercial caiu 0,54% e fechou a R$ 5,75. Apesar do alívio no dia, a moeda norte-americana acumulou valorização de 0,74% na semana. Já o Ibovespa, principal índice da bolsa brasileira, recuou 0,24% na sessão e encerrou a semana com perda acumulada de 3%.\n\nO recuo da moeda foi motivado pela perda de força do dólar no exterior e pela conclusão da votação do pacote fiscal no Congresso brasileiro, com a promulgação da proposta que limita despesas públicas. Em contrapartida, a bolsa brasileira foi pressionada pela desvalorização do petróleo no exterior, que caiu cerca de 6% devido à redução de tensões no Oriente Médio.\n\nO movimento reflete como a aprovação de regras fiscais no Brasil e o alívio nas tensões geopolíticas internacionais influenciam diretamente a cotação das moedas e o desempenho do mercado financeiro nacional.",
+        "afeta": "Para as empresas: As ações da Petrobras caíram cerca de 4% no dia, impactadas diretamente pelo tombo dos preços internacionais do petróleo.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
-        "data_publicacao": "2026-12-10T20:54:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+        "data_publicacao": "2026-12-11T22:49:00",
         "glossario": [
           {
-            "term": "Prova de vida",
-            "meaning": "Procedimento periódico que comprova que a pessoa que recebe o benefício está viva para manter os pagamentos regulares."
+            "term": "Ibovespa",
+            "meaning": "Índice que mede o desempenho médio das ações mais negociadas na bolsa de valores brasileira."
           },
           {
-            "term": "CadÚnico",
-            "meaning": "Cadastro Único, registro do governo federal que reúne dados sobre famílias de baixa renda no Brasil."
+            "term": "Ajuste fiscal",
+            "meaning": "Conjunto de ações do governo voltadas a controlar despesas e equilibrar as contas públicas."
+          },
+          {
+            "term": "Petróleo tipo Brent",
+            "meaning": "Tipo de petróleo extraído no Mar do Norte que serve como padrão para os preços no mercado internacional."
           }
         ]
       },
       {
-        "id": "525e81822bb6",
+        "id": "23a87a77f4ea",
         "categoria": "BRASIL",
-        "titulo": "Câmara do DF aprova projetos para vender ou federalizar o BRB",
-        "subtitulo": "Deputados distritais autorizaram a transferência do controle do BRB para o governo federal ou a venda para o setor privado. Medida busca socorrer o banco após crise.",
-        "texto": "A Câmara Legislativa do Distrito Federal aprovou dois projetos enviados pelo governo local que permitem repassar o controle acionário do Banco de Brasília (BRB) para uma instituição federal ou vendê-lo para o setor privado. O projeto de lei foi aprovado em definitivo, enquanto a proposta de emenda à Lei Orgânica passou em primeiro turno e deve ter uma segunda votação.\n\nA iniciativa tenta reorganizar o BRB após o banco sofrer perdas bilionárias em negócios com o Banco Master, caso investigado pela Polícia Federal desde o fim de 2025. Por causa da crise e da falta de publicação do balanço daquele ano, a instituição teve o registro de companhia aberta suspenso pela Comissão de Valores Mobiliários (CVM).\n\nO processo decide o futuro da instituição responsável pelas contas públicas do Distrito Federal e por programas de fomento da região. O texto aprovado prioriza passar a instituição para o governo federal, mas autoriza a venda direta a empresas particulares se essa primeira opção não der certo.",
-        "afeta": "Para os funcionários concursados do banco, o projeto aprovado exige a manutenção de todos os contratos e proíbe demissões sem justa causa. Para as empresas: Empresas privadas interessadas em adquirir o banco poderão assumir o negócio quitando dívidas ou injetando recursos para recuperar a instituição, caso a opção federal não se concretize.",
+        "titulo": "Aneel aprova Tarifa Hora Certa com preço de energia variável conforme o horário",
+        "subtitulo": "A nova regra começa em 2028 para quem consome a partir de 500 kWh por mês e não deve atingir a maioria das residências brasileiras.",
+        "texto": "A Agência Nacional de Energia Elétrica (Aneel), órgão regulador do setor, aprovou a Tarifa Hora Certa, sistema em que o valor cobrado pela energia varia conforme o momento do dia. A nova cobrança começará a ser aplicada em abril de 2028 para unidades conectadas em baixa tensão que consomem a partir de 500 quilowatt-hora por mês (kWh/mês), atingindo cerca de 5,7 milhões de consumidores de forma gradual até 2031.\n\nA mudança ocorre por causa do avanço das usinas eólicas e solares no país. A micro e minigeração distribuída, formada principalmente por painéis solares em telhados, saltou de 3,01 gigawatts em 2020 para mais de 55 gigawatts em 2026. Esse crescimento gera muita energia barata durante o dia, mas exige o acionamento de usinas termelétricas, que têm custo maior, para atender à alta demanda no início da noite.\n\nA regra busca incentivar o uso da rede elétrica em momentos de menor procura e diminuir o desperdício de fontes renováveis. Com três faixas de valores (ponta, intermediária e fora de ponta), quem transfere o consumo para horários mais baratos consegue reduzir a conta, enquanto quem concentra o gasto nos horários de maior demanda paga mais.",
+        "afeta": "A maioria das famílias não sentirá impacto direto, já que o consumo médio residencial no Brasil é de 160 kWh por mês e beneficiários da Tarifa Social ficaram de fora. Casas que consomem acima do limite poderão economizar se adaptarem suas rotinas para fora dos horários de pico. Para as empresas: Comércios, frigoríficos, bares e pequenas indústrias poderão pagar menos na fatura de luz caso consigam reprogramar suas atividades e maquinários para períodos fora do horário de ponta.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/camara-do-df-aprova-projetos-que-autorizam-vender-ou-federalizar-brb",
-        "data_publicacao": "2026-12-10T14:55:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+        "data_publicacao": "2026-12-11T21:16:00",
         "glossario": [
           {
-            "term": "Federalização",
-            "meaning": "Processo em que o governo federal ou um órgão da União assume o controle de uma instituição ou empresa que pertencia a um estado ou ao Distrito Federal."
+            "term": "Aneel",
+            "meaning": "Agência reguladora do governo responsável por fiscalizar e definir regras para o setor de energia elétrica no Brasil."
           },
           {
-            "term": "CVM",
-            "meaning": "Comissão de Valores Mobiliários, órgão público que fiscaliza e regulamenta o mercado financeiro e a negociação de ações de empresas no Brasil."
+            "term": "Quilowatt-hora (kWh)",
+            "meaning": "Unidade de medida que calcula a quantidade de energia elétrica consumida em um período."
+          },
+          {
+            "term": "Horário de ponta",
+            "meaning": "Período de três horas consecutivas, geralmente no início da noite, em que a rede elétrica tem maior demanda e a energia fica mais cara."
           }
         ]
       },
       {
-        "id": "63a831db8c1d",
-        "categoria": "BRASIL",
-        "titulo": "Proibição de propaganda de bets faz setor de serviços cair 0,3% em outubro",
-        "subtitulo": "O setor de serviços recuou 0,3% em outubro após o fim da publicidade de apostas online, que atingiu TVs, portais e agências.",
-        "texto": "O setor de serviços no Brasil recuou 0,3% em outubro na comparação com setembro, de acordo com a Pesquisa Mensal de Serviços do IBGE. Três dos cinco segmentos acompanhados registraram queda, puxados principalmente pela retração nos setores de publicidade e comunicação.\n\nA proibição das apostas virtuais começou a valer no país em 25 de setembro. As empresas do segmento de apostas investiam quantias elevadas em anúncios, que eram fontes relevantes de receita para canais de televisão aberta, portais de notícias e agências de mídia digital.\n\nO setor de serviços serve como termômetro da economia porque concentra atividades que geram muitos empregos. Com a queda de outubro, o setor ficou 1% abaixo do seu ápice histórico, alcançado em outubro de 2025, desacelerando o crescimento acumulado no período de doze meses.",
-        "afeta": "Especialistas apontam que a renda antes direcionada a apostas tende a ir para outras compras, poupança ou quitação de dívidas, embora o IBGE ressalte que ainda não há como confirmar para onde esse dinheiro foi. Para as empresas: Veículos de mídia, como TVs abertas e provedores de conteúdo na internet, além de agências de publicidade digital, perderam receitas importantes com o término das propagandas de apostas.",
+        "id": "6a8cf2cc952d",
+        "categoria": "MUNDO",
+        "titulo": "Papa Leão XIV pede denúncias de abuso sexual e cooperação com a Justiça",
+        "subtitulo": "O pontífice defendeu que suspeitas de abusos cometidos pelo clero sejam levadas às autoridades civis e garantiu que a Igreja proíbe represálias a denunciantes.",
+        "texto": "Em reunião com a comissão do Vaticano voltada à proteção de menores, o papa Leão XIV declarou que a Justiça requer colaboração com as autoridades civis e o cumprimento das leis. O pontífice incentivou a realização de denúncias de abusos cometidos por membros do clero mesmo quando a legislação não exigir a comunicação de forma explícita, assegurando que a Igreja proíbe represálias contra quem faz os relatos.\n\nA declaração ocorreu após a comissão vaticana divulgar um relatório anual, no dia 3 de dezembro, com duras críticas sobre a condução de denúncias de abuso pela Igreja. De acordo com o documento, pessoas que sofreram violência relatam com frequência a sensação de manipulação por bispos, o que indica que ainda há muito a fazer para aperfeiçoar essas respostas.",
+        "afeta": "Fiéis e vítimas contam com o posicionamento oficial do Vaticano para registrar denúncias junto às autoridades civis, com a garantia de que a Igreja veta punições a quem se manifestar.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/servicos-caem-03-em-outubro-afetados-pelo-fim-de-propaganda-de-bets",
-        "data_publicacao": "2026-12-10T14:21:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual",
+        "data_publicacao": "2026-12-11T12:39:00",
         "glossario": [
           {
-            "term": "Pesquisa Mensal de Serviços (PMS)",
-            "meaning": "Levantamento feito pelo IBGE que acompanha todo mês o faturamento e a evolução do setor de serviços no país."
-          },
-          {
-            "term": "Bets",
-            "meaning": "Empresas que atuavam oferecendo apostas esportivas e jogos pela internet."
+            "term": "Clero",
+            "meaning": "Grupo formado por pessoas consagradas ao sacerdócio religioso, como padres e bispos."
           }
         ]
       }
@@ -2559,6 +2647,10 @@
       {
         "data": "Out/26",
         "valor": "4.63"
+      },
+      {
+        "data": "Nov/26",
+        "valor": "4.82"
       }
     ]
   }

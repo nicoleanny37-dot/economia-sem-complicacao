@@ -1,234 +1,250 @@
 {
-  "atualizado_em_utc": "2026-12-13T01:55:01Z",
+  "atualizado_em_utc": "2026-12-14T01:44:26Z",
   "editorias": {
     "hoje": [
       {
+        "id": "8731a743ac7d",
+        "categoria": "BRASIL",
+        "titulo": "China autoriza mais sete frigoríficos brasileiros a exportar carnes",
+        "subtitulo": "O governo chinês liberou novas fábricas de carne bovina, de aves e suína do Brasil, elevando para 11 o total de unidades aprovadas após auditorias recentes.",
+        "texto": "A Administração-Geral de Aduanas da China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o país asiático. A liberação contempla três unidades de carne bovina, três de carne de aves e uma de carne suína, localizadas em cinco estados.\n\nEm setembro, autoridades chinesas avaliaram 17 fábricas brasileiras de forma remota. Logo após as inspeções sanitárias, quatro unidades receberam aval imediato. Com a nova decisão, o grupo de plantas aprovadas subiu para 11, após as empresas cumprirem exigências complementares coordenadas com o Ministério da Agricultura e Pecuária.\n\nA China é o principal cliente do agronegócio do Brasil, concentrando 31,2% das exportações do setor de janeiro a novembro de 2026, com compras de 51,4 bilhões de dólares. As novas autorizações abrem espaço para aumentar a venda externa de proteínas animais ao mercado chinês.",
+        "afeta": "Para as empresas: Os frigoríficos autorizados passam a ter permissão formal para vender produtos ao mercado chinês, abrindo novas frentes de negócios no principal destino internacional da carne brasileira.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+        "data_publicacao": "2026-12-13T20:44:00",
+        "glossario": [
+          {
+            "term": "GACC",
+            "meaning": "Administração-Geral de Aduanas da China, órgão responsável por controlar a entrada de mercadorias estrangeiras no território chinês."
+          },
+          {
+            "term": "Carne in natura",
+            "meaning": "Produto comercializado em estado natural, sem passar por processos de industrialização ou cozimento."
+          }
+        ]
+      },
+      {
+        "id": "cd955210d2d6",
+        "categoria": "BRASIL",
+        "titulo": "Especialistas alertam para riscos de brinquedos sem selo do Inmetro nas compras de Natal",
+        "subtitulo": "Órgãos de fiscalização e pediatras orientam sobre cuidados com brinquedos irregulares no fim de ano após queda de 45% nas vendas do setor nacional na Black Friday de 2026.",
+        "texto": "Com a chegada do Natal, pediatras e órgãos de defesa do consumidor reforçam o alerta para os riscos de comprar brinquedos sem certificação ou fora da faixa etária recomendada. No Brasil, itens voltados para crianças de até 14 anos precisam ter o registro do Inmetro, que atesta regras de segurança contra intoxicação, inflamabilidade e outros perigos.\n\nA fiscalização já encontrou problemas semelhantes antes: em novembro de 2025, o Inmetro apreendeu mais de 90 mil produtos irregulares na Operação Natal Seguro, principalmente pela falta do selo obrigatório. Além disso, a Abrinq informou que as vendas do setor de brinquedos caíram 45% na Black Friday de 2026 em relação ao ano anterior, reflexo da procura por produtos importados mais baratos na internet.\n\nA compra de produtos sem certificação traz riscos diretos à saúde infantil, como peças pequenas que causam engasgo, tintas com substâncias tóxicas, ímãs e baterias acessíveis. Os cuidados precisam aumentar nas férias escolares, período em que as crianças passam mais tempo em casa com os novos presentes.",
+        "afeta": "Quem compra pela internet deve desconfiar de preços muito baixos, verificar a reputação do vendedor e guardar comprovantes. O consumidor tem até sete dias para se arrepender e devolver produtos comprados online. Para as empresas: Fabricantes nacionais enfrentam forte concorrência de produtos importados vendidos em plataformas digitais, fator associado pela Abrinq ao tombo de 45% nas vendas da última Black Friday.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+        "data_publicacao": "2026-12-13T12:40:00",
+        "glossario": [
+          {
+            "term": "Inmetro",
+            "meaning": "Instituto Nacional de Metrologia, Qualidade e Tecnologia, órgão público responsável por testar e certificar a segurança de produtos vendidos no país."
+          },
+          {
+            "term": "Abrinq",
+            "meaning": "Associação Brasileira dos Fabricantes de Brinquedos, entidade que reúne as empresas que produzem brinquedos no Brasil."
+          },
+          {
+            "term": "Direito de arrependimento",
+            "meaning": "Regra prevista na lei que permite ao comprador desistir de uma compra feita pela internet em até sete dias e receber o dinheiro de volta."
+          }
+        ]
+      },
+      {
+        "id": "8616508e5305",
+        "categoria": "BRASIL",
+        "titulo": "Funttel aplica R$ 1,43 bilhão em projetos de inovação e tecnologia no Brasil",
+        "subtitulo": "Entre 2023 e 2026, o fundo financiou mais de 160 operações em telecomunicações, incluindo inteligência artificial, centros de dados e redes 5G.",
+        "texto": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) destinou R$ 1,43 bilhão para pesquisas e inovação entre 2023 e 2026. Os recursos apoiaram mais de 160 contratos em segmentos como conexão 5G, inteligência artificial e infraestrutura digital.\n\nOs repasses foram feitos por meio de parcerias com o BNDES, a Finep e o CPQD. No intervalo avaliado, os aportes anuais do Funttel subiram R$ 83,7 milhões, um crescimento acima de 26%, com R$ 1,3 bilhão focado em redes avançadas e centros de dados em 2026.\n\nDe acordo com o Ministério das Comunicações, o financiamento fortalece a infraestrutura técnica do país, apoia o desenvolvimento de soluções brasileiras e reduz a dependência de tecnologias vindas do exterior.",
+        "afeta": "Moradores de cidades afastadas dos grandes centros, como Miguel Alves (PI), passam a ter exames cardíacos analisados à distância por especialistas em hospitais de São Paulo sem precisar viajar. Para as empresas: Empresas e centros de tecnologia contam com crédito para desenvolver novas plataformas digitais e ampliar a capacidade e a segurança de suas instalações de processamento de dados.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
+        "data_publicacao": "2026-12-13T12:30:00",
+        "glossario": [
+          {
+            "term": "Funttel",
+            "meaning": "Fundo público voltado a financiar o desenvolvimento e a inovação tecnológica no setor de telecomunicações do Brasil."
+          },
+          {
+            "term": "Data centers",
+            "meaning": "Instalações físicas com servidores usadas para guardar, gerenciar e processar grande volume de dados digitais."
+          },
+          {
+            "term": "Internet das Coisas (IoT)",
+            "meaning": "Conexão digital entre aparelhos e sistemas para comunicação e envio de dados pela internet."
+          }
+        ]
+      },
+      {
         "id": "5ca9c4cc0cb4",
         "categoria": "BRASIL",
-        "titulo": "Compras de Natal de última hora exigem atenção redobrada contra golpes virtuais",
-        "subtitulo": "A pressa no fim de ano eleva o risco de golpes na internet. Especialistas alertam para fraudes com páginas clonadas e orientam sobre cuidados nos pagamentos.",
-        "texto": "Especialistas em segurança alertam que a correria para adquirir presentes de Natal de última hora amplia o risco de cair em fraudes virtuais. O senso de urgência e a busca por promoções tornam os consumidores mais vulneráveis a abordagens criminosas feitas por mensagens, redes sociais e anúncios com preços exageradamente baixos.\n\nSegundo levantamento da Serasa Experian, mais de 155 mil tentativas de fraude no comércio online foram registradas em dezembro de 2025, sendo 73,7% concentradas nos primeiros 20 dias do mês. Além disso, pesquisa realizada em novembro apontou que 22% dos participantes já haviam recebido alguma tentativa de golpe ligada às compras natalinas.\n\nOs esquemas criminosos utilizam ferramentas como inteligência artificial para clonar a aparência de lojas reais e bancos com precisão visual. Caírem nessas armadilhas gera perda financeira direta para os compradores e pode comprometer dados bancários para fraudes futuras.",
-        "afeta": "Consumidores podem sofrer prejuízos ao pagar por produtos que não existem ou terem dados violados, por isso especialistas recomendam o uso de cartões virtuais temporários e cautela redobrada em transações com Pix.",
+        "titulo": "Compras de Natal de última hora exigem atenção redobrada contra fraudes na internet",
+        "subtitulo": "A pressa no fim de ano eleva o risco de golpes virtuais. Em dezembro de 2025, o comércio eletrônico registrou mais de 155 mil tentativas de fraude.",
+        "texto": "Especialistas alertam que a pressa e a procura por descontos nas compras de Natal aumentam o risco de golpes virtuais. Criminosos aproveitam o descuido e a ansiedade dos consumidores para criar lojas de fachada, enviar mensagens com links falsos e roubar dinheiro ou dados pessoais.\n\nDados da Serasa Experian mostram que o comércio online somou mais de 155 mil tentativas de fraude em dezembro de 2025, com 73,7% dos casos nos primeiros vinte dias do mês. Além disso, levantamento feito em novembro apontou que 22% dos entrevistados já haviam recebido tentativas de golpe relacionadas às compras natalinas.\n\nO fim de ano reúne grande volume de compras e atenção reduzida de quem consome. Criminosos agora utilizam inteligência artificial para copiar sites de lojas famosas e bancos com extrema precisão, eliminando erros de escrita e falhas visuais que antes facilitavam identificar páginas falsas.",
+        "afeta": "Quem compra com pressa corre o risco de perder recursos financeiros de forma imediata ou ter informações bancárias roubadas ao transferir valores ou clicar em ofertas suspeitas. Para as empresas: Empresas com marcas conhecidas enfrentam a clonagem de suas páginas virtuais e o uso indevido de suas identidades por esquemas criminosos.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
         "data_publicacao": "2026-12-12T19:25:00",
         "glossario": [
           {
             "term": "E-commerce",
-            "meaning": "Comércio eletrônico, que se refere à compra e venda de produtos ou serviços pela internet."
+            "meaning": "Comércio eletrônico, termo que define as operações de compra e venda realizadas por meio da internet."
           },
           {
-            "term": "Cartão virtual temporário",
-            "meaning": "Número de cartão gerado pelo aplicativo do banco que vale apenas para uma única compra, evitando o roubo dos dados do cartão principal."
+            "term": "MED",
+            "meaning": "Mecanismo Especial de Devolução, ferramenta criada para auxiliar na recuperação de valores em caso de fraudes no Pix."
           },
           {
-            "term": "MED (Mecanismo Especial de Devolução)",
-            "meaning": "Procedimento oficial que facilita a tentativa de devolução de recursos enviados por Pix quando ocorre fraude."
-          }
-        ]
-      },
-      {
-        "id": "ce5d0cf9e2b5",
-        "categoria": "BRASIL",
-        "titulo": "Congresso promulga Emenda 143 com travas de gastos públicos e tributação de big techs e bancos",
-        "subtitulo": "O Congresso promulgou a Emenda Constitucional 143 e aprovou projeto que taxa big techs e bancos, com impacto fiscal previsto em R$ 70 bilhões em 2027.",
-        "texto": "O Congresso Nacional promulgou a Emenda Constitucional 143/2026, que estabelece regras para conter despesas públicas caso a dívida do país aumente em relação ao Produto Interno Bruto (PIB). Além disso, os parlamentares aprovaram e enviaram para sanção presidencial um projeto de lei que cria a Cide-Digital sobre grandes empresas de tecnologia e eleva tributos de instituições financeiras e investimentos.\n\nAs medidas fazem parte da segunda fase do pacote de ajuste fiscal apresentado pelo governo federal. A proposta original do Executivo previa um alívio orçamentário de R$ 100 bilhões para 2027, mas alterações feitas durante a análise na Câmara e no Senado reduziram a projeção para R$ 70 bilhões, divididos entre R$ 60 bilhões em economia de despesas e R$ 10 bilhões em arrecadação de tributos.\n\nDe acordo com o relator da proposta na Câmara, deputado Mauro Benevides Filho, o efeito do pacote pode alcançar R$ 1 trilhão em dez anos. O plano aciona gatilhos com corte de 30% em custeio administrativo, redução de 10% em emendas parlamentares e restrições a reajustes salariais de servidores sempre que a dívida subir em proporção ao PIB.",
-        "afeta": "Aplicações em fundos imobiliários e do agronegócio terão alíquota de 5% sobre rendimentos para novos títulos a partir de 2027. Além disso, no mínimo 8% do Fundeb precisará financiar vagas escolares de tempo integral. Para as empresas: Grandes empresas de tecnologia terão alíquota de 5% de Cide-Digital sobre receitas no país a partir de abril de 2027, bancos terão a alíquota da CSLL elevada de 20% para 25% e as doações empresariais a campanhas eleitorais voltam a ser autorizadas, dependendo de lei posterior.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-        "data_publicacao": "2026-12-12T13:00:00",
-        "glossario": [
-          {
-            "term": "PIB",
-            "meaning": "Produto Interno Bruto, soma de todos os bens e serviços finais produzidos no país."
-          },
-          {
-            "term": "Gatilho fiscal",
-            "meaning": "Regra automática de cortes e limites de gastos ativada quando a dívida pública cresce."
-          },
-          {
-            "term": "Cide-Digital",
-            "meaning": "Contribuição sobre a receita bruta de grandes empresas de tecnologia em serviços digitais no Brasil."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, tributo cobrado sobre o lucro das pessoas jurídicas."
-          },
-          {
-            "term": "Precatórios",
-            "meaning": "Dívidas do governo com pessoas ou empresas decorrentes de condenações judiciais definitivas."
-          }
-        ]
-      },
-      {
-        "id": "f734286fc6e5",
-        "categoria": "BRASIL",
-        "titulo": "Maricá vai receber primeira fábrica de tratores para agricultura familiar no Brasil",
-        "subtitulo": "Maricá (RJ) terá fábrica de tratores para a agricultura familiar. A previsão é produzir 3 mil máquinas por ano a partir de 2028 e gerar mais de 300 empregos diretos.",
-        "texto": "A cidade de Maricá, no estado do Rio de Janeiro, recebeu a pedra fundamental da primeira fábrica de tratores voltada à agricultura familiar no Brasil. O plano é desenvolver veículos e maquinários compactos, adaptados para as necessidades de pequenas propriedades rurais.\n\nA fábrica nasce de uma parceria entre a Prefeitura de Maricá, o Movimento dos Trabalhadores Sem Terra (MST), a empresa OZ, a Associação Internacional para a Cooperação Popular (Baobá) e a estatal chinesa Sinomach. A OZ explicou que escolheu o município pelo alinhamento com as ações locais de incentivo ao setor rural, como a Companhia Maricá de Alimentos.\n\nA previsão do projeto é fabricar 3 mil máquinas por ano a partir de 2028. Os tratores compactos, de 25 e 50 cavalos de potência, e as colheitadeiras devem atender pequenos produtores de grãos, leite, hortaliças e pecuária em várias regiões do país.",
-        "afeta": "A nova fábrica deve abrir mais de 300 postos de trabalho diretos na região, além de fornecer maquinário próprio para agricultores familiares aumentarem a produção no campo. Para as empresas: Cooperativas rurais poderão contar com máquinas ajustadas para a colheita e o manejo de produtos como feijão, arroz, trigo, milho e centeio.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
-        "data_publicacao": "2026-12-12T12:15:00",
-        "glossario": [
-          {
-            "term": "Agricultura familiar",
-            "meaning": "Modelo de produção rural administrado por uma família, com mão de obra formada principalmente pelos próprios membros da casa."
-          }
-        ]
-      },
-      {
-        "id": "cd89b46c87a4",
-        "categoria": "BRASIL",
-        "titulo": "Dólar recua para R$ 5,75 nesta sexta-feira, mas fecha a semana com alta de 0,74%",
-        "subtitulo": "A moeda norte-americana caiu após a aprovação do pacote fiscal no Congresso, mas subiu na semana. A bolsa encerrou em queda pressionada pelo petróleo.",
-        "texto": "O dólar comercial fechou esta sexta-feira (11) em queda de 0,54%, cotado a R$ 5,75. Apesar desse recuo no dia, a moeda acumulou avanço de 0,74% ao longo da semana. No mesmo pregão, o Ibovespa, principal índice da bolsa de valores brasileira, caiu 0,24% e encerrou aos 165.174,38 pontos, somando uma perda semanal de 3%.\n\nNo Brasil, o Congresso concluiu a votação do pacote de ajuste fiscal: a proposta que limita os gastos públicos foi promulgada, e o texto para elevar a arrecadação foi para sanção presidencial. No exterior, o dólar perdeu força em relação a outras moedas e os preços do petróleo caíram cerca de 6%, refletindo a diminuição das tensões no Oriente Médio.\n\nO mercado acompanhou a definição do cenário fiscal no país e a movimentação das commodities no exterior. A forte baixa do barril de petróleo atingiu diretamente papéis de peso no mercado acionário local, limitando o desempenho da bolsa no fim da semana.",
-        "afeta": "Para as empresas: As ações da Petrobras caíram cerca de 4%, prejudicadas pela queda de 6% no preço do barril de petróleo no mercado internacional.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-        "data_publicacao": "2026-12-11T22:49:00",
-        "glossario": [
-          {
-            "term": "Ibovespa",
-            "meaning": "Principal índice de ações da bolsa brasileira, que reúne as empresas mais negociadas no mercado."
-          },
-          {
-            "term": "PEC",
-            "meaning": "Proposta de Emenda à Constituição, tipo de projeto legislativo que modifica regras da Constituição Federal."
+            "term": "Autenticação multifator",
+            "meaning": "Recurso de segurança que exige mais de uma confirmação para liberar o acesso, como senha e código enviado por mensagem."
           }
         ]
       }
     ],
     "brasil": [
       {
+        "id": "cd955210d2d6",
+        "categoria": "BRASIL",
+        "titulo": "Especialistas alertam para riscos de brinquedos sem selo do Inmetro nas compras de Natal",
+        "subtitulo": "Órgãos de fiscalização e pediatras orientam sobre cuidados com brinquedos irregulares no fim de ano após queda de 45% nas vendas do setor nacional na Black Friday de 2026.",
+        "texto": "Com a chegada do Natal, pediatras e órgãos de defesa do consumidor reforçam o alerta para os riscos de comprar brinquedos sem certificação ou fora da faixa etária recomendada. No Brasil, itens voltados para crianças de até 14 anos precisam ter o registro do Inmetro, que atesta regras de segurança contra intoxicação, inflamabilidade e outros perigos.\n\nA fiscalização já encontrou problemas semelhantes antes: em novembro de 2025, o Inmetro apreendeu mais de 90 mil produtos irregulares na Operação Natal Seguro, principalmente pela falta do selo obrigatório. Além disso, a Abrinq informou que as vendas do setor de brinquedos caíram 45% na Black Friday de 2026 em relação ao ano anterior, reflexo da procura por produtos importados mais baratos na internet.\n\nA compra de produtos sem certificação traz riscos diretos à saúde infantil, como peças pequenas que causam engasgo, tintas com substâncias tóxicas, ímãs e baterias acessíveis. Os cuidados precisam aumentar nas férias escolares, período em que as crianças passam mais tempo em casa com os novos presentes.",
+        "afeta": "Quem compra pela internet deve desconfiar de preços muito baixos, verificar a reputação do vendedor e guardar comprovantes. O consumidor tem até sete dias para se arrepender e devolver produtos comprados online. Para as empresas: Fabricantes nacionais enfrentam forte concorrência de produtos importados vendidos em plataformas digitais, fator associado pela Abrinq ao tombo de 45% nas vendas da última Black Friday.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+        "data_publicacao": "2026-12-13T12:40:00",
+        "glossario": [
+          {
+            "term": "Inmetro",
+            "meaning": "Instituto Nacional de Metrologia, Qualidade e Tecnologia, órgão público responsável por testar e certificar a segurança de produtos vendidos no país."
+          },
+          {
+            "term": "Abrinq",
+            "meaning": "Associação Brasileira dos Fabricantes de Brinquedos, entidade que reúne as empresas que produzem brinquedos no Brasil."
+          },
+          {
+            "term": "Direito de arrependimento",
+            "meaning": "Regra prevista na lei que permite ao comprador desistir de uma compra feita pela internet em até sete dias e receber o dinheiro de volta."
+          }
+        ]
+      },
+      {
         "id": "f734286fc6e5",
         "categoria": "BRASIL",
-        "titulo": "Maricá vai receber primeira fábrica de tratores para agricultura familiar no Brasil",
-        "subtitulo": "Maricá (RJ) terá fábrica de tratores para a agricultura familiar. A previsão é produzir 3 mil máquinas por ano a partir de 2028 e gerar mais de 300 empregos diretos.",
-        "texto": "A cidade de Maricá, no estado do Rio de Janeiro, recebeu a pedra fundamental da primeira fábrica de tratores voltada à agricultura familiar no Brasil. O plano é desenvolver veículos e maquinários compactos, adaptados para as necessidades de pequenas propriedades rurais.\n\nA fábrica nasce de uma parceria entre a Prefeitura de Maricá, o Movimento dos Trabalhadores Sem Terra (MST), a empresa OZ, a Associação Internacional para a Cooperação Popular (Baobá) e a estatal chinesa Sinomach. A OZ explicou que escolheu o município pelo alinhamento com as ações locais de incentivo ao setor rural, como a Companhia Maricá de Alimentos.\n\nA previsão do projeto é fabricar 3 mil máquinas por ano a partir de 2028. Os tratores compactos, de 25 e 50 cavalos de potência, e as colheitadeiras devem atender pequenos produtores de grãos, leite, hortaliças e pecuária em várias regiões do país.",
-        "afeta": "A nova fábrica deve abrir mais de 300 postos de trabalho diretos na região, além de fornecer maquinário próprio para agricultores familiares aumentarem a produção no campo. Para as empresas: Cooperativas rurais poderão contar com máquinas ajustadas para a colheita e o manejo de produtos como feijão, arroz, trigo, milho e centeio.",
+        "titulo": "Maricá terá primeira fábrica de tratores voltada para a agricultura familiar no Brasil",
+        "subtitulo": "O município de Maricá vai receber uma fábrica de máquinas agrícolas compactas para pequenos produtores, com previsão de gerar mais de 300 empregos diretos.",
+        "texto": "A cidade de Maricá, no Rio de Janeiro, iniciou a implantação da primeira fábrica de tratores do país dedicada à agricultura familiar. A unidade vai produzir equipamentos compactos de 25 e 50 cavalos de potência, além de colheitadeiras adaptadas para cooperativas trabalharem com arroz, feijão, trigo, centeio e milho.\n\nA iniciativa reúne a Prefeitura de Maricá, o Movimento dos Trabalhadores Sem Terra (MST), a empresa OZ, a Associação Baobá e o grupo estatal chinês Sinomach. O município foi escolhido por manter políticas públicas voltadas ao campo, como a Companhia Maricá de Alimentos.\n\nO projeto pretende suprir a carência de máquinas menores no campo em todo o país, facilitando o trabalho em hortaliças, grãos e na pecuária de leite e corte. A previsão da prefeitura é produzir 3 mil máquinas por ano a partir de 2028.",
+        "afeta": "A nova indústria deve gerar mais de 300 vagas diretas de trabalho no município e facilitar o acesso a ferramentas para famílias agricultoras. Para as empresas: Cooperativas e propriedades rurais familiares poderão contar com colheitadeiras e tratores projetados especificamente para a sua escala de trabalho.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
         "data_publicacao": "2026-12-12T12:15:00",
         "glossario": [
           {
             "term": "Agricultura familiar",
-            "meaning": "Modelo de produção rural administrado por uma família, com mão de obra formada principalmente pelos próprios membros da casa."
-          }
-        ]
-      },
-      {
-        "id": "c09775b4b133",
-        "categoria": "BRASIL",
-        "titulo": "CMN aumenta limite de crédito para estados e municípios em R$ 1 bilhão",
-        "subtitulo": "Com a decisão do Conselho Monetário Nacional, o teto anual de empréstimos para governos locais sobe para R$ 32,625 bilhões até o fim do ano.",
-        "texto": "O Conselho Monetário Nacional (CMN) aprovou a ampliação em R$ 1 bilhão no limite global para empréstimos tomados por estados, municípios e pelo Distrito Federal. Com isso, o teto anual passou de R$ 31,625 bilhões para R$ 32,625 bilhões.\n\nDe acordo com o Ministério da Fazenda, a medida ocorreu porque os limites de contratação de crédito previstos pelo conselho estavam praticamente no fim. O valor adicionado veio do remanejamento de uma folga fiscal de R$ 7,49 bilhões encontrada pelo Tesouro Nacional em governos locais que participam de programas de ajuste.\n\nO aumento amplia a capacidade de financiamento dos governos locais por meio de contratos com garantia da União. Essa garantia faz com que o Tesouro Nacional cubra eventuais calotes, diminuindo o risco para as instituições financeiras e facilitando a liberação dos empréstimos.",
-        "afeta": "Para as empresas: Bancos e instituições financeiras assumem menor risco ao emprestar recursos para os governos locais, pois contam com a garantia de pagamento coberta pelo Tesouro Nacional.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-        "data_publicacao": "2026-12-11T21:32:00",
-        "glossario": [
-          {
-            "term": "Conselho Monetário Nacional (CMN)",
-            "meaning": "Órgão responsável por definir as regras gerais da política de crédito e da moeda no Brasil."
+            "meaning": "Cultivo de alimentos realizado e gerenciado por núcleos familiares em pequenas ou médias propriedades."
           },
           {
-            "term": "Garantia da União",
-            "meaning": "Compromisso em que o governo federal se responsabiliza por quitar a dívida caso o devedor não pague o empréstimo."
+            "term": "Cooperativa",
+            "meaning": "União de trabalhadores ou produtores que se juntam para comprar insumos ou vender produtos em conjunto."
           }
         ]
       },
       {
         "id": "0a80c70f4fd9",
         "categoria": "POLÍTICA",
-        "titulo": "Câmara aprova tributação de big techs e alta de impostos sobre bancos e investimentos",
-        "subtitulo": "A proposta cria tributo de 5% para grandes empresas de tecnologia, eleva a CSLL de bancos e taxa aplicações como LCI e LCA a partir de 2027.",
-        "texto": "A Câmara dos Deputados concluiu a votação do Projeto de Lei 6155/26, que segue para sanção presidencial. A medida cria uma tributação sobre grandes empresas de tecnologia, amplia os impostos pagos por instituições financeiras e começa a cobrar tributos sobre rendimentos de investimentos que antes eram isentos.\n\nO texto integra a segunda fase do ajuste fiscal do governo federal, voltado a elevar a arrecadação e conter despesas. O objetivo desse conjunto de medidas é alcançar uma economia de cerca de R$ 78 bilhões por ano a partir de 2027.\n\nA decisão modifica a cobrança tributária no país a partir de abril de 2027. Gigantes da tecnologia e bancos passarão a recolher alíquotas maiores, e o governo passará a tributar novas operações financeiras para ampliar receitas públicas.",
-        "afeta": "Pessoas físicas pagarão 5% de Imposto de Renda sobre rendimentos obtidos em títulos como LCI e LCA emitidos após 31 de dezembro de 2026, além de investimentos em fundos imobiliários e Fiagros. Para as empresas: Grandes empresas de tecnologia pagarão 5% sobre a receita bruta mensal no país com a Cide-Digital, e os bancos terão a alíquota da CSLL elevada de 20% para 25%.",
+        "titulo": "Câmara aprova projeto que tributa big techs e eleva impostos sobre bancos e investimentos",
+        "subtitulo": "Texto aprovado pelos deputados cria taxa para gigantes da tecnologia, eleva tributo de bancos e passa a cobrar Imposto de Renda sobre aplicações como LCI e LCA a partir de 2027.",
+        "texto": "A Câmara dos Deputados concluiu a votação do Projeto de Lei 6155/26, que agora segue para a sanção do presidente da República. A proposta cria uma contribuição de 5% sobre a receita de grandes empresas de tecnologia no Brasil, eleva de 20% para 25% o tributo cobrado sobre o lucro dos bancos e passa a tributar rendimentos de investimentos como LCI e LCA em 5%.\n\nA proposta faz parte da segunda fase do plano de ajuste fiscal do governo federal, criado a fim de elevar receitas e diminuir despesas. O pacote tem previsão de gerar uma economia de cerca de R$ 78 bilhões por ano a partir de 2027.\n\nA aprovação modifica regras de arrecadação do país para cumprir metas fiscais, afetando diretamente a tributação de setores lucrativos da economia e alterando regras de ganhos em aplicações financeiras bastante utilizadas.",
+        "afeta": "Pessoas físicas pagarão 5% de Imposto de Renda sobre rendimentos de títulos como LCI, LCA e fundos imobiliários. A regra valerá para novos papéis, mantendo a isenção dos títulos emitidos até o fim de 2026. Para as empresas: Bancos terão aumento de 20% para 25% na alíquota sobre o lucro líquido, enquanto grandes companhias de tecnologia que faturam pelo menos 750 milhões de euros no mundo pagarão alíquota de 5% sobre receitas no país a partir de abril de 2027.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
         "data_publicacao": "2026-12-11T13:22:00",
         "glossario": [
           {
-            "term": "Cide-Digital",
-            "meaning": "Contribuição de Intervenção no Domínio Econômico sobre Serviços Digitais, imposto voltado à receita de grandes companhias de tecnologia."
+            "term": "Big techs",
+            "meaning": "Grandes corporações internacionais que dominam o mercado de tecnologia e serviços na internet."
           },
           {
             "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, tributo federal pago pelas empresas com base no lucro registrado."
+            "meaning": "Contribuição Social sobre o Lucro Líquido, um imposto federal cobrado sobre o lucro das pessoas jurídicas."
+          },
+          {
+            "term": "Cide-Digital",
+            "meaning": "Contribuição sobre serviços digitais cobrada a partir da receita bruta obtida no Brasil por grandes companhias tecnológicas."
           },
           {
             "term": "LCI e LCA",
-            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, títulos de investimento de renda fixa ligados a esses dois setores."
+            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, investimentos de renda fixa emitidos para financiar a compra de imóveis ou a produção rural."
           }
         ]
       }
     ],
     "mundo": [
       {
+        "id": "8731a743ac7d",
+        "categoria": "BRASIL",
+        "titulo": "China autoriza mais sete frigoríficos brasileiros a exportar carnes",
+        "subtitulo": "O governo chinês liberou novas fábricas de carne bovina, de aves e suína do Brasil, elevando para 11 o total de unidades aprovadas após auditorias recentes.",
+        "texto": "A Administração-Geral de Aduanas da China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o país asiático. A liberação contempla três unidades de carne bovina, três de carne de aves e uma de carne suína, localizadas em cinco estados.\n\nEm setembro, autoridades chinesas avaliaram 17 fábricas brasileiras de forma remota. Logo após as inspeções sanitárias, quatro unidades receberam aval imediato. Com a nova decisão, o grupo de plantas aprovadas subiu para 11, após as empresas cumprirem exigências complementares coordenadas com o Ministério da Agricultura e Pecuária.\n\nA China é o principal cliente do agronegócio do Brasil, concentrando 31,2% das exportações do setor de janeiro a novembro de 2026, com compras de 51,4 bilhões de dólares. As novas autorizações abrem espaço para aumentar a venda externa de proteínas animais ao mercado chinês.",
+        "afeta": "Para as empresas: Os frigoríficos autorizados passam a ter permissão formal para vender produtos ao mercado chinês, abrindo novas frentes de negócios no principal destino internacional da carne brasileira.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+        "data_publicacao": "2026-12-13T20:44:00",
+        "glossario": [
+          {
+            "term": "GACC",
+            "meaning": "Administração-Geral de Aduanas da China, órgão responsável por controlar a entrada de mercadorias estrangeiras no território chinês."
+          },
+          {
+            "term": "Carne in natura",
+            "meaning": "Produto comercializado em estado natural, sem passar por processos de industrialização ou cozimento."
+          }
+        ]
+      },
+      {
         "id": "11ae0345341b",
         "categoria": "BRASIL",
-        "titulo": "Ministério do Trabalho publica regras para escala 5x2 e garante salário de diaristas e horistas",
-        "subtitulo": "Nova portaria do Ministério do Trabalho assegura que a redução da jornada para a escala 5x2 não corte a renda mensal e permite acordos para compensar folgas.",
-        "texto": "O Ministério do Trabalho e Emprego publicou a Portaria 2.184/2026 para definir as regras da transição da escala 6 por 1 para o modelo 5 por 2. A norma estabelece que trabalhadores remunerados por hora, dia, tarefa ou peça não sofram corte no rendimento mensal com a redução das horas trabalhadas, além de autorizar negociações coletivas para compensar dias de descanso.\n\nA medida regulamenta a Emenda Constitucional 141/2026, que institui dois dias de folga remunerada na semana sem redução de salário. A jornada máxima semanal passa de 44 para 42 horas em 16 de dezembro de 2026 e alcança 40 horas em 16 de dezembro de 2027. O Supremo Tribunal Federal tem julgamento previsto sobre a transição nos dias 14 e 15 de dezembro.\n\nA alteração atinge cerca de 14,8 milhões de profissionais que atuam atualmente na escala de seis dias de trabalho para um de descanso. O reajuste no valor pago por hora ou unidade garante a manutenção do padrão de renda enquanto a carga de trabalho diminui.",
-        "afeta": "Empregados de fábricas, comércio, serviços e teleatendimento contratados por hora ou por produção terão a remuneração unitária aumentada a fim de preservar o ganho mensal total. Para as empresas: Empregadores poderão ajustar com sindicatos regimes especiais de descanso em caso de necessidades operacionais, contando com prazo de 180 dias para negociar os acordos coletivos.",
+        "titulo": "Governo define regras salariais e compensação de folgas na transição para a escala 5x2",
+        "subtitulo": "Nova portaria do Ministério do Trabalho proíbe corte de salário para quem ganha por hora ou produção e autoriza acordos sindicais para compensar dias de descanso.",
+        "texto": "O Ministério do Trabalho e Emprego publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma determina que empregados pagos por hora, dia, tarefa ou peça não tenham redução no rendimento mensal por causa da jornada menor, além de ampliar as possibilidades de compensação de folgas por meio de acordos coletivos.\n\nA medida regulamenta a Emenda Constitucional 141/2026, que assegura dois dias de descanso na semana e diminui o teto de trabalho de 44 para 42 horas semanais a partir de 16 de dezembro de 2026, com queda para 40 horas em 2027. O governo estima que 14,8 milhões de profissionais serão afetados diretamente, enquanto o Supremo Tribunal Federal avalia quatro ações sobre as etapas da mudança.\n\nA decisão traz segurança financeira ao exigir que o valor pago por unidade de trabalho seja ajustado para manter o rendimento total anterior, além de dar um prazo de 180 dias para categorias com exigências técnicas negociarem formatos especiais de compensação.",
+        "afeta": "Trabalhadores de setores como comércio, fábricas e teleatendimento passam a ter direito a dois dias de descanso semanal e mantêm o salário anterior mesmo com o corte de horas. Para as empresas: Empregadores precisarão recalcular o pagamento de quem recebe por hora ou produção e negociar com sindicatos caso precisem compensar folgas de maneira flexível em operações contínuas.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
         "data_publicacao": "2026-12-11T22:30:00",
         "glossario": [
           {
             "term": "Escala 5x2",
-            "meaning": "Modelo de trabalho no qual o profissional exerce as atividades durante cinco dias e folga dois dias na semana."
+            "meaning": "Regime de trabalho organizado em cinco dias de atividade e dois dias de descanso por semana."
           },
           {
             "term": "Acordo coletivo",
-            "meaning": "Negociação entre sindicatos de trabalhadores e empresas para definir regras específicas de trabalho da categoria."
+            "meaning": "Combinado formal firmado entre sindicatos de trabalhadores e empresas para definir condições de trabalho."
           },
           {
-            "term": "Trabalhador avulso",
-            "meaning": "Pessoa que presta serviços sem vínculo permanente de emprego, geralmente intermediada por sindicato ou órgão gestor."
+            "term": "Repouso semanal remunerado",
+            "meaning": "Folga obrigatória garantida por lei na qual o empregado recebe o pagamento normal pelo dia sem trabalhar."
           }
         ]
       },
       {
-        "id": "f2cff19e3303",
-        "categoria": "BRASIL",
-        "titulo": "Confiança da indústria sobe para 42,2 pontos em dezembro, mas fecha dois anos em nível negativo",
-        "subtitulo": "O indicador de confiança do setor industrial avançou dois pontos em dezembro e atingiu 42,2 pontos, mas completa dois anos consecutivos abaixo da marca que indica otimismo.",
-        "texto": "O Índice de Confiança do Empresário Industrial (Icei) subiu dois pontos em dezembro de 2026 e alcançou 42,2 pontos, segundo a Confederação Nacional da Indústria (CNI). Mesmo com o aumento mensal, a pontuação continua abaixo dos 50 pontos, patamar que separa o otimismo da falta de confiança. Com isso, a indústria brasileira encerra o ano acumulando dois anos ininterruptos de pessimismo.\n\nA última vez em que os industriais demonstraram confiança foi em dezembro de 2024, quando o indicador registrou 50,1 pontos. Desde essa data, a pontuação acumula perda de 7,9 pontos. De acordo com a CNI, o setor foi pressionado pela taxa básica de juros mantida em patamares elevados por muito tempo: ela ficou em 15% por quase nove meses e, apesar de cortes no ano, permaneceu em 13,75%. A entidade também citou tarifas dos Estados Unidos, concorrência com produtos importados, custos de petróleo e fretes, incerteza fiscal e discussões sobre redução de jornada de trabalho.\n\nO nível de confiança das fábricas mostra a disposição dos empresários para investir e produzir. Quando o setor avalia a economia de maneira negativa e vê o crédito encarecido, a tendência é adiar projetos de expansão, segurar gastos e enfrentar menor procura por mercadorias, o que trava a recuperação da atividade no início de 2027.",
-        "afeta": "Os juros em patamar alto encarecem o crédito e reduzem a demanda, o que limita o poder de consumo da população. Para as empresas: As empresas industriais continuam sofrendo com custos elevados para tomar empréstimos e financiar projetos, o que leva ao adiamento de investimentos.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/confianca-da-industria-sobe-2-pontos-em-dezembro-mas-segue-baixa",
-        "data_publicacao": "2026-12-11T20:31:00",
-        "glossario": [
-          {
-            "term": "Icei",
-            "meaning": "Índice de Confiança do Empresário Industrial, indicador da CNI medido de zero a 100 pontos, em que números abaixo de 50 revelam pessimismo."
-          },
-          {
-            "term": "Selic",
-            "meaning": "A taxa básica de juros da economia brasileira, que serve de referência para os empréstimos e financiamentos no país."
-          }
-        ]
-      },
-      {
-        "id": "9d4fb3a7e260",
+        "id": "a5100f961c0a",
         "categoria": "MUNDO",
-        "titulo": "Trump aprova lei que garante recursos e evita paralisação do governo dos EUA",
-        "subtitulo": "Donald Trump sancionou projeto aprovado pelo Congresso que mantém o governo dos EUA funcionando até 19 de março, evitando prejuízos com uma paralisação.",
-        "texto": "O presidente dos Estados Unidos, Donald Trump, sancionou um projeto de lei que prorroga os recursos para órgãos federais até 19 de março. A medida foi aprovada pelo Senado por 82 votos a 14, após já ter passado pela Câmara dos Deputados, e impede a interrupção das atividades públicas no país.\n\nDesde o retorno de Trump à presidência em janeiro de 2025, o governo norte-americano sofreu três paralisações devido a disputas entre democratas e republicanos sobre imigração, cortes de gastos e saúde. A votação atual atrasou por algumas horas por causa de uma tentativa de incluir o horário de verão permanente no texto, ideia rejeitada por senadores após oposição de setores como o aéreo.\n\nO acordo assegura que os serviços federais continuem funcionando nos níveis atuais de orçamento e evita perdas financeiras. A lei também concede recursos extras para a Marinha e projetos de inteligência artificial e cibernética das Forças Armadas, além de transferir para o presidente o controle do Escritório de Direitos Autorais.",
-        "afeta": "Para as empresas: Empresas de inteligência artificial podem ser beneficiadas por regras mais flexíveis de propriedade intelectual com a mudança no Escritório de Direitos Autorais.",
+        "titulo": "Lula viaja para cúpula do G20 nos Estados Unidos e planeja reuniões com líderes mundiais",
+        "subtitulo": "O presidente Lula embarca para Miami para participar do G20, com reuniões previstas com representantes de China, México e Canadá, em meio a debates sobre comércio e energia.",
+        "texto": "O presidente Luiz Inácio Lula da Silva viajou neste domingo para Miami, nos Estados Unidos, onde participa da reunião do G20 na segunda e na terça-feira. Na agenda, estão previstas conversas com o presidente da China, Xi Jinping, além de um encontro conjunto com a presidenta do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney. Lula também planeja se reunir com sindicalistas norte-americanos e fazer três discursos durante o evento.\n\nO G20 é o grupo que reúne as dezenove maiores economias do mundo, mais a União Europeia e a União Africana. A cúpula acontece em um momento de divergências entre o Brasil e os Estados Unidos. O governo brasileiro quer incluir compromissos com energia limpa e discutir tarifas sobre produtos estrangeiros, enquanto os norte-americanos preferem elevar a produção de energia sem essas regras e resistem ao debate sobre tarifas comerciais.\n\nO encontro discute temas centrais da economia global, como acordos comerciais, transição energética e incentivos ao crescimento econômico mundial. No entanto, as discordâncias entre Brasil e Estados Unidos criam impasses que podem impedir a publicação de uma declaração conjunta no encerramento da reunião.",
+        "afeta": "Para as empresas: As discussões no evento abordam parcerias comerciais, cooperação em defesa e fornecimento de minerais críticos com México e Canadá, além de debates sobre tarifas aplicadas a mercadorias no comércio entre os países.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-        "data_publicacao": "2026-12-12T19:47:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+        "data_publicacao": "2026-12-13T14:07:00",
         "glossario": [
           {
-            "term": "Paralisação do governo",
-            "meaning": "Situação nos Estados Unidos em que serviços públicos não essenciais deixam de funcionar temporariamente por falta de aprovação do orçamento pelo Congresso."
+            "term": "G20",
+            "meaning": "Grupo formado pelas dezenove maiores economias do planeta, além da União Europeia e da União Africana, que se reúnem para alinhar temas econômicos e globais."
           },
           {
-            "term": "Propriedade intelectual",
-            "meaning": "Conjunto de regras e direitos legais que protegem criações, invenções e obras de autores e empresas."
+            "term": "Tarifas",
+            "meaning": "Impostos cobrados pelos governos sobre produtos importados de outros países."
+          },
+          {
+            "term": "Minerais críticos",
+            "meaning": "Materiais essenciais para a indústria e a tecnologia cuja oferta pode ser limitada ou estratégica."
           }
         ]
       }
@@ -237,83 +253,87 @@
       {
         "id": "ce5d0cf9e2b5",
         "categoria": "BRASIL",
-        "titulo": "Congresso promulga Emenda 143 com travas de gastos públicos e tributação de big techs e bancos",
-        "subtitulo": "O Congresso promulgou a Emenda Constitucional 143 e aprovou projeto que taxa big techs e bancos, com impacto fiscal previsto em R$ 70 bilhões em 2027.",
-        "texto": "O Congresso Nacional promulgou a Emenda Constitucional 143/2026, que estabelece regras para conter despesas públicas caso a dívida do país aumente em relação ao Produto Interno Bruto (PIB). Além disso, os parlamentares aprovaram e enviaram para sanção presidencial um projeto de lei que cria a Cide-Digital sobre grandes empresas de tecnologia e eleva tributos de instituições financeiras e investimentos.\n\nAs medidas fazem parte da segunda fase do pacote de ajuste fiscal apresentado pelo governo federal. A proposta original do Executivo previa um alívio orçamentário de R$ 100 bilhões para 2027, mas alterações feitas durante a análise na Câmara e no Senado reduziram a projeção para R$ 70 bilhões, divididos entre R$ 60 bilhões em economia de despesas e R$ 10 bilhões em arrecadação de tributos.\n\nDe acordo com o relator da proposta na Câmara, deputado Mauro Benevides Filho, o efeito do pacote pode alcançar R$ 1 trilhão em dez anos. O plano aciona gatilhos com corte de 30% em custeio administrativo, redução de 10% em emendas parlamentares e restrições a reajustes salariais de servidores sempre que a dívida subir em proporção ao PIB.",
-        "afeta": "Aplicações em fundos imobiliários e do agronegócio terão alíquota de 5% sobre rendimentos para novos títulos a partir de 2027. Além disso, no mínimo 8% do Fundeb precisará financiar vagas escolares de tempo integral. Para as empresas: Grandes empresas de tecnologia terão alíquota de 5% de Cide-Digital sobre receitas no país a partir de abril de 2027, bancos terão a alíquota da CSLL elevada de 20% para 25% e as doações empresariais a campanhas eleitorais voltam a ser autorizadas, dependendo de lei posterior.",
+        "titulo": "Congresso promulga pacote de ajuste fiscal com travas de gastos e novos tributos",
+        "subtitulo": "O Congresso promulgou a Emenda Constitucional 143/2026 e aprovou regras fiscais que limitam despesas públicas e criam tributos para reforçar as contas do governo.",
+        "texto": "O Congresso Nacional promulgou a Emenda Constitucional 143/2026 e encaminhou à sanção presidencial o Projeto de Lei 6.155/2026. As medidas criam regras para conter gastos públicos quando a dívida crescer em relação ao Produto Interno Bruto (PIB) e aumentam a arrecadação federal por meio de novos tributos.\n\nA proposta faz parte da segunda etapa do pacote de ajuste fiscal do governo federal. Durante a tramitação, deputados e senadores reduziram a previsão de impacto nas contas públicas em 2027 de R$ 100 bilhões para R$ 70 bilhões, sendo R$ 60 bilhões em economia de despesas e R$ 10 bilhões em arrecadação de tributos. Segundo o relator na Câmara, deputado Mauro Benevides Filho (União-CE), o efeito fiscal pode alcançar R$ 1 trilhão em dez anos.\n\nO plano estabelece limites diretos para o orçamento público se o endividamento do país subir. Nesses casos, o crescimento dos gastos fica limitado a 1,8% acima da inflação ao ano, além de prever corte de 30% em despesas administrativas (preservando saúde e educação), redução de 10% em emendas parlamentares e diminuição de 20% em benefícios tributários.",
+        "afeta": "Investidores com aplicações em determinados títulos antes isentos, além de fundos imobiliários e do agronegócio emitidos a partir de 2027, pagarão 5% de imposto sobre os rendimentos. Por outro lado, estudantes da rede pública contam com a destinação obrigatória de pelo menos 8% dos recursos do Fundeb para matrículas em tempo integral. Para as empresas: Grandes empresas de tecnologia pagarão a Cide-Digital com alíquota de 5% sobre receitas no país, bancos terão elevação da CSLL de 20% para 25% em 2027, e empresas em geral poderão voltar a doar para campanhas eleitorais sob futuras regras em lei.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
         "data_publicacao": "2026-12-12T13:00:00",
         "glossario": [
           {
-            "term": "PIB",
-            "meaning": "Produto Interno Bruto, soma de todos os bens e serviços finais produzidos no país."
+            "term": "Produto Interno Bruto (PIB)",
+            "meaning": "Soma de todos os bens e serviços produzidos no país, usada para medir o tamanho da economia."
           },
           {
             "term": "Gatilho fiscal",
-            "meaning": "Regra automática de cortes e limites de gastos ativada quando a dívida pública cresce."
+            "meaning": "Regra acionada automaticamente para frear despesas do governo quando uma meta ou limite de endividamento é atingido."
           },
           {
             "term": "Cide-Digital",
-            "meaning": "Contribuição sobre a receita bruta de grandes empresas de tecnologia em serviços digitais no Brasil."
+            "meaning": "Contribuição sobre a receita obtida no país por grandes plataformas de tecnologia que atendem a critérios de faturamento."
           },
           {
             "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, tributo cobrado sobre o lucro das pessoas jurídicas."
+            "meaning": "Contribuição Social sobre o Lucro Líquido, um imposto federal cobrado das empresas com base no lucro que obtêm."
           },
           {
             "term": "Precatórios",
-            "meaning": "Dívidas do governo com pessoas ou empresas decorrentes de condenações judiciais definitivas."
+            "meaning": "Dívidas do poder público resultantes de decisões judiciais definitivas que precisam ser pagas."
           }
         ]
       },
       {
         "id": "04ea8e864423",
         "categoria": "POLÍTICA",
-        "titulo": "Governo pede que o STF rejeite ação da indústria contra a jornada de trabalho 5x2",
-        "subtitulo": "A Advocacia-Geral da União pediu ao Supremo Tribunal Federal a manutenção das regras da nova escala de trabalho, contestada pela Confederação Nacional da Indústria.",
-        "texto": "A Advocacia-Geral da União (AGU), órgão que defende os interesses jurídicos do governo federal, enviou manifestações do presidente Luiz Inácio Lula da Silva ao Supremo Tribunal Federal (STF) pedindo a rejeição de uma ação da Confederação Nacional da Indústria (CNI). O governo defende a validade das normas que regulamentam a nova jornada de trabalho no modelo 5x2, com cinco dias de atividade e dois de descanso.\n\nA mudança decorre da Emenda Constitucional nº 141/2026, que estabeleceu o corte do limite de trabalho de 44 para 40 horas por semana sem redução de salário. O cronograma prevê uma primeira etapa em 16 de dezembro, quando a carga máxima cai para 42 horas semanais e entram em vigor as duas folgas, com redução final para 40 horas prevista para dezembro de 2027.\n\nO STF marcou a retomada da análise do tema para a próxima segunda-feira (14), com votação até terça-feira (15). A decisão definirá se a transição da escala começa na data prevista ou se haverá adiamento, possibilidade que teve parecer favorável do procurador-geral da República, Paulo Gonet.",
-        "afeta": "Se as regras forem mantidas, os trabalhadores passam a ter direito a dois dias de descanso semanal remunerado e jornada máxima de 42 horas semanais a partir de 16 de dezembro, sem perda salarial. Para as empresas: As indústrias e empresas questionam a regulamentação por meio da CNI na Justiça e aguardam o julgamento do STF para saber se precisam aplicar a nova escala imediatamente ou se o início será adiado.",
+        "titulo": "Governo pede ao STF para manter início da jornada 5x2 e rejeitar ação da indústria",
+        "subtitulo": "O governo federal pediu ao STF para rejeitar uma ação contra a jornada 5x2, que prevê duas folgas semanais e redução de horas de trabalho sem corte de salário.",
+        "texto": "A Advocacia-Geral da União (AGU), órgão responsável por defender os interesses jurídicos do governo, enviou manifestações do presidente Luiz Inácio Lula da Silva ao Supremo Tribunal Federal (STF). O documento pede a rejeição de uma ação da Confederação Nacional da Indústria (CNI) que contesta a nova escala de trabalho 5x2.\n\nA Emenda Constitucional nº 141/2026 estabeleceu a redução da jornada máxima de trabalho de 44 para 40 horas semanais e fixou o descanso remunerado em dois dias por semana, sem perda salarial. Pelo cronograma de transição, o limite passa para 42 horas no dia 16 de dezembro e chega a 40 horas em dezembro de 2027.\n\nA decisão do STF vai determinar a validade e o calendário de início da nova jornada, já que setores empresariais entraram na Justiça contra a mudança e a Procuradoria-Geral da República defendeu um eventual adiamento.",
+        "afeta": "Se a regra for mantida, trabalhadores passam a ter duas folgas semanais e limite de 42 horas de trabalho a partir de 16 de dezembro, sem diminuição de salário. Para as empresas: As empresas do setor industrial, representadas pela CNI, questionam a forma de aplicação das novas regras e tentam impedir a entrada em vigor da medida.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
         "data_publicacao": "2026-12-12T16:46:00",
         "glossario": [
           {
             "term": "AGU",
-            "meaning": "Advocacia-Geral da União, instituição pública que representa e defende o governo federal na Justiça."
+            "meaning": "Advocacia-Geral da União, instituição pública que defende o governo federal perante a Justiça."
           },
           {
             "term": "STF",
             "meaning": "Supremo Tribunal Federal, a corte mais alta da Justiça brasileira, responsável por guardar a Constituição."
           },
           {
-            "term": "Jornada 5x2",
-            "meaning": "Regime de trabalho organizado em cinco dias de serviço e dois dias seguidos ou alternados de descanso na semana."
+            "term": "CNI",
+            "meaning": "Confederação Nacional da Indústria, entidade que representa os interesses de empresários da indústria no país."
+          },
+          {
+            "term": "Emenda Constitucional",
+            "meaning": "Mudança formal aprovada pelo Congresso que passa a fazer parte da Constituição brasileira."
           }
         ]
       },
       {
-        "id": "c1f9f36e46d7",
+        "id": "01830242c491",
         "categoria": "POLÍTICA",
-        "titulo": "Lula defende PEC do ajuste fiscal e afirma que benefícios sociais não serão cortados",
-        "subtitulo": "O presidente Lula defendeu a aprovação do ajuste fiscal e garantiu que o governo não reduzirá gastos com benefícios sociais.",
-        "texto": "O presidente Luiz Inácio Lula da Silva defendeu a aprovação da PEC do ajuste fiscal, promulgada pelo Congresso Nacional como a Emenda Constitucional 143 após votação na Câmara dos Deputados. Durante transmissão na internet, ele afirmou que as medidas são necessárias para reorganizar as contas públicas e garantiu que nenhum benefício social sofrerá redução.\n\nA emenda constitucional determina um corte de 30% em despesas caso a dívida bruta suba em relação ao Produto Interno Bruto (PIB), além de autorizar o financiamento privado de campanhas e criar um fundo para obras. Segundo o presidente, os recursos que sobram para investimentos públicos caíram de 21% do PIB, durante seu primeiro mandato, para 16% atualmente.\n\nDe acordo com o governo, controlar o orçamento é essencial para que o poder público volte a ter recursos para investir no país, atraia dinheiro de parceiros privados e ajude a gerar postos de trabalho.",
-        "afeta": "O presidente declarou que não haverá corte de benefícios públicos e destacou a manutenção dos ganhos do salário mínimo, atualmente em R$ 1.621. Para as empresas: A proposta cria um fundo voltado a obras estruturantes e busca atrair mais recursos do setor privado para investimentos em conjunto com o governo.",
+        "titulo": "Lula se posiciona contra pedidos para adiar o início da nova jornada de trabalho 5x2",
+        "subtitulo": "O presidente Lula criticou ações que tentam adiar a escala 5x2, enquanto entidades empresariais e a Procuradoria-Geral da República pedem mais prazo para adaptação.",
+        "texto": "No sábado (12), o presidente Luiz Inácio Lula da Silva afirmou ser contra o adiamento da entrada em vigor da jornada de trabalho 5x2, modelo que prevê cinco dias de trabalho e dois de descanso em substituição à escala 6x1. Lula destacou que a mudança já foi debatida com movimentos sociais, aprovada pelo Congresso Nacional e sancionada, defendendo que eventuais impasses sejam resolvidos por meio de diálogo.\n\nA nova regra consta na Emenda Constitucional nº 141/2026 e foi regulamentada pelo Decreto nº 13.173/2026. Na sexta-feira (11), o procurador-geral da República, Paulo Gonet, enviou manifestação ao Supremo Tribunal Federal (STF) defendendo adiar o início da redução de jornada, após ações judiciais apresentadas por entidades do comércio e da indústria.\n\nA definição do prazo de início afeta o ritmo de transição para o novo modelo de trabalho no país. Enquanto o Executivo sustenta que todo o processo legal já foi concluído e não requer atrasos, entidades empresariais buscam respaldo do Judiciário para obter mais prazo.",
+        "afeta": "Os trabalhadores acompanham o impasse que define quando começará a valer a jornada com dois dias de folga semanal em vez de apenas um. Para as empresas: A Confederação Nacional do Comércio (CNC) e a Confederação Nacional da Indústria (CNI) alegam que o prazo de 60 dias estabelecido pelo Congresso Nacional é curto demais para reorganizar as escalas e firmar acordos em convenções coletivas.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-defende-aprovacao-de-ajuste-fiscal-e-nega-reducao-de-beneficios",
-        "data_publicacao": "2026-12-12T16:06:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+        "data_publicacao": "2026-12-12T16:26:00",
         "glossario": [
           {
-            "term": "Ajuste fiscal",
-            "meaning": "Conjunto de medidas para equilibrar as contas do governo, seja reduzindo despesas ou aumentando a arrecadação."
+            "term": "Jornada 5x2",
+            "meaning": "Regime de trabalho em que a pessoa trabalha cinco dias na semana e tem direito a dois dias de descanso."
           },
           {
-            "term": "PIB",
-            "meaning": "Sigla para Produto Interno Bruto, que representa a soma de todos os bens e serviços produzidos no país."
+            "term": "Convenção coletiva",
+            "meaning": "Acordo firmado entre sindicatos de trabalhadores e de empregadores para determinar regras de trabalho de uma categoria."
           },
           {
-            "term": "PEC",
-            "meaning": "Proposta de Emenda à Constituição, um projeto para alterar o texto da Constituição do país."
+            "term": "PGR",
+            "meaning": "Procuradoria-Geral da República, órgão chefiado pelo procurador-geral que atua em matérias de relevância constitucional perante o STF."
           }
         ]
       }
@@ -323,8 +343,8 @@
         "id": "320a0b0f35ec",
         "categoria": "MUNDO",
         "titulo": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
-        "subtitulo": "Ethel Caterham, a pessoa mais velha do mundo, morreu aos 117 anos no Reino Unido. O título agora passa para a norte-americana Naomi Whitehead, de 116 anos.",
-        "texto": "A britânica Ethel Caterham morreu aos 117 anos e 111 dias em Surrey, no sul da Inglaterra, segundo informou a organização LongeviQuest. Ela era reconhecida como a pessoa mais velha do mundo em atividade e a pessoa britânica mais longeva de toda a história.\n\nNascida em 1909, Ethel Caterham sobreviveu a marcos históricos como as duas guerras mundiais e a pandemia de covid-19, doença que enfrentou quando tinha 110 anos. Ela também era a última pessoa viva que nasceu na década de 1900 e figurava como a 10ª pessoa mais velha já documentada no planeta.\n\nO falecimento encerra o registro da última pessoa nascida nos primeiros anos do século 20 e altera o ranking internacional de longevidade mantido por pesquisadores, passando a liderança para a norte-americana Naomi Whitehead, que tem 116 anos e 77 dias.",
+        "subtitulo": "Ethel Caterham faleceu aos 117 anos na Inglaterra. Ela era a pessoa mais velha do mundo e a última sobrevivente conhecida da década de 1900.",
+        "texto": "A britânica Ethel Caterham morreu aos 117 anos e 111 dias em Surrey, no sul da Inglaterra, segundo informou o LongeviQuest, banco de dados especializado em longevidade.\n\nNascida em 1909, Ethel Caterham passou por duas guerras mundiais e sobreviveu à covid-19 aos 110 anos, em 2020. Ela era a última sobrevivente nascida nos anos 1900 e figurava como a 10ª pessoa mais velha registrada na história.\n\nCom o falecimento de Ethel Caterham, o posto de pessoa mais longeva viva passa a ser ocupado pela norte-americana Naomi Whitehead, que tem 116 anos e 77 dias.",
         "afeta": "",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
@@ -332,20 +352,16 @@
         "glossario": [
           {
             "term": "LongeviQuest",
-            "meaning": "Banco de dados e organização que monitora e valida os registros sobre as pessoas mais velhas do planeta."
-          },
-          {
-            "term": "Longevidade",
-            "meaning": "Duração prolongada da vida de um indivíduo ou capacidade de viver muitos anos."
+            "meaning": "Organização e banco de dados que pesquisa e registra informações sobre as pessoas mais velhas do mundo."
           }
         ]
       },
       {
         "id": "bfac04e657b5",
         "categoria": "MUNDO",
-        "titulo": "Ataques em Gaza deixam ao menos dez mortos, incluindo jogador da seleção palestina de basquete",
-        "subtitulo": "Bombardeios israelenses mataram pelo menos dez pessoas na Faixa de Gaza. Entre as vítimas está o atleta Musa Khaled Musa, da seleção palestina de basquete.",
-        "texto": "Ataques aéreos israelenses mataram ao menos dez pessoas em diferentes áreas da Faixa de Gaza na sexta-feira. Entre as vítimas está Musa Khaled Musa, atleta da seleção palestina de basquete e da equipe local Khadamat Al-Maghazi, atingido no campo de refugiados de Maghazi.\n\nDe acordo com o Comitê Olímpico da Palestina, a morte de Musa elevou para 1.023 o total de integrantes de movimentos esportivos, juvenis e de escoteiros mortos em Gaza desde o início da guerra. Os episódios ocorreram no mesmo dia em que Gadi Eisenkot tomou posse como primeiro-ministro de Israel.\n\nApesar de um cessar-fogo apoiado pelos Estados Unidos em outubro de 2025 ter interrompido os principais combates, a violência continuou no território. Desde o início dessa trégua, mais de 1.700 palestinos e cinco soldados israelenses foram mortos, em meio a acusações mútuas de descumprimento do acordo.",
+        "titulo": "Ataques em Gaza deixam ao menos dez mortos no dia da posse do novo premiê de Israel",
+        "subtitulo": "Bombardeios atingiram a Faixa de Gaza e mataram dez pessoas, incluindo um jogador da seleção de basquete, no mesmo dia em que o novo líder de Israel assumiu o cargo.",
+        "texto": "Ataques aéreos israelenses provocaram a morte de pelo menos dez pessoas na Faixa de Gaza em uma sexta-feira (11). Entre as vítimas está Musa Khaled Musa, que jogava na seleção palestina de basquete e na equipe Khadamat Al-Maghazi, atingido em um ataque no campo de refugiados de Maghazi.\n\nOs ataques aconteceram na mesma data em que Gadi Eisenkot tomou posse como novo primeiro-ministro de Israel. Apesar de um acordo de cessar-fogo firmado em outubro de 2025 com apoio dos Estados Unidos, os bombardeios continuaram, somando mais de 1.700 palestinos e cinco soldados israelenses mortos desde então.\n\nSegundo dados do Comitê Olímpico da Palestina, a morte de Musa fez subir para 1.023 o total de mortos ligados a grupos esportivos, juvenis e de escoteiros em Gaza desde o início da guerra, evidenciando a persistência das perdas humanas mesmo durante a vigência de um acordo de trégua.",
         "afeta": "",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
@@ -353,109 +369,88 @@
         "glossario": [
           {
             "term": "Cessar-fogo",
-            "meaning": "Acordo temporário ou definitivo entre partes em conflito para suspender ações armadas."
+            "meaning": "Acordo temporário ou definitivo entre partes em conflito para interromper ações armadas e combates."
           },
           {
             "term": "Enclave",
-            "meaning": "Território cujas fronteiras geográficas ou políticas estão contidas dentro de outra área ou sob forte controle externo."
-          }
-        ]
-      },
-      {
-        "id": "e1c130ca8318",
-        "categoria": "MUNDO",
-        "titulo": "Irã proíbe passagem pelo Estreito de Ormuz de navios com parada em Israel",
-        "subtitulo": "O Irã vai bloquear por 24 meses navios que façam escala em portos israelenses no Estreito de Ormuz. A regra começa em 1º de janeiro de 2027.",
-        "texto": "A Autoridade do Estreito do Golfo Pérsico (PGSA), órgão que regula a navegação iraniana no Estreito de Ormuz, proibiu por 24 meses a circulação de embarcações que façam escala em portos de Israel. A restrição passa a valer em 1º de janeiro de 2027 e também mantém o bloqueio a navios ligados a Israel por origem, destino, propriedade ou afretamento.\n\nA decisão ocorre em meio ao aumento de ataques na região e à tensão entre Irã e Estados Unidos nove meses após o início da guerra. Segundo dados do Gabinete Britânico de Operações de Comércio Marítimo (UKMTO), foram registrados 31 incidentes marítimos em novembro na região, dos quais 27 foram ataques. No início de dezembro, outros nove incidentes ocorreram, com seis navios atingidos por projéteis.\n\nO Estreito de Ormuz é um canal marítimo estratégico para o comércio global de energia. O governo iraniano busca manter a passagem sob pressão como forma de pressionar os Estados Unidos durante o conflito.",
-        "afeta": "Para as empresas: Empresas de navegação comercial e do setor de energia enfrentam proibições de trânsito caso operem em portos israelenses, além de riscos crescentes de incidentes armados na rota do Golfo Pérsico.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
-        "data_publicacao": "2026-12-11T11:53:00",
-        "glossario": [
-          {
-            "term": "Estreito de Ormuz",
-            "meaning": "Canal marítimo estreito e estratégico localizado no Oriente Médio, por onde passa grande parte do comércio mundial de petróleo."
-          },
-          {
-            "term": "PGSA",
-            "meaning": "Sigla em inglês da Autoridade do Estreito do Golfo Pérsico, entidade do Irã responsável por regular a navegação marítima no local."
-          },
-          {
-            "term": "UKMTO",
-            "meaning": "Sigla em inglês para Gabinete Britânico de Operações de Comércio Marítimo, organização que monitora e reporta incidentes de segurança com embarcações mercantes."
+            "meaning": "Território cujas fronteiras geográficas estão completamente cercadas por terras de outro Estado ou território específico."
           }
         ]
       }
     ],
     "bolsas": [
       {
+        "id": "8616508e5305",
+        "categoria": "BRASIL",
+        "titulo": "Funttel aplica R$ 1,43 bilhão em projetos de inovação e tecnologia no Brasil",
+        "subtitulo": "Entre 2023 e 2026, o fundo financiou mais de 160 operações em telecomunicações, incluindo inteligência artificial, centros de dados e redes 5G.",
+        "texto": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) destinou R$ 1,43 bilhão para pesquisas e inovação entre 2023 e 2026. Os recursos apoiaram mais de 160 contratos em segmentos como conexão 5G, inteligência artificial e infraestrutura digital.\n\nOs repasses foram feitos por meio de parcerias com o BNDES, a Finep e o CPQD. No intervalo avaliado, os aportes anuais do Funttel subiram R$ 83,7 milhões, um crescimento acima de 26%, com R$ 1,3 bilhão focado em redes avançadas e centros de dados em 2026.\n\nDe acordo com o Ministério das Comunicações, o financiamento fortalece a infraestrutura técnica do país, apoia o desenvolvimento de soluções brasileiras e reduz a dependência de tecnologias vindas do exterior.",
+        "afeta": "Moradores de cidades afastadas dos grandes centros, como Miguel Alves (PI), passam a ter exames cardíacos analisados à distância por especialistas em hospitais de São Paulo sem precisar viajar. Para as empresas: Empresas e centros de tecnologia contam com crédito para desenvolver novas plataformas digitais e ampliar a capacidade e a segurança de suas instalações de processamento de dados.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
+        "data_publicacao": "2026-12-13T12:30:00",
+        "glossario": [
+          {
+            "term": "Funttel",
+            "meaning": "Fundo público voltado a financiar o desenvolvimento e a inovação tecnológica no setor de telecomunicações do Brasil."
+          },
+          {
+            "term": "Data centers",
+            "meaning": "Instalações físicas com servidores usadas para guardar, gerenciar e processar grande volume de dados digitais."
+          },
+          {
+            "term": "Internet das Coisas (IoT)",
+            "meaning": "Conexão digital entre aparelhos e sistemas para comunicação e envio de dados pela internet."
+          }
+        ]
+      },
+      {
         "id": "5ca9c4cc0cb4",
         "categoria": "BRASIL",
-        "titulo": "Compras de Natal de última hora exigem atenção redobrada contra golpes virtuais",
-        "subtitulo": "A pressa no fim de ano eleva o risco de golpes na internet. Especialistas alertam para fraudes com páginas clonadas e orientam sobre cuidados nos pagamentos.",
-        "texto": "Especialistas em segurança alertam que a correria para adquirir presentes de Natal de última hora amplia o risco de cair em fraudes virtuais. O senso de urgência e a busca por promoções tornam os consumidores mais vulneráveis a abordagens criminosas feitas por mensagens, redes sociais e anúncios com preços exageradamente baixos.\n\nSegundo levantamento da Serasa Experian, mais de 155 mil tentativas de fraude no comércio online foram registradas em dezembro de 2025, sendo 73,7% concentradas nos primeiros 20 dias do mês. Além disso, pesquisa realizada em novembro apontou que 22% dos participantes já haviam recebido alguma tentativa de golpe ligada às compras natalinas.\n\nOs esquemas criminosos utilizam ferramentas como inteligência artificial para clonar a aparência de lojas reais e bancos com precisão visual. Caírem nessas armadilhas gera perda financeira direta para os compradores e pode comprometer dados bancários para fraudes futuras.",
-        "afeta": "Consumidores podem sofrer prejuízos ao pagar por produtos que não existem ou terem dados violados, por isso especialistas recomendam o uso de cartões virtuais temporários e cautela redobrada em transações com Pix.",
+        "titulo": "Compras de Natal de última hora exigem atenção redobrada contra fraudes na internet",
+        "subtitulo": "A pressa no fim de ano eleva o risco de golpes virtuais. Em dezembro de 2025, o comércio eletrônico registrou mais de 155 mil tentativas de fraude.",
+        "texto": "Especialistas alertam que a pressa e a procura por descontos nas compras de Natal aumentam o risco de golpes virtuais. Criminosos aproveitam o descuido e a ansiedade dos consumidores para criar lojas de fachada, enviar mensagens com links falsos e roubar dinheiro ou dados pessoais.\n\nDados da Serasa Experian mostram que o comércio online somou mais de 155 mil tentativas de fraude em dezembro de 2025, com 73,7% dos casos nos primeiros vinte dias do mês. Além disso, levantamento feito em novembro apontou que 22% dos entrevistados já haviam recebido tentativas de golpe relacionadas às compras natalinas.\n\nO fim de ano reúne grande volume de compras e atenção reduzida de quem consome. Criminosos agora utilizam inteligência artificial para copiar sites de lojas famosas e bancos com extrema precisão, eliminando erros de escrita e falhas visuais que antes facilitavam identificar páginas falsas.",
+        "afeta": "Quem compra com pressa corre o risco de perder recursos financeiros de forma imediata ou ter informações bancárias roubadas ao transferir valores ou clicar em ofertas suspeitas. Para as empresas: Empresas com marcas conhecidas enfrentam a clonagem de suas páginas virtuais e o uso indevido de suas identidades por esquemas criminosos.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
         "data_publicacao": "2026-12-12T19:25:00",
         "glossario": [
           {
             "term": "E-commerce",
-            "meaning": "Comércio eletrônico, que se refere à compra e venda de produtos ou serviços pela internet."
+            "meaning": "Comércio eletrônico, termo que define as operações de compra e venda realizadas por meio da internet."
           },
           {
-            "term": "Cartão virtual temporário",
-            "meaning": "Número de cartão gerado pelo aplicativo do banco que vale apenas para uma única compra, evitando o roubo dos dados do cartão principal."
+            "term": "MED",
+            "meaning": "Mecanismo Especial de Devolução, ferramenta criada para auxiliar na recuperação de valores em caso de fraudes no Pix."
           },
           {
-            "term": "MED (Mecanismo Especial de Devolução)",
-            "meaning": "Procedimento oficial que facilita a tentativa de devolução de recursos enviados por Pix quando ocorre fraude."
+            "term": "Autenticação multifator",
+            "meaning": "Recurso de segurança que exige mais de uma confirmação para liberar o acesso, como senha e código enviado por mensagem."
           }
         ]
       },
       {
         "id": "cd89b46c87a4",
         "categoria": "BRASIL",
-        "titulo": "Dólar recua para R$ 5,75 nesta sexta-feira, mas fecha a semana com alta de 0,74%",
-        "subtitulo": "A moeda norte-americana caiu após a aprovação do pacote fiscal no Congresso, mas subiu na semana. A bolsa encerrou em queda pressionada pelo petróleo.",
-        "texto": "O dólar comercial fechou esta sexta-feira (11) em queda de 0,54%, cotado a R$ 5,75. Apesar desse recuo no dia, a moeda acumulou avanço de 0,74% ao longo da semana. No mesmo pregão, o Ibovespa, principal índice da bolsa de valores brasileira, caiu 0,24% e encerrou aos 165.174,38 pontos, somando uma perda semanal de 3%.\n\nNo Brasil, o Congresso concluiu a votação do pacote de ajuste fiscal: a proposta que limita os gastos públicos foi promulgada, e o texto para elevar a arrecadação foi para sanção presidencial. No exterior, o dólar perdeu força em relação a outras moedas e os preços do petróleo caíram cerca de 6%, refletindo a diminuição das tensões no Oriente Médio.\n\nO mercado acompanhou a definição do cenário fiscal no país e a movimentação das commodities no exterior. A forte baixa do barril de petróleo atingiu diretamente papéis de peso no mercado acionário local, limitando o desempenho da bolsa no fim da semana.",
-        "afeta": "Para as empresas: As ações da Petrobras caíram cerca de 4%, prejudicadas pela queda de 6% no preço do barril de petróleo no mercado internacional.",
+        "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas fecha a semana com alta acumulada de 0,74%",
+        "subtitulo": "A moeda norte-americana recuou 0,54% com o cenário externo e o avanço do ajuste fiscal em Brasília, mas encerrou a semana em alta.",
+        "texto": "O dólar comercial fechou em queda de 0,54% nesta sexta-feira (11), cotado a R$ 5,75. Apesar desse recuo no dia, a divisa acumulou alta de 0,74% ao longo da semana. Já o Ibovespa teve leve baixa de 0,24%, aos 165.174,38 pontos, terminando a semana com perda acumulada de 3%.\n\nA queda do dólar no dia acompanhou o enfraquecimento da moeda estadunidense no exterior e o recuo dos rendimentos dos títulos do Tesouro dos Estados Unidos. No Brasil, o Congresso promulgou a PEC que limita as despesas públicas e encaminhou para sanção o projeto para aumentar a arrecadação federal.\n\nO mercado reagiu a novidades fiscais internas e a fatores internacionais, como a forte queda de cerca de 6% no preço do petróleo. Essa baixa na commodity ocorreu após desdobramentos políticos que reduziram as expectativas de conflito no Oriente Médio, o que acabou pressionando ações relevantes da bolsa brasileira.",
+        "afeta": "Para as empresas: As ações da Petrobras recuaram cerca de 4% devido ao tombo nas cotações globais do petróleo, o que limitou o desempenho do Ibovespa.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
         "data_publicacao": "2026-12-11T22:49:00",
         "glossario": [
           {
             "term": "Ibovespa",
-            "meaning": "Principal índice de ações da bolsa brasileira, que reúne as empresas mais negociadas no mercado."
+            "meaning": "Principal índice que mede o desempenho das ações mais negociadas na bolsa de valores do Brasil."
           },
           {
             "term": "PEC",
-            "meaning": "Proposta de Emenda à Constituição, tipo de projeto legislativo que modifica regras da Constituição Federal."
-          }
-        ]
-      },
-      {
-        "id": "23a87a77f4ea",
-        "categoria": "BRASIL",
-        "titulo": "Aneel aprova tarifa de energia com cobrança por horário para grandes consumidores a partir de 2028",
-        "subtitulo": "A Aneel aprovou a Tarifa Hora Certa, que cobra valores diferentes conforme a hora do dia para quem consome a partir de 500 kWh por mês.",
-        "texto": "A Agência Nacional de Energia Elétrica (Aneel) aprovou a Tarifa Hora Certa, um modelo em que o preço da eletricidade varia de acordo com o horário de consumo. A mudança começará em 2028 e atingirá cerca de 5,7 milhões de unidades de baixa tensão com alto consumo mensal, a partir de 500 quilowatts-hora (kWh), como comércios, pequenos negócios e residências de grande porte.\n\nA medida surge após o forte avanço da energia solar e eólica no país, que barateia a geração durante o dia, mas sobrecarrega a rede no início da noite, quando é preciso acionar usinas térmicas mais caras. Segundo a agência, a micro e minigeração distribuída passou de 3,01 gigawatts em 2020 para mais de 55 gigawatts em 2026, alterando a dinâmica do sistema elétrico nacional.\n\nO modelo tradicional de tarifa única não reflete a oscilação real dos custos de geração ao longo do dia. Com a nova divisão em horários de ponta, intermediário e fora de ponta, o órgão regulador pretende incentivar a transferência do uso de eletricidade para os momentos de menor demanda na rede, além de evitar o desperdício de energia renovável gerada durante o dia.",
-        "afeta": "A maioria das residências brasileiras não será afetada, pois o consumo médio no país é de cerca de 160 kWh por mês, e beneficiários da Tarifa Social estão isentos. Para as empresas: Comércios, pequenas indústrias e propriedades rurais com alto consumo poderão reduzir custos na conta de luz se concentrarem suas atividades fora dos horários de pico.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
-        "data_publicacao": "2026-12-11T21:16:00",
-        "glossario": [
-          {
-            "term": "Aneel",
-            "meaning": "Agência Nacional de Energia Elétrica, órgão regulador que define regras e fiscaliza o setor elétrico no Brasil."
+            "meaning": "Proposta de Emenda à Constituição, tipo de projeto que altera a lei máxima do país."
           },
           {
-            "term": "Horário de ponta",
-            "meaning": "Período do dia, geralmente no início da noite, em que a demanda por energia é maior e o preço cobrado é mais caro."
-          },
-          {
-            "term": "Baixa tensão",
-            "meaning": "Rede elétrica convencional que atende a maior parte das residências, pequenos comércios e propriedades rurais."
+            "term": "Petróleo tipo Brent",
+            "meaning": "Cotação internacional do petróleo do Mar do Norte, que serve como preço de referência no mercado mundial."
           }
         ]
       }

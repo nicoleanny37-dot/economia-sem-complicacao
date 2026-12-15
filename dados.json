@@ -1,5 +1,5 @@
 {
-  "atualizado_em_utc": "2026-12-14T01:44:26Z",
+  "atualizado_em_utc": "2026-12-15T08:11:59Z",
   "editorias": {
     "hoje": [
       {
@@ -145,35 +145,6 @@
             "meaning": "União de trabalhadores ou produtores que se juntam para comprar insumos ou vender produtos em conjunto."
           }
         ]
-      },
-      {
-        "id": "0a80c70f4fd9",
-        "categoria": "POLÍTICA",
-        "titulo": "Câmara aprova projeto que tributa big techs e eleva impostos sobre bancos e investimentos",
-        "subtitulo": "Texto aprovado pelos deputados cria taxa para gigantes da tecnologia, eleva tributo de bancos e passa a cobrar Imposto de Renda sobre aplicações como LCI e LCA a partir de 2027.",
-        "texto": "A Câmara dos Deputados concluiu a votação do Projeto de Lei 6155/26, que agora segue para a sanção do presidente da República. A proposta cria uma contribuição de 5% sobre a receita de grandes empresas de tecnologia no Brasil, eleva de 20% para 25% o tributo cobrado sobre o lucro dos bancos e passa a tributar rendimentos de investimentos como LCI e LCA em 5%.\n\nA proposta faz parte da segunda fase do plano de ajuste fiscal do governo federal, criado a fim de elevar receitas e diminuir despesas. O pacote tem previsão de gerar uma economia de cerca de R$ 78 bilhões por ano a partir de 2027.\n\nA aprovação modifica regras de arrecadação do país para cumprir metas fiscais, afetando diretamente a tributação de setores lucrativos da economia e alterando regras de ganhos em aplicações financeiras bastante utilizadas.",
-        "afeta": "Pessoas físicas pagarão 5% de Imposto de Renda sobre rendimentos de títulos como LCI, LCA e fundos imobiliários. A regra valerá para novos papéis, mantendo a isenção dos títulos emitidos até o fim de 2026. Para as empresas: Bancos terão aumento de 20% para 25% na alíquota sobre o lucro líquido, enquanto grandes companhias de tecnologia que faturam pelo menos 750 milhões de euros no mundo pagarão alíquota de 5% sobre receitas no país a partir de abril de 2027.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ajuste-fiscal-camara-conclui-votacao-de-projeto-que-taxa-big-techs",
-        "data_publicacao": "2026-12-11T13:22:00",
-        "glossario": [
-          {
-            "term": "Big techs",
-            "meaning": "Grandes corporações internacionais que dominam o mercado de tecnologia e serviços na internet."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, um imposto federal cobrado sobre o lucro das pessoas jurídicas."
-          },
-          {
-            "term": "Cide-Digital",
-            "meaning": "Contribuição sobre serviços digitais cobrada a partir da receita bruta obtida no Brasil por grandes companhias tecnológicas."
-          },
-          {
-            "term": "LCI e LCA",
-            "meaning": "Letras de Crédito Imobiliário e do Agronegócio, investimentos de renda fixa emitidos para financiar a compra de imóveis ou a produção rural."
-          }
-        ]
       }
     ],
     "mundo": [
@@ -195,31 +166,6 @@
           {
             "term": "Carne in natura",
             "meaning": "Produto comercializado em estado natural, sem passar por processos de industrialização ou cozimento."
-          }
-        ]
-      },
-      {
-        "id": "11ae0345341b",
-        "categoria": "BRASIL",
-        "titulo": "Governo define regras salariais e compensação de folgas na transição para a escala 5x2",
-        "subtitulo": "Nova portaria do Ministério do Trabalho proíbe corte de salário para quem ganha por hora ou produção e autoriza acordos sindicais para compensar dias de descanso.",
-        "texto": "O Ministério do Trabalho e Emprego publicou a Portaria 2.184/2026 para ajustar a transição da escala 6x1 para o modelo 5x2. A norma determina que empregados pagos por hora, dia, tarefa ou peça não tenham redução no rendimento mensal por causa da jornada menor, além de ampliar as possibilidades de compensação de folgas por meio de acordos coletivos.\n\nA medida regulamenta a Emenda Constitucional 141/2026, que assegura dois dias de descanso na semana e diminui o teto de trabalho de 44 para 42 horas semanais a partir de 16 de dezembro de 2026, com queda para 40 horas em 2027. O governo estima que 14,8 milhões de profissionais serão afetados diretamente, enquanto o Supremo Tribunal Federal avalia quatro ações sobre as etapas da mudança.\n\nA decisão traz segurança financeira ao exigir que o valor pago por unidade de trabalho seja ajustado para manter o rendimento total anterior, além de dar um prazo de 180 dias para categorias com exigências técnicas negociarem formatos especiais de compensação.",
-        "afeta": "Trabalhadores de setores como comércio, fábricas e teleatendimento passam a ter direito a dois dias de descanso semanal e mantêm o salário anterior mesmo com o corte de horas. Para as empresas: Empregadores precisarão recalcular o pagamento de quem recebe por hora ou produção e negociar com sindicatos caso precisem compensar folgas de maneira flexível em operações contínuas.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
-        "data_publicacao": "2026-12-11T22:30:00",
-        "glossario": [
-          {
-            "term": "Escala 5x2",
-            "meaning": "Regime de trabalho organizado em cinco dias de atividade e dois dias de descanso por semana."
-          },
-          {
-            "term": "Acordo coletivo",
-            "meaning": "Combinado formal firmado entre sindicatos de trabalhadores e empresas para definir condições de trabalho."
-          },
-          {
-            "term": "Repouso semanal remunerado",
-            "meaning": "Folga obrigatória garantida por lei na qual o empregado recebe o pagamento normal pelo dia sem trabalhar."
           }
         ]
       },
@@ -426,31 +372,6 @@
           {
             "term": "Autenticação multifator",
             "meaning": "Recurso de segurança que exige mais de uma confirmação para liberar o acesso, como senha e código enviado por mensagem."
-          }
-        ]
-      },
-      {
-        "id": "cd89b46c87a4",
-        "categoria": "BRASIL",
-        "titulo": "Dólar cai para R$ 5,75 nesta sexta-feira, mas fecha a semana com alta acumulada de 0,74%",
-        "subtitulo": "A moeda norte-americana recuou 0,54% com o cenário externo e o avanço do ajuste fiscal em Brasília, mas encerrou a semana em alta.",
-        "texto": "O dólar comercial fechou em queda de 0,54% nesta sexta-feira (11), cotado a R$ 5,75. Apesar desse recuo no dia, a divisa acumulou alta de 0,74% ao longo da semana. Já o Ibovespa teve leve baixa de 0,24%, aos 165.174,38 pontos, terminando a semana com perda acumulada de 3%.\n\nA queda do dólar no dia acompanhou o enfraquecimento da moeda estadunidense no exterior e o recuo dos rendimentos dos títulos do Tesouro dos Estados Unidos. No Brasil, o Congresso promulgou a PEC que limita as despesas públicas e encaminhou para sanção o projeto para aumentar a arrecadação federal.\n\nO mercado reagiu a novidades fiscais internas e a fatores internacionais, como a forte queda de cerca de 6% no preço do petróleo. Essa baixa na commodity ocorreu após desdobramentos políticos que reduziram as expectativas de conflito no Oriente Médio, o que acabou pressionando ações relevantes da bolsa brasileira.",
-        "afeta": "Para as empresas: As ações da Petrobras recuaram cerca de 4% devido ao tombo nas cotações globais do petróleo, o que limitou o desempenho do Ibovespa.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-        "data_publicacao": "2026-12-11T22:49:00",
-        "glossario": [
-          {
-            "term": "Ibovespa",
-            "meaning": "Principal índice que mede o desempenho das ações mais negociadas na bolsa de valores do Brasil."
-          },
-          {
-            "term": "PEC",
-            "meaning": "Proposta de Emenda à Constituição, tipo de projeto que altera a lei máxima do país."
-          },
-          {
-            "term": "Petróleo tipo Brent",
-            "meaning": "Cotação internacional do petróleo do Mar do Norte, que serve como preço de referência no mercado mundial."
           }
         ]
       }

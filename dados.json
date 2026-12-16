@@ -1,5 +1,5 @@
 {
-  "atualizado_em_utc": "2026-12-15T08:11:59Z",
+  "atualizado_em_utc": "2026-12-16T05:44:24Z",
   "editorias": {
     "hoje": [
       {
@@ -72,31 +72,6 @@
             "meaning": "Conexão digital entre aparelhos e sistemas para comunicação e envio de dados pela internet."
           }
         ]
-      },
-      {
-        "id": "5ca9c4cc0cb4",
-        "categoria": "BRASIL",
-        "titulo": "Compras de Natal de última hora exigem atenção redobrada contra fraudes na internet",
-        "subtitulo": "A pressa no fim de ano eleva o risco de golpes virtuais. Em dezembro de 2025, o comércio eletrônico registrou mais de 155 mil tentativas de fraude.",
-        "texto": "Especialistas alertam que a pressa e a procura por descontos nas compras de Natal aumentam o risco de golpes virtuais. Criminosos aproveitam o descuido e a ansiedade dos consumidores para criar lojas de fachada, enviar mensagens com links falsos e roubar dinheiro ou dados pessoais.\n\nDados da Serasa Experian mostram que o comércio online somou mais de 155 mil tentativas de fraude em dezembro de 2025, com 73,7% dos casos nos primeiros vinte dias do mês. Além disso, levantamento feito em novembro apontou que 22% dos entrevistados já haviam recebido tentativas de golpe relacionadas às compras natalinas.\n\nO fim de ano reúne grande volume de compras e atenção reduzida de quem consome. Criminosos agora utilizam inteligência artificial para copiar sites de lojas famosas e bancos com extrema precisão, eliminando erros de escrita e falhas visuais que antes facilitavam identificar páginas falsas.",
-        "afeta": "Quem compra com pressa corre o risco de perder recursos financeiros de forma imediata ou ter informações bancárias roubadas ao transferir valores ou clicar em ofertas suspeitas. Para as empresas: Empresas com marcas conhecidas enfrentam a clonagem de suas páginas virtuais e o uso indevido de suas identidades por esquemas criminosos.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-        "data_publicacao": "2026-12-12T19:25:00",
-        "glossario": [
-          {
-            "term": "E-commerce",
-            "meaning": "Comércio eletrônico, termo que define as operações de compra e venda realizadas por meio da internet."
-          },
-          {
-            "term": "MED",
-            "meaning": "Mecanismo Especial de Devolução, ferramenta criada para auxiliar na recuperação de valores em caso de fraudes no Pix."
-          },
-          {
-            "term": "Autenticação multifator",
-            "meaning": "Recurso de segurança que exige mais de uma confirmação para liberar o acesso, como senha e código enviado por mensagem."
-          }
-        ]
       }
     ],
     "brasil": [
@@ -122,27 +97,6 @@
           {
             "term": "Direito de arrependimento",
             "meaning": "Regra prevista na lei que permite ao comprador desistir de uma compra feita pela internet em até sete dias e receber o dinheiro de volta."
-          }
-        ]
-      },
-      {
-        "id": "f734286fc6e5",
-        "categoria": "BRASIL",
-        "titulo": "Maricá terá primeira fábrica de tratores voltada para a agricultura familiar no Brasil",
-        "subtitulo": "O município de Maricá vai receber uma fábrica de máquinas agrícolas compactas para pequenos produtores, com previsão de gerar mais de 300 empregos diretos.",
-        "texto": "A cidade de Maricá, no Rio de Janeiro, iniciou a implantação da primeira fábrica de tratores do país dedicada à agricultura familiar. A unidade vai produzir equipamentos compactos de 25 e 50 cavalos de potência, além de colheitadeiras adaptadas para cooperativas trabalharem com arroz, feijão, trigo, centeio e milho.\n\nA iniciativa reúne a Prefeitura de Maricá, o Movimento dos Trabalhadores Sem Terra (MST), a empresa OZ, a Associação Baobá e o grupo estatal chinês Sinomach. O município foi escolhido por manter políticas públicas voltadas ao campo, como a Companhia Maricá de Alimentos.\n\nO projeto pretende suprir a carência de máquinas menores no campo em todo o país, facilitando o trabalho em hortaliças, grãos e na pecuária de leite e corte. A previsão da prefeitura é produzir 3 mil máquinas por ano a partir de 2028.",
-        "afeta": "A nova indústria deve gerar mais de 300 vagas diretas de trabalho no município e facilitar o acesso a ferramentas para famílias agricultoras. Para as empresas: Cooperativas e propriedades rurais familiares poderão contar com colheitadeiras e tratores projetados especificamente para a sua escala de trabalho.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/primeira-fabrica-de-tratores-da-agricultura-familiar-ficara-em-marica",
-        "data_publicacao": "2026-12-12T12:15:00",
-        "glossario": [
-          {
-            "term": "Agricultura familiar",
-            "meaning": "Cultivo de alimentos realizado e gerenciado por núcleos familiares em pequenas ou médias propriedades."
-          },
-          {
-            "term": "Cooperativa",
-            "meaning": "União de trabalhadores ou produtores que se juntam para comprar insumos ou vender produtos em conjunto."
           }
         ]
       }
@@ -195,135 +149,8 @@
         ]
       }
     ],
-    "mundo_brasil": [
-      {
-        "id": "ce5d0cf9e2b5",
-        "categoria": "BRASIL",
-        "titulo": "Congresso promulga pacote de ajuste fiscal com travas de gastos e novos tributos",
-        "subtitulo": "O Congresso promulgou a Emenda Constitucional 143/2026 e aprovou regras fiscais que limitam despesas públicas e criam tributos para reforçar as contas do governo.",
-        "texto": "O Congresso Nacional promulgou a Emenda Constitucional 143/2026 e encaminhou à sanção presidencial o Projeto de Lei 6.155/2026. As medidas criam regras para conter gastos públicos quando a dívida crescer em relação ao Produto Interno Bruto (PIB) e aumentam a arrecadação federal por meio de novos tributos.\n\nA proposta faz parte da segunda etapa do pacote de ajuste fiscal do governo federal. Durante a tramitação, deputados e senadores reduziram a previsão de impacto nas contas públicas em 2027 de R$ 100 bilhões para R$ 70 bilhões, sendo R$ 60 bilhões em economia de despesas e R$ 10 bilhões em arrecadação de tributos. Segundo o relator na Câmara, deputado Mauro Benevides Filho (União-CE), o efeito fiscal pode alcançar R$ 1 trilhão em dez anos.\n\nO plano estabelece limites diretos para o orçamento público se o endividamento do país subir. Nesses casos, o crescimento dos gastos fica limitado a 1,8% acima da inflação ao ano, além de prever corte de 30% em despesas administrativas (preservando saúde e educação), redução de 10% em emendas parlamentares e diminuição de 20% em benefícios tributários.",
-        "afeta": "Investidores com aplicações em determinados títulos antes isentos, além de fundos imobiliários e do agronegócio emitidos a partir de 2027, pagarão 5% de imposto sobre os rendimentos. Por outro lado, estudantes da rede pública contam com a destinação obrigatória de pelo menos 8% dos recursos do Fundeb para matrículas em tempo integral. Para as empresas: Grandes empresas de tecnologia pagarão a Cide-Digital com alíquota de 5% sobre receitas no país, bancos terão elevação da CSLL de 20% para 25% em 2027, e empresas em geral poderão voltar a doar para campanhas eleitorais sob futuras regras em lei.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-        "data_publicacao": "2026-12-12T13:00:00",
-        "glossario": [
-          {
-            "term": "Produto Interno Bruto (PIB)",
-            "meaning": "Soma de todos os bens e serviços produzidos no país, usada para medir o tamanho da economia."
-          },
-          {
-            "term": "Gatilho fiscal",
-            "meaning": "Regra acionada automaticamente para frear despesas do governo quando uma meta ou limite de endividamento é atingido."
-          },
-          {
-            "term": "Cide-Digital",
-            "meaning": "Contribuição sobre a receita obtida no país por grandes plataformas de tecnologia que atendem a critérios de faturamento."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, um imposto federal cobrado das empresas com base no lucro que obtêm."
-          },
-          {
-            "term": "Precatórios",
-            "meaning": "Dívidas do poder público resultantes de decisões judiciais definitivas que precisam ser pagas."
-          }
-        ]
-      },
-      {
-        "id": "04ea8e864423",
-        "categoria": "POLÍTICA",
-        "titulo": "Governo pede ao STF para manter início da jornada 5x2 e rejeitar ação da indústria",
-        "subtitulo": "O governo federal pediu ao STF para rejeitar uma ação contra a jornada 5x2, que prevê duas folgas semanais e redução de horas de trabalho sem corte de salário.",
-        "texto": "A Advocacia-Geral da União (AGU), órgão responsável por defender os interesses jurídicos do governo, enviou manifestações do presidente Luiz Inácio Lula da Silva ao Supremo Tribunal Federal (STF). O documento pede a rejeição de uma ação da Confederação Nacional da Indústria (CNI) que contesta a nova escala de trabalho 5x2.\n\nA Emenda Constitucional nº 141/2026 estabeleceu a redução da jornada máxima de trabalho de 44 para 40 horas semanais e fixou o descanso remunerado em dois dias por semana, sem perda salarial. Pelo cronograma de transição, o limite passa para 42 horas no dia 16 de dezembro e chega a 40 horas em dezembro de 2027.\n\nA decisão do STF vai determinar a validade e o calendário de início da nova jornada, já que setores empresariais entraram na Justiça contra a mudança e a Procuradoria-Geral da República defendeu um eventual adiamento.",
-        "afeta": "Se a regra for mantida, trabalhadores passam a ter duas folgas semanais e limite de 42 horas de trabalho a partir de 16 de dezembro, sem diminuição de salário. Para as empresas: As empresas do setor industrial, representadas pela CNI, questionam a forma de aplicação das novas regras e tentam impedir a entrada em vigor da medida.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-        "data_publicacao": "2026-12-12T16:46:00",
-        "glossario": [
-          {
-            "term": "AGU",
-            "meaning": "Advocacia-Geral da União, instituição pública que defende o governo federal perante a Justiça."
-          },
-          {
-            "term": "STF",
-            "meaning": "Supremo Tribunal Federal, a corte mais alta da Justiça brasileira, responsável por guardar a Constituição."
-          },
-          {
-            "term": "CNI",
-            "meaning": "Confederação Nacional da Indústria, entidade que representa os interesses de empresários da indústria no país."
-          },
-          {
-            "term": "Emenda Constitucional",
-            "meaning": "Mudança formal aprovada pelo Congresso que passa a fazer parte da Constituição brasileira."
-          }
-        ]
-      },
-      {
-        "id": "01830242c491",
-        "categoria": "POLÍTICA",
-        "titulo": "Lula se posiciona contra pedidos para adiar o início da nova jornada de trabalho 5x2",
-        "subtitulo": "O presidente Lula criticou ações que tentam adiar a escala 5x2, enquanto entidades empresariais e a Procuradoria-Geral da República pedem mais prazo para adaptação.",
-        "texto": "No sábado (12), o presidente Luiz Inácio Lula da Silva afirmou ser contra o adiamento da entrada em vigor da jornada de trabalho 5x2, modelo que prevê cinco dias de trabalho e dois de descanso em substituição à escala 6x1. Lula destacou que a mudança já foi debatida com movimentos sociais, aprovada pelo Congresso Nacional e sancionada, defendendo que eventuais impasses sejam resolvidos por meio de diálogo.\n\nA nova regra consta na Emenda Constitucional nº 141/2026 e foi regulamentada pelo Decreto nº 13.173/2026. Na sexta-feira (11), o procurador-geral da República, Paulo Gonet, enviou manifestação ao Supremo Tribunal Federal (STF) defendendo adiar o início da redução de jornada, após ações judiciais apresentadas por entidades do comércio e da indústria.\n\nA definição do prazo de início afeta o ritmo de transição para o novo modelo de trabalho no país. Enquanto o Executivo sustenta que todo o processo legal já foi concluído e não requer atrasos, entidades empresariais buscam respaldo do Judiciário para obter mais prazo.",
-        "afeta": "Os trabalhadores acompanham o impasse que define quando começará a valer a jornada com dois dias de folga semanal em vez de apenas um. Para as empresas: A Confederação Nacional do Comércio (CNC) e a Confederação Nacional da Indústria (CNI) alegam que o prazo de 60 dias estabelecido pelo Congresso Nacional é curto demais para reorganizar as escalas e firmar acordos em convenções coletivas.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
-        "data_publicacao": "2026-12-12T16:26:00",
-        "glossario": [
-          {
-            "term": "Jornada 5x2",
-            "meaning": "Regime de trabalho em que a pessoa trabalha cinco dias na semana e tem direito a dois dias de descanso."
-          },
-          {
-            "term": "Convenção coletiva",
-            "meaning": "Acordo firmado entre sindicatos de trabalhadores e de empregadores para determinar regras de trabalho de uma categoria."
-          },
-          {
-            "term": "PGR",
-            "meaning": "Procuradoria-Geral da República, órgão chefiado pelo procurador-geral que atua em matérias de relevância constitucional perante o STF."
-          }
-        ]
-      }
-    ],
-    "geopolitica": [
-      {
-        "id": "320a0b0f35ec",
-        "categoria": "MUNDO",
-        "titulo": "Britânica considerada a pessoa mais velha do mundo morre aos 117 anos",
-        "subtitulo": "Ethel Caterham faleceu aos 117 anos na Inglaterra. Ela era a pessoa mais velha do mundo e a última sobrevivente conhecida da década de 1900.",
-        "texto": "A britânica Ethel Caterham morreu aos 117 anos e 111 dias em Surrey, no sul da Inglaterra, segundo informou o LongeviQuest, banco de dados especializado em longevidade.\n\nNascida em 1909, Ethel Caterham passou por duas guerras mundiais e sobreviveu à covid-19 aos 110 anos, em 2020. Ela era a última sobrevivente nascida nos anos 1900 e figurava como a 10ª pessoa mais velha registrada na história.\n\nCom o falecimento de Ethel Caterham, o posto de pessoa mais longeva viva passa a ser ocupado pela norte-americana Naomi Whitehead, que tem 116 anos e 77 dias.",
-        "afeta": "",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/britanica-considerada-pessoa-mais-velha-do-mundo-morre-aos-117-anos",
-        "data_publicacao": "2026-12-12T19:36:00",
-        "glossario": [
-          {
-            "term": "LongeviQuest",
-            "meaning": "Organização e banco de dados que pesquisa e registra informações sobre as pessoas mais velhas do mundo."
-          }
-        ]
-      },
-      {
-        "id": "bfac04e657b5",
-        "categoria": "MUNDO",
-        "titulo": "Ataques em Gaza deixam ao menos dez mortos no dia da posse do novo premiê de Israel",
-        "subtitulo": "Bombardeios atingiram a Faixa de Gaza e mataram dez pessoas, incluindo um jogador da seleção de basquete, no mesmo dia em que o novo líder de Israel assumiu o cargo.",
-        "texto": "Ataques aéreos israelenses provocaram a morte de pelo menos dez pessoas na Faixa de Gaza em uma sexta-feira (11). Entre as vítimas está Musa Khaled Musa, que jogava na seleção palestina de basquete e na equipe Khadamat Al-Maghazi, atingido em um ataque no campo de refugiados de Maghazi.\n\nOs ataques aconteceram na mesma data em que Gadi Eisenkot tomou posse como novo primeiro-ministro de Israel. Apesar de um acordo de cessar-fogo firmado em outubro de 2025 com apoio dos Estados Unidos, os bombardeios continuaram, somando mais de 1.700 palestinos e cinco soldados israelenses mortos desde então.\n\nSegundo dados do Comitê Olímpico da Palestina, a morte de Musa fez subir para 1.023 o total de mortos ligados a grupos esportivos, juvenis e de escoteiros em Gaza desde o início da guerra, evidenciando a persistência das perdas humanas mesmo durante a vigência de um acordo de trégua.",
-        "afeta": "",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
-        "data_publicacao": "2026-12-12T18:42:00",
-        "glossario": [
-          {
-            "term": "Cessar-fogo",
-            "meaning": "Acordo temporário ou definitivo entre partes em conflito para interromper ações armadas e combates."
-          },
-          {
-            "term": "Enclave",
-            "meaning": "Território cujas fronteiras geográficas estão completamente cercadas por terras de outro Estado ou território específico."
-          }
-        ]
-      }
-    ],
+    "mundo_brasil": [],
+    "geopolitica": [],
     "bolsas": [
       {
         "id": "8616508e5305",
@@ -347,31 +174,6 @@
           {
             "term": "Internet das Coisas (IoT)",
             "meaning": "Conexão digital entre aparelhos e sistemas para comunicação e envio de dados pela internet."
-          }
-        ]
-      },
-      {
-        "id": "5ca9c4cc0cb4",
-        "categoria": "BRASIL",
-        "titulo": "Compras de Natal de última hora exigem atenção redobrada contra fraudes na internet",
-        "subtitulo": "A pressa no fim de ano eleva o risco de golpes virtuais. Em dezembro de 2025, o comércio eletrônico registrou mais de 155 mil tentativas de fraude.",
-        "texto": "Especialistas alertam que a pressa e a procura por descontos nas compras de Natal aumentam o risco de golpes virtuais. Criminosos aproveitam o descuido e a ansiedade dos consumidores para criar lojas de fachada, enviar mensagens com links falsos e roubar dinheiro ou dados pessoais.\n\nDados da Serasa Experian mostram que o comércio online somou mais de 155 mil tentativas de fraude em dezembro de 2025, com 73,7% dos casos nos primeiros vinte dias do mês. Além disso, levantamento feito em novembro apontou que 22% dos entrevistados já haviam recebido tentativas de golpe relacionadas às compras natalinas.\n\nO fim de ano reúne grande volume de compras e atenção reduzida de quem consome. Criminosos agora utilizam inteligência artificial para copiar sites de lojas famosas e bancos com extrema precisão, eliminando erros de escrita e falhas visuais que antes facilitavam identificar páginas falsas.",
-        "afeta": "Quem compra com pressa corre o risco de perder recursos financeiros de forma imediata ou ter informações bancárias roubadas ao transferir valores ou clicar em ofertas suspeitas. Para as empresas: Empresas com marcas conhecidas enfrentam a clonagem de suas páginas virtuais e o uso indevido de suas identidades por esquemas criminosos.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-        "data_publicacao": "2026-12-12T19:25:00",
-        "glossario": [
-          {
-            "term": "E-commerce",
-            "meaning": "Comércio eletrônico, termo que define as operações de compra e venda realizadas por meio da internet."
-          },
-          {
-            "term": "MED",
-            "meaning": "Mecanismo Especial de Devolução, ferramenta criada para auxiliar na recuperação de valores em caso de fraudes no Pix."
-          },
-          {
-            "term": "Autenticação multifator",
-            "meaning": "Recurso de segurança que exige mais de uma confirmação para liberar o acesso, como senha e código enviado por mensagem."
           }
         ]
       }

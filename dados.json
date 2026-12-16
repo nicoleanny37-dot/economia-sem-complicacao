@@ -1,179 +1,259 @@
 {
-  "atualizado_em_utc": "2026-12-16T05:44:24Z",
+  "atualizado_em_utc": "2026-12-16T20:38:40Z",
   "editorias": {
     "hoje": [
       {
-        "id": "8731a743ac7d",
+        "id": "97d0ecbebf27",
         "categoria": "BRASIL",
-        "titulo": "China autoriza mais sete frigoríficos brasileiros a exportar carnes",
-        "subtitulo": "O governo chinês liberou novas fábricas de carne bovina, de aves e suína do Brasil, elevando para 11 o total de unidades aprovadas após auditorias recentes.",
-        "texto": "A Administração-Geral de Aduanas da China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o país asiático. A liberação contempla três unidades de carne bovina, três de carne de aves e uma de carne suína, localizadas em cinco estados.\n\nEm setembro, autoridades chinesas avaliaram 17 fábricas brasileiras de forma remota. Logo após as inspeções sanitárias, quatro unidades receberam aval imediato. Com a nova decisão, o grupo de plantas aprovadas subiu para 11, após as empresas cumprirem exigências complementares coordenadas com o Ministério da Agricultura e Pecuária.\n\nA China é o principal cliente do agronegócio do Brasil, concentrando 31,2% das exportações do setor de janeiro a novembro de 2026, com compras de 51,4 bilhões de dólares. As novas autorizações abrem espaço para aumentar a venda externa de proteínas animais ao mercado chinês.",
-        "afeta": "Para as empresas: Os frigoríficos autorizados passam a ter permissão formal para vender produtos ao mercado chinês, abrindo novas frentes de negócios no principal destino internacional da carne brasileira.",
+        "titulo": "Brasil abriu mais de 5,6 milhões de vagas com carteira assinada desde 2023",
+        "subtitulo": "Dados do Ministério do Trabalho mostram a criação de 5.665.441 postos formais entre janeiro de 2023 e outubro de 2026.",
+        "texto": "O Brasil registrou um saldo positivo de 5.665.441 postos de trabalho com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado foi apresentado pelo Ministério do Trabalho e Emprego (MTE) em um balanço de quatro anos de gestão.\n\nOs dados têm como fonte o Novo Caged, registro do governo federal que calcula o saldo entre contratações e demissões no país. O levantamento também apontou que o Sistema Nacional de Emprego (Sine) intermediou a colocação de 2,2 milhões de pessoas no mercado durante esse intervalo.\n\nO relatório mostra a evolução do emprego formal e a retomada da política de valorização do salário mínimo, que alcançou R$ 1.621 em 2026 com reajustes acima da inflação. Além disso, o balanço destacou o resgate de 10.428 trabalhadores em condições análogas à escravidão e o afastamento de 15.204 crianças e adolescentes do trabalho infantil.",
+        "afeta": "Os trabalhadores tiveram aumento real na renda com o piso salarial em R$ 1.621 em 2026, além de acesso a 133,2 mil vagas de qualificação profissional pelo programa Manuel Querino.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-        "data_publicacao": "2026-12-13T20:44:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
+        "data_publicacao": "2026-12-16T18:01:00",
         "glossario": [
           {
-            "term": "GACC",
-            "meaning": "Administração-Geral de Aduanas da China, órgão responsável por controlar a entrada de mercadorias estrangeiras no território chinês."
+            "term": "Novo Caged",
+            "meaning": "Cadastro Geral de Empregados e Desempregados, sistema oficial que monitora as admissões e demissões de empregos com carteira assinada no país."
           },
           {
-            "term": "Carne in natura",
-            "meaning": "Produto comercializado em estado natural, sem passar por processos de industrialização ou cozimento."
+            "term": "Trabalho formal",
+            "meaning": "Atividade profissional exercida com registro em carteira e proteção das leis trabalhistas."
           }
         ]
       },
       {
-        "id": "cd955210d2d6",
+        "id": "91de2eb4559b",
         "categoria": "BRASIL",
-        "titulo": "Especialistas alertam para riscos de brinquedos sem selo do Inmetro nas compras de Natal",
-        "subtitulo": "Órgãos de fiscalização e pediatras orientam sobre cuidados com brinquedos irregulares no fim de ano após queda de 45% nas vendas do setor nacional na Black Friday de 2026.",
-        "texto": "Com a chegada do Natal, pediatras e órgãos de defesa do consumidor reforçam o alerta para os riscos de comprar brinquedos sem certificação ou fora da faixa etária recomendada. No Brasil, itens voltados para crianças de até 14 anos precisam ter o registro do Inmetro, que atesta regras de segurança contra intoxicação, inflamabilidade e outros perigos.\n\nA fiscalização já encontrou problemas semelhantes antes: em novembro de 2025, o Inmetro apreendeu mais de 90 mil produtos irregulares na Operação Natal Seguro, principalmente pela falta do selo obrigatório. Além disso, a Abrinq informou que as vendas do setor de brinquedos caíram 45% na Black Friday de 2026 em relação ao ano anterior, reflexo da procura por produtos importados mais baratos na internet.\n\nA compra de produtos sem certificação traz riscos diretos à saúde infantil, como peças pequenas que causam engasgo, tintas com substâncias tóxicas, ímãs e baterias acessíveis. Os cuidados precisam aumentar nas férias escolares, período em que as crianças passam mais tempo em casa com os novos presentes.",
-        "afeta": "Quem compra pela internet deve desconfiar de preços muito baixos, verificar a reputação do vendedor e guardar comprovantes. O consumidor tem até sete dias para se arrepender e devolver produtos comprados online. Para as empresas: Fabricantes nacionais enfrentam forte concorrência de produtos importados vendidos em plataformas digitais, fator associado pela Abrinq ao tombo de 45% nas vendas da última Black Friday.",
+        "titulo": "Luiz Marinho defende nova jornada de 42 horas e rebate críticas do setor empresarial",
+        "subtitulo": "Começou a valer a regra que diminui a jornada semanal para 42 horas na escala de cinco dias de trabalho por dois de descanso, sem redução de salário.",
+        "texto": "O ministro do Trabalho e Emprego, Luiz Marinho, defendeu a entrada em vigor da jornada máxima de 42 horas semanais na escala de cinco dias trabalhados por dois de folga. Em conversa com jornalistas em Brasília, o ministro criticou a resistência de entidades empresariais à mudança e reforçou que a obrigação de cumprir a nova regra é imediata, sem corte de salários.\n\nA jornada de trabalho caiu de 44 para 42 horas por semana e terá nova redução para 40 horas em dezembro de 2027. O Supremo Tribunal Federal (STF) definiu um prazo de 90 dias para patrões e sindicatos renegociarem termos de acordos coletivos anteriores, mas o governo destacou que esse período não suspende o início da nova jornada.\n\nDe acordo com o ministro, a diminuição da jornada pode tornar as vagas de emprego mais atraentes e elevar a produtividade, já que funcionários mais descansados trabalham melhor. O governo também alertou que quem trabalhar além do limite de 42 horas semanais precisará receber pelas horas extras prestadas.",
+        "afeta": "Os trabalhadores ganham o direito a dois dias de descanso semanal e a uma jornada reduzida sem desconto no salário, com garantia de que benefícios como vale-refeição e vale-alimentação não sejam cortados sem negociação sindical. Para as empresas: As empresas precisam reorganizar escalas para o limite de 42 horas semanais ou pagar horas extras, além de ficarem sujeitas a punições por fraude caso demitam contratados para recontratá-los de forma irregular como pessoas jurídicas.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-        "data_publicacao": "2026-12-13T12:40:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+        "data_publicacao": "2026-12-16T17:49:00",
         "glossario": [
           {
-            "term": "Inmetro",
-            "meaning": "Instituto Nacional de Metrologia, Qualidade e Tecnologia, órgão público responsável por testar e certificar a segurança de produtos vendidos no país."
+            "term": "STF",
+            "meaning": "Supremo Tribunal Federal, a corte mais alta da Justiça brasileira."
           },
           {
-            "term": "Abrinq",
-            "meaning": "Associação Brasileira dos Fabricantes de Brinquedos, entidade que reúne as empresas que produzem brinquedos no Brasil."
+            "term": "CNC",
+            "meaning": "Confederação Nacional do Comércio de Bens, Serviços e Turismo, entidade que representa empresas desses setores."
           },
           {
-            "term": "Direito de arrependimento",
-            "meaning": "Regra prevista na lei que permite ao comprador desistir de uma compra feita pela internet em até sete dias e receber o dinheiro de volta."
+            "term": "MEI",
+            "meaning": "Microempreendedor Individual, modelo simplificado de registro para trabalhadores autônomos."
           }
         ]
       },
       {
-        "id": "8616508e5305",
+        "id": "b0f444affcaa",
         "categoria": "BRASIL",
-        "titulo": "Funttel aplica R$ 1,43 bilhão em projetos de inovação e tecnologia no Brasil",
-        "subtitulo": "Entre 2023 e 2026, o fundo financiou mais de 160 operações em telecomunicações, incluindo inteligência artificial, centros de dados e redes 5G.",
-        "texto": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) destinou R$ 1,43 bilhão para pesquisas e inovação entre 2023 e 2026. Os recursos apoiaram mais de 160 contratos em segmentos como conexão 5G, inteligência artificial e infraestrutura digital.\n\nOs repasses foram feitos por meio de parcerias com o BNDES, a Finep e o CPQD. No intervalo avaliado, os aportes anuais do Funttel subiram R$ 83,7 milhões, um crescimento acima de 26%, com R$ 1,3 bilhão focado em redes avançadas e centros de dados em 2026.\n\nDe acordo com o Ministério das Comunicações, o financiamento fortalece a infraestrutura técnica do país, apoia o desenvolvimento de soluções brasileiras e reduz a dependência de tecnologias vindas do exterior.",
-        "afeta": "Moradores de cidades afastadas dos grandes centros, como Miguel Alves (PI), passam a ter exames cardíacos analisados à distância por especialistas em hospitais de São Paulo sem precisar viajar. Para as empresas: Empresas e centros de tecnologia contam com crédito para desenvolver novas plataformas digitais e ampliar a capacidade e a segurança de suas instalações de processamento de dados.",
+        "titulo": "Governo sanciona lei que cria tributo para big techs e muda regras de investimentos",
+        "subtitulo": "Nova legislação estabelece alíquota de 5% sobre gigantes da tecnologia, eleva tributação de bancos e passa a cobrar Imposto de Renda sobre títulos antes isentos.",
+        "texto": "O governo federal publicou a Lei nº 15.588, que institui a Cide-Digital, uma cobrança de 5% sobre o faturamento mensal no Brasil de grandes empresas de tecnologia a partir de abril de 2027. A regra vale para negócios com receita global mínima de 750 milhões de euros no ano anterior e faturamento de ao menos R$ 100 milhões no país com serviços digitais ou exploração de dados.\n\nA medida faz parte da segunda fase do pacote de ajuste fiscal do governo, que busca aumentar a arrecadação e conter despesas. O texto foi sancionado sem vetos pelo presidente em exercício Geraldo Alckmin, após aprovação na Câmara dos Deputados.\n\nAlém de tributar serviços como publicidade e intermediação digital das gigantes da tecnologia, a lei eleva a cobrança sobre o lucro dos bancos de 20% para 25% a partir de abril de 2027. A nova legislação também mexe nas contas públicas ao duplicar a retenção da Receita Federal sobre repasses ao Sistema S, de 3,5% para 7%.",
+        "afeta": "Pessoas físicas que investem em títulos como LCA, LCI, RCA, RCI e LIG passarão a pagar 5% de Imposto de Renda sobre os rendimentos, com exceção dos papéis emitidos até 31 de dezembro de 2026, que continuarão isentos. Para as empresas: Grandes empresas de tecnologia e bancos terão aumento na carga tributária, enquanto fundos do tipo FII e Fiagro também passarão a ser tributados sobre aplicações que antes eram isentas.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-        "data_publicacao": "2026-12-13T12:30:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+        "data_publicacao": "2026-12-16T13:09:00",
         "glossario": [
           {
-            "term": "Funttel",
-            "meaning": "Fundo público voltado a financiar o desenvolvimento e a inovação tecnológica no setor de telecomunicações do Brasil."
+            "term": "Cide-Digital",
+            "meaning": "Tributo federal voltado a serviços prestados por grandes empresas de tecnologia no país."
           },
           {
-            "term": "Data centers",
-            "meaning": "Instalações físicas com servidores usadas para guardar, gerenciar e processar grande volume de dados digitais."
+            "term": "Big techs",
+            "meaning": "Grandes corporações multinacionais que dominam o mercado de serviços e produtos digitais."
           },
           {
-            "term": "Internet das Coisas (IoT)",
-            "meaning": "Conexão digital entre aparelhos e sistemas para comunicação e envio de dados pela internet."
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, imposto federal cobrado sobre os ganhos das empresas para financiar a seguridade social."
+          },
+          {
+            "term": "LCI e LCA",
+            "meaning": "Títulos de renda fixa ligados ao setor imobiliário e ao agronegócio que antes não pagavam Imposto de Renda para pessoas físicas."
+          }
+        ]
+      },
+      {
+        "id": "6b7e0886e1b1",
+        "categoria": "BRASIL",
+        "titulo": "Escala 5x2 começa a valer no Brasil com redução da jornada máxima para 42 horas semanais",
+        "subtitulo": "A nova escala de trabalho 5x2 entra em vigor com dois dias de descanso e limite de 42 horas por semana, sem corte salarial. Em 2027, a jornada cairá para 40 horas.",
+        "texto": "A partir desta quarta-feira (16), passa a valer no Brasil a escala de trabalho 5x2. Com a alteração, os profissionais passam a ter direito a dois dias de descanso remunerado na semana, e o limite máximo de trabalho cai de 44 para 42 horas semanais, sem qualquer redução no salário.\n\nA mudança decorre da Emenda Constitucional 141/2026 e teve início confirmado após o Supremo Tribunal Federal (STF) rejeitar pedidos de entidades para adiar a transição. O texto constitucional prevê ainda uma segunda etapa: em 16 de dezembro de 2027, a carga semanal máxima diminuirá para 40 horas.\n\nA alteração encerra a prevalência do antigo modelo de seis dias de trabalho para um de folga e eleva o valor unitário da hora trabalhada. Com a redução da jornada, o divisor usado para calcular o salário-hora cai de 220 para 210, preservando os ganhos mensais e ajustando a base de cálculo para horas extras.",
+        "afeta": "Trabalhadores urbanos, rurais e domésticos passam a ter dois dias semanais de repouso remunerado e jornada máxima de 42 horas sem corte no rendimento mensal. Para as empresas: As empresas devem reorganizar os turnos de trabalho, atualizar dados no eSocial e recalcular a folha de pagamento, com prazo inicial de 90 dias de fiscalização prioritariamente orientadora.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+        "data_publicacao": "2026-12-16T09:35:00",
+        "glossario": [
+          {
+            "term": "Escala 5x2",
+            "meaning": "Regime de trabalho em que o empregado cumpre expediente em cinco dias da semana e tem direito a dois dias de descanso remunerado."
+          },
+          {
+            "term": "Salário-hora",
+            "meaning": "Valor recebido por cada hora de trabalho, obtido pela divisão da remuneração mensal pelo divisor de horas correspondente à jornada."
+          },
+          {
+            "term": "eSocial",
+            "meaning": "Sistema eletrônico criado pelo governo federal para unificar o envio de dados trabalhistas, fiscais e previdenciários pelas empresas."
           }
         ]
       }
     ],
     "brasil": [
       {
-        "id": "cd955210d2d6",
+        "id": "97d0ecbebf27",
         "categoria": "BRASIL",
-        "titulo": "Especialistas alertam para riscos de brinquedos sem selo do Inmetro nas compras de Natal",
-        "subtitulo": "Órgãos de fiscalização e pediatras orientam sobre cuidados com brinquedos irregulares no fim de ano após queda de 45% nas vendas do setor nacional na Black Friday de 2026.",
-        "texto": "Com a chegada do Natal, pediatras e órgãos de defesa do consumidor reforçam o alerta para os riscos de comprar brinquedos sem certificação ou fora da faixa etária recomendada. No Brasil, itens voltados para crianças de até 14 anos precisam ter o registro do Inmetro, que atesta regras de segurança contra intoxicação, inflamabilidade e outros perigos.\n\nA fiscalização já encontrou problemas semelhantes antes: em novembro de 2025, o Inmetro apreendeu mais de 90 mil produtos irregulares na Operação Natal Seguro, principalmente pela falta do selo obrigatório. Além disso, a Abrinq informou que as vendas do setor de brinquedos caíram 45% na Black Friday de 2026 em relação ao ano anterior, reflexo da procura por produtos importados mais baratos na internet.\n\nA compra de produtos sem certificação traz riscos diretos à saúde infantil, como peças pequenas que causam engasgo, tintas com substâncias tóxicas, ímãs e baterias acessíveis. Os cuidados precisam aumentar nas férias escolares, período em que as crianças passam mais tempo em casa com os novos presentes.",
-        "afeta": "Quem compra pela internet deve desconfiar de preços muito baixos, verificar a reputação do vendedor e guardar comprovantes. O consumidor tem até sete dias para se arrepender e devolver produtos comprados online. Para as empresas: Fabricantes nacionais enfrentam forte concorrência de produtos importados vendidos em plataformas digitais, fator associado pela Abrinq ao tombo de 45% nas vendas da última Black Friday.",
+        "titulo": "Brasil abriu mais de 5,6 milhões de vagas com carteira assinada desde 2023",
+        "subtitulo": "Dados do Ministério do Trabalho mostram a criação de 5.665.441 postos formais entre janeiro de 2023 e outubro de 2026.",
+        "texto": "O Brasil registrou um saldo positivo de 5.665.441 postos de trabalho com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado foi apresentado pelo Ministério do Trabalho e Emprego (MTE) em um balanço de quatro anos de gestão.\n\nOs dados têm como fonte o Novo Caged, registro do governo federal que calcula o saldo entre contratações e demissões no país. O levantamento também apontou que o Sistema Nacional de Emprego (Sine) intermediou a colocação de 2,2 milhões de pessoas no mercado durante esse intervalo.\n\nO relatório mostra a evolução do emprego formal e a retomada da política de valorização do salário mínimo, que alcançou R$ 1.621 em 2026 com reajustes acima da inflação. Além disso, o balanço destacou o resgate de 10.428 trabalhadores em condições análogas à escravidão e o afastamento de 15.204 crianças e adolescentes do trabalho infantil.",
+        "afeta": "Os trabalhadores tiveram aumento real na renda com o piso salarial em R$ 1.621 em 2026, além de acesso a 133,2 mil vagas de qualificação profissional pelo programa Manuel Querino.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-        "data_publicacao": "2026-12-13T12:40:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
+        "data_publicacao": "2026-12-16T18:01:00",
         "glossario": [
           {
-            "term": "Inmetro",
-            "meaning": "Instituto Nacional de Metrologia, Qualidade e Tecnologia, órgão público responsável por testar e certificar a segurança de produtos vendidos no país."
+            "term": "Novo Caged",
+            "meaning": "Cadastro Geral de Empregados e Desempregados, sistema oficial que monitora as admissões e demissões de empregos com carteira assinada no país."
           },
           {
-            "term": "Abrinq",
-            "meaning": "Associação Brasileira dos Fabricantes de Brinquedos, entidade que reúne as empresas que produzem brinquedos no Brasil."
+            "term": "Trabalho formal",
+            "meaning": "Atividade profissional exercida com registro em carteira e proteção das leis trabalhistas."
+          }
+        ]
+      },
+      {
+        "id": "b0f444affcaa",
+        "categoria": "BRASIL",
+        "titulo": "Governo sanciona lei que cria tributo para big techs e muda regras de investimentos",
+        "subtitulo": "Nova legislação estabelece alíquota de 5% sobre gigantes da tecnologia, eleva tributação de bancos e passa a cobrar Imposto de Renda sobre títulos antes isentos.",
+        "texto": "O governo federal publicou a Lei nº 15.588, que institui a Cide-Digital, uma cobrança de 5% sobre o faturamento mensal no Brasil de grandes empresas de tecnologia a partir de abril de 2027. A regra vale para negócios com receita global mínima de 750 milhões de euros no ano anterior e faturamento de ao menos R$ 100 milhões no país com serviços digitais ou exploração de dados.\n\nA medida faz parte da segunda fase do pacote de ajuste fiscal do governo, que busca aumentar a arrecadação e conter despesas. O texto foi sancionado sem vetos pelo presidente em exercício Geraldo Alckmin, após aprovação na Câmara dos Deputados.\n\nAlém de tributar serviços como publicidade e intermediação digital das gigantes da tecnologia, a lei eleva a cobrança sobre o lucro dos bancos de 20% para 25% a partir de abril de 2027. A nova legislação também mexe nas contas públicas ao duplicar a retenção da Receita Federal sobre repasses ao Sistema S, de 3,5% para 7%.",
+        "afeta": "Pessoas físicas que investem em títulos como LCA, LCI, RCA, RCI e LIG passarão a pagar 5% de Imposto de Renda sobre os rendimentos, com exceção dos papéis emitidos até 31 de dezembro de 2026, que continuarão isentos. Para as empresas: Grandes empresas de tecnologia e bancos terão aumento na carga tributária, enquanto fundos do tipo FII e Fiagro também passarão a ser tributados sobre aplicações que antes eram isentas.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
+        "data_publicacao": "2026-12-16T13:09:00",
+        "glossario": [
+          {
+            "term": "Cide-Digital",
+            "meaning": "Tributo federal voltado a serviços prestados por grandes empresas de tecnologia no país."
           },
           {
-            "term": "Direito de arrependimento",
-            "meaning": "Regra prevista na lei que permite ao comprador desistir de uma compra feita pela internet em até sete dias e receber o dinheiro de volta."
+            "term": "Big techs",
+            "meaning": "Grandes corporações multinacionais que dominam o mercado de serviços e produtos digitais."
+          },
+          {
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, imposto federal cobrado sobre os ganhos das empresas para financiar a seguridade social."
+          },
+          {
+            "term": "LCI e LCA",
+            "meaning": "Títulos de renda fixa ligados ao setor imobiliário e ao agronegócio que antes não pagavam Imposto de Renda para pessoas físicas."
           }
         ]
       }
     ],
     "mundo": [
       {
-        "id": "8731a743ac7d",
-        "categoria": "BRASIL",
-        "titulo": "China autoriza mais sete frigoríficos brasileiros a exportar carnes",
-        "subtitulo": "O governo chinês liberou novas fábricas de carne bovina, de aves e suína do Brasil, elevando para 11 o total de unidades aprovadas após auditorias recentes.",
-        "texto": "A Administração-Geral de Aduanas da China autorizou mais sete estabelecimentos brasileiros a exportar carnes para o país asiático. A liberação contempla três unidades de carne bovina, três de carne de aves e uma de carne suína, localizadas em cinco estados.\n\nEm setembro, autoridades chinesas avaliaram 17 fábricas brasileiras de forma remota. Logo após as inspeções sanitárias, quatro unidades receberam aval imediato. Com a nova decisão, o grupo de plantas aprovadas subiu para 11, após as empresas cumprirem exigências complementares coordenadas com o Ministério da Agricultura e Pecuária.\n\nA China é o principal cliente do agronegócio do Brasil, concentrando 31,2% das exportações do setor de janeiro a novembro de 2026, com compras de 51,4 bilhões de dólares. As novas autorizações abrem espaço para aumentar a venda externa de proteínas animais ao mercado chinês.",
-        "afeta": "Para as empresas: Os frigoríficos autorizados passam a ter permissão formal para vender produtos ao mercado chinês, abrindo novas frentes de negócios no principal destino internacional da carne brasileira.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
-        "data_publicacao": "2026-12-13T20:44:00",
-        "glossario": [
-          {
-            "term": "GACC",
-            "meaning": "Administração-Geral de Aduanas da China, órgão responsável por controlar a entrada de mercadorias estrangeiras no território chinês."
-          },
-          {
-            "term": "Carne in natura",
-            "meaning": "Produto comercializado em estado natural, sem passar por processos de industrialização ou cozimento."
-          }
-        ]
-      },
-      {
-        "id": "a5100f961c0a",
+        "id": "edb3f4a89dee",
         "categoria": "MUNDO",
-        "titulo": "Lula viaja para cúpula do G20 nos Estados Unidos e planeja reuniões com líderes mundiais",
-        "subtitulo": "O presidente Lula embarca para Miami para participar do G20, com reuniões previstas com representantes de China, México e Canadá, em meio a debates sobre comércio e energia.",
-        "texto": "O presidente Luiz Inácio Lula da Silva viajou neste domingo para Miami, nos Estados Unidos, onde participa da reunião do G20 na segunda e na terça-feira. Na agenda, estão previstas conversas com o presidente da China, Xi Jinping, além de um encontro conjunto com a presidenta do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney. Lula também planeja se reunir com sindicalistas norte-americanos e fazer três discursos durante o evento.\n\nO G20 é o grupo que reúne as dezenove maiores economias do mundo, mais a União Europeia e a União Africana. A cúpula acontece em um momento de divergências entre o Brasil e os Estados Unidos. O governo brasileiro quer incluir compromissos com energia limpa e discutir tarifas sobre produtos estrangeiros, enquanto os norte-americanos preferem elevar a produção de energia sem essas regras e resistem ao debate sobre tarifas comerciais.\n\nO encontro discute temas centrais da economia global, como acordos comerciais, transição energética e incentivos ao crescimento econômico mundial. No entanto, as discordâncias entre Brasil e Estados Unidos criam impasses que podem impedir a publicação de uma declaração conjunta no encerramento da reunião.",
-        "afeta": "Para as empresas: As discussões no evento abordam parcerias comerciais, cooperação em defesa e fornecimento de minerais críticos com México e Canadá, além de debates sobre tarifas aplicadas a mercadorias no comércio entre os países.",
+        "titulo": "Brasil decide não assinar documento final da Cúpula do G20 divulgado pelos Estados Unidos",
+        "subtitulo": "O governo brasileiro não assinou a Declaração de Doral por discordar da retirada de temas ambientais e da tentativa de validar tarifas dos Estados Unidos.",
+        "texto": "O Brasil se recusou a assinar a declaração final da Cúpula do G20 divulgada pela Casa Branca nesta terça-feira (15). Chamado de Declaração de Doral, o texto foi publicado pelo governo dos Estados Unidos e teve o apoio de todos os outros participantes da reunião, incluindo a União Europeia e a União Africana.\n\nEm comunicado oficial, o Itamaraty afirmou que a presidência do G20, chefiada atualmente pelos Estados Unidos, retirou dos debates assuntos centrais como mudança do clima, transição energética e desenvolvimento sustentável. O ministério também criticou o fato de a África do Sul não ter sido convidada para as atividades do grupo ao longo de 2026.\n\nA decisão brasileira expõe um atrito diplomático e comercial direto, já que o texto divulgado busca legitimar barreiras tarifárias impostas pelos Estados Unidos contra diferentes nações, entre elas o Brasil.",
+        "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
-        "data_publicacao": "2026-12-13T14:07:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
+        "data_publicacao": "2026-12-15T23:02:00",
         "glossario": [
           {
             "term": "G20",
-            "meaning": "Grupo formado pelas dezenove maiores economias do planeta, além da União Europeia e da União Africana, que se reúnem para alinhar temas econômicos e globais."
+            "meaning": "Grupo formado pelas maiores economias do mundo para discutir cooperação global."
           },
           {
-            "term": "Tarifas",
-            "meaning": "Impostos cobrados pelos governos sobre produtos importados de outros países."
-          },
-          {
-            "term": "Minerais críticos",
-            "meaning": "Materiais essenciais para a indústria e a tecnologia cuja oferta pode ser limitada ou estratégica."
+            "term": "Itamaraty",
+            "meaning": "Ministério das Relações Exteriores do Brasil, responsável pela diplomacia do país."
           }
         ]
       }
     ],
-    "mundo_brasil": [],
+    "mundo_brasil": [
+      {
+        "id": "6b7e0886e1b1",
+        "categoria": "BRASIL",
+        "titulo": "Escala 5x2 começa a valer no Brasil com redução da jornada máxima para 42 horas semanais",
+        "subtitulo": "A nova escala de trabalho 5x2 entra em vigor com dois dias de descanso e limite de 42 horas por semana, sem corte salarial. Em 2027, a jornada cairá para 40 horas.",
+        "texto": "A partir desta quarta-feira (16), passa a valer no Brasil a escala de trabalho 5x2. Com a alteração, os profissionais passam a ter direito a dois dias de descanso remunerado na semana, e o limite máximo de trabalho cai de 44 para 42 horas semanais, sem qualquer redução no salário.\n\nA mudança decorre da Emenda Constitucional 141/2026 e teve início confirmado após o Supremo Tribunal Federal (STF) rejeitar pedidos de entidades para adiar a transição. O texto constitucional prevê ainda uma segunda etapa: em 16 de dezembro de 2027, a carga semanal máxima diminuirá para 40 horas.\n\nA alteração encerra a prevalência do antigo modelo de seis dias de trabalho para um de folga e eleva o valor unitário da hora trabalhada. Com a redução da jornada, o divisor usado para calcular o salário-hora cai de 220 para 210, preservando os ganhos mensais e ajustando a base de cálculo para horas extras.",
+        "afeta": "Trabalhadores urbanos, rurais e domésticos passam a ter dois dias semanais de repouso remunerado e jornada máxima de 42 horas sem corte no rendimento mensal. Para as empresas: As empresas devem reorganizar os turnos de trabalho, atualizar dados no eSocial e recalcular a folha de pagamento, com prazo inicial de 90 dias de fiscalização prioritariamente orientadora.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+        "data_publicacao": "2026-12-16T09:35:00",
+        "glossario": [
+          {
+            "term": "Escala 5x2",
+            "meaning": "Regime de trabalho em que o empregado cumpre expediente em cinco dias da semana e tem direito a dois dias de descanso remunerado."
+          },
+          {
+            "term": "Salário-hora",
+            "meaning": "Valor recebido por cada hora de trabalho, obtido pela divisão da remuneração mensal pelo divisor de horas correspondente à jornada."
+          },
+          {
+            "term": "eSocial",
+            "meaning": "Sistema eletrônico criado pelo governo federal para unificar o envio de dados trabalhistas, fiscais e previdenciários pelas empresas."
+          }
+        ]
+      },
+      {
+        "id": "660fc611287e",
+        "categoria": "BRASIL",
+        "titulo": "EBC adota medidas para aplicar escala de trabalho 5x2 a todos os funcionários",
+        "subtitulo": "A EBC publicou uma portaria para acabar com a escala 6x1 a partir de 16 de dezembro, cumprindo a Emenda Constitucional nº 141 mantida por maioria no STF.",
+        "texto": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou uma portaria nesta terça-feira (15) para organizar o fim da escala de trabalho 6x1 na empresa. Com isso, todos os empregados passam a ter dois dias de folga por semana já a partir do primeiro dia de vigência da Emenda Constitucional nº 141.\n\nA mudança atende à determinação aprovada pelo Congresso Nacional em 16 de outubro, que estabeleceu prazo de 60 dias para a transição em todas as categorias. Ao mesmo tempo, a maioria dos ministros do Supremo Tribunal Federal (STF) votou a favor de manter a data de início da escala 5x2 para quarta-feira, 16 de dezembro, seguindo o voto do relator Flávio Dino.\n\nA portaria da EBC funciona como uma regra temporária para aplicar a nova jornada imediatamente sem prejudicar os funcionários, enquanto a empresa aguarda um acordo coletivo ou uma norma definitiva que traga maior segurança jurídica.",
+        "afeta": "Os trabalhadores da EBC passam a ter dois dias de descanso semanal a partir de 16 de dezembro, com o objetivo de ter mais tempo para descanso, família e estudos. Para as empresas: A EBC precisou criar procedimentos internos provisórios para se adequar à nova exigência constitucional no prazo fixado.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+        "data_publicacao": "2026-12-16T00:55:00",
+        "glossario": [
+          {
+            "term": "Escala 5x2",
+            "meaning": "Regime de trabalho em que a pessoa trabalha cinco dias na semana e tem dois dias de descanso."
+          },
+          {
+            "term": "Emenda Constitucional",
+            "meaning": "Alteração oficial feita no texto da Constituição do país aprovada pelo Congresso Nacional."
+          },
+          {
+            "term": "STF",
+            "meaning": "Supremo Tribunal Federal, o tribunal mais alto da Justiça brasileira."
+          }
+        ]
+      }
+    ],
     "geopolitica": [],
     "bolsas": [
       {
-        "id": "8616508e5305",
+        "id": "91de2eb4559b",
         "categoria": "BRASIL",
-        "titulo": "Funttel aplica R$ 1,43 bilhão em projetos de inovação e tecnologia no Brasil",
-        "subtitulo": "Entre 2023 e 2026, o fundo financiou mais de 160 operações em telecomunicações, incluindo inteligência artificial, centros de dados e redes 5G.",
-        "texto": "O Fundo para o Desenvolvimento Tecnológico das Telecomunicações (Funttel) destinou R$ 1,43 bilhão para pesquisas e inovação entre 2023 e 2026. Os recursos apoiaram mais de 160 contratos em segmentos como conexão 5G, inteligência artificial e infraestrutura digital.\n\nOs repasses foram feitos por meio de parcerias com o BNDES, a Finep e o CPQD. No intervalo avaliado, os aportes anuais do Funttel subiram R$ 83,7 milhões, um crescimento acima de 26%, com R$ 1,3 bilhão focado em redes avançadas e centros de dados em 2026.\n\nDe acordo com o Ministério das Comunicações, o financiamento fortalece a infraestrutura técnica do país, apoia o desenvolvimento de soluções brasileiras e reduz a dependência de tecnologias vindas do exterior.",
-        "afeta": "Moradores de cidades afastadas dos grandes centros, como Miguel Alves (PI), passam a ter exames cardíacos analisados à distância por especialistas em hospitais de São Paulo sem precisar viajar. Para as empresas: Empresas e centros de tecnologia contam com crédito para desenvolver novas plataformas digitais e ampliar a capacidade e a segurança de suas instalações de processamento de dados.",
+        "titulo": "Luiz Marinho defende nova jornada de 42 horas e rebate críticas do setor empresarial",
+        "subtitulo": "Começou a valer a regra que diminui a jornada semanal para 42 horas na escala de cinco dias de trabalho por dois de descanso, sem redução de salário.",
+        "texto": "O ministro do Trabalho e Emprego, Luiz Marinho, defendeu a entrada em vigor da jornada máxima de 42 horas semanais na escala de cinco dias trabalhados por dois de folga. Em conversa com jornalistas em Brasília, o ministro criticou a resistência de entidades empresariais à mudança e reforçou que a obrigação de cumprir a nova regra é imediata, sem corte de salários.\n\nA jornada de trabalho caiu de 44 para 42 horas por semana e terá nova redução para 40 horas em dezembro de 2027. O Supremo Tribunal Federal (STF) definiu um prazo de 90 dias para patrões e sindicatos renegociarem termos de acordos coletivos anteriores, mas o governo destacou que esse período não suspende o início da nova jornada.\n\nDe acordo com o ministro, a diminuição da jornada pode tornar as vagas de emprego mais atraentes e elevar a produtividade, já que funcionários mais descansados trabalham melhor. O governo também alertou que quem trabalhar além do limite de 42 horas semanais precisará receber pelas horas extras prestadas.",
+        "afeta": "Os trabalhadores ganham o direito a dois dias de descanso semanal e a uma jornada reduzida sem desconto no salário, com garantia de que benefícios como vale-refeição e vale-alimentação não sejam cortados sem negociação sindical. Para as empresas: As empresas precisam reorganizar escalas para o limite de 42 horas semanais ou pagar horas extras, além de ficarem sujeitas a punições por fraude caso demitam contratados para recontratá-los de forma irregular como pessoas jurídicas.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-        "data_publicacao": "2026-12-13T12:30:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
+        "data_publicacao": "2026-12-16T17:49:00",
         "glossario": [
           {
-            "term": "Funttel",
-            "meaning": "Fundo público voltado a financiar o desenvolvimento e a inovação tecnológica no setor de telecomunicações do Brasil."
+            "term": "STF",
+            "meaning": "Supremo Tribunal Federal, a corte mais alta da Justiça brasileira."
           },
           {
-            "term": "Data centers",
-            "meaning": "Instalações físicas com servidores usadas para guardar, gerenciar e processar grande volume de dados digitais."
+            "term": "CNC",
+            "meaning": "Confederação Nacional do Comércio de Bens, Serviços e Turismo, entidade que representa empresas desses setores."
           },
           {
-            "term": "Internet das Coisas (IoT)",
-            "meaning": "Conexão digital entre aparelhos e sistemas para comunicação e envio de dados pela internet."
+            "term": "MEI",
+            "meaning": "Microempreendedor Individual, modelo simplificado de registro para trabalhadores autônomos."
           }
         ]
       }

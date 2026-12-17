@@ -1,104 +1,29 @@
 {
-  "atualizado_em_utc": "2026-12-16T20:38:40Z",
+  "atualizado_em_utc": "2026-12-17T17:08:45Z",
   "editorias": {
     "hoje": [
       {
-        "id": "97d0ecbebf27",
-        "categoria": "BRASIL",
-        "titulo": "Brasil abriu mais de 5,6 milhões de vagas com carteira assinada desde 2023",
-        "subtitulo": "Dados do Ministério do Trabalho mostram a criação de 5.665.441 postos formais entre janeiro de 2023 e outubro de 2026.",
-        "texto": "O Brasil registrou um saldo positivo de 5.665.441 postos de trabalho com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado foi apresentado pelo Ministério do Trabalho e Emprego (MTE) em um balanço de quatro anos de gestão.\n\nOs dados têm como fonte o Novo Caged, registro do governo federal que calcula o saldo entre contratações e demissões no país. O levantamento também apontou que o Sistema Nacional de Emprego (Sine) intermediou a colocação de 2,2 milhões de pessoas no mercado durante esse intervalo.\n\nO relatório mostra a evolução do emprego formal e a retomada da política de valorização do salário mínimo, que alcançou R$ 1.621 em 2026 com reajustes acima da inflação. Além disso, o balanço destacou o resgate de 10.428 trabalhadores em condições análogas à escravidão e o afastamento de 15.204 crianças e adolescentes do trabalho infantil.",
-        "afeta": "Os trabalhadores tiveram aumento real na renda com o piso salarial em R$ 1.621 em 2026, além de acesso a 133,2 mil vagas de qualificação profissional pelo programa Manuel Querino.",
+        "id": "b1972f5daed4",
+        "categoria": "MUNDO",
+        "titulo": "Lula defende igualdade entre nações e critica tarifas dos EUA após reunião do G20",
+        "subtitulo": "Em entrevista nos Estados Unidos, o presidente Lula afirmou que nenhum país deve buscar supremacia e criticou tarifas aplicadas ao Brasil e a falta de foco do G20 em temas sociais.",
+        "texto": "Em entrevista coletiva concedida em Miami nesta terça-feira (15), o presidente Lula afirmou que nenhum país deve buscar superioridade sobre outros. O presidente defendeu que o Brasil seja respeitado da mesma forma como trata nações ricas, como Estados Unidos e China, logo após participar da Cúpula do G20.\n\nA declaração ocorreu após a reunião de cúpula do G20, o grupo que reúne as maiores economias do mundo. Lula criticou a ausência de discussões sobre a crise climática e rejeitou o documento final apresentado pelo governo norte-americano, que justificava a imposição de tarifas a parceiros comerciais, incluindo o Brasil. O presidente também admitiu que a relação com o líder norte-americano Donald Trump está truncada por causa desse aumento de taxas.\n\nO presidente brasileiro pontuou que o debate global precisa focar em temas com impacto direto na população, como os custos de fertilizantes e de combustíveis provocados por guerras. Além disso, Lula defendeu que o Congresso Nacional aprove regras para fiscalizar as grandes empresas de tecnologia e reforçou o plano de investir no ensino de inteligência artificial no país.",
+        "afeta": "Conforme citado pelo presidente, o aumento nos custos de combustíveis e fertilizantes decorrente de disputas e guerras atinge diretamente o orçamento das pessoas mais pobres. Para as empresas: Empresas brasileiras exportadoras enfrentam dificuldades com as taxas comerciais impostas por Washington, enquanto grandes corporações digitais podem passar por regulação legal no Brasil.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
-        "data_publicacao": "2026-12-16T18:01:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+        "data_publicacao": "2026-12-16T01:08:00",
         "glossario": [
           {
-            "term": "Novo Caged",
-            "meaning": "Cadastro Geral de Empregados e Desempregados, sistema oficial que monitora as admissões e demissões de empregos com carteira assinada no país."
+            "term": "G20",
+            "meaning": "Grupo formado pelas maiores economias do mundo para debater temas internacionais."
           },
           {
-            "term": "Trabalho formal",
-            "meaning": "Atividade profissional exercida com registro em carteira e proteção das leis trabalhistas."
-          }
-        ]
-      },
-      {
-        "id": "91de2eb4559b",
-        "categoria": "BRASIL",
-        "titulo": "Luiz Marinho defende nova jornada de 42 horas e rebate críticas do setor empresarial",
-        "subtitulo": "Começou a valer a regra que diminui a jornada semanal para 42 horas na escala de cinco dias de trabalho por dois de descanso, sem redução de salário.",
-        "texto": "O ministro do Trabalho e Emprego, Luiz Marinho, defendeu a entrada em vigor da jornada máxima de 42 horas semanais na escala de cinco dias trabalhados por dois de folga. Em conversa com jornalistas em Brasília, o ministro criticou a resistência de entidades empresariais à mudança e reforçou que a obrigação de cumprir a nova regra é imediata, sem corte de salários.\n\nA jornada de trabalho caiu de 44 para 42 horas por semana e terá nova redução para 40 horas em dezembro de 2027. O Supremo Tribunal Federal (STF) definiu um prazo de 90 dias para patrões e sindicatos renegociarem termos de acordos coletivos anteriores, mas o governo destacou que esse período não suspende o início da nova jornada.\n\nDe acordo com o ministro, a diminuição da jornada pode tornar as vagas de emprego mais atraentes e elevar a produtividade, já que funcionários mais descansados trabalham melhor. O governo também alertou que quem trabalhar além do limite de 42 horas semanais precisará receber pelas horas extras prestadas.",
-        "afeta": "Os trabalhadores ganham o direito a dois dias de descanso semanal e a uma jornada reduzida sem desconto no salário, com garantia de que benefícios como vale-refeição e vale-alimentação não sejam cortados sem negociação sindical. Para as empresas: As empresas precisam reorganizar escalas para o limite de 42 horas semanais ou pagar horas extras, além de ficarem sujeitas a punições por fraude caso demitam contratados para recontratá-los de forma irregular como pessoas jurídicas.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
-        "data_publicacao": "2026-12-16T17:49:00",
-        "glossario": [
-          {
-            "term": "STF",
-            "meaning": "Supremo Tribunal Federal, a corte mais alta da Justiça brasileira."
+            "term": "Tarifas",
+            "meaning": "Impostos cobrados por um país sobre mercadorias vindas do exterior."
           },
           {
-            "term": "CNC",
-            "meaning": "Confederação Nacional do Comércio de Bens, Serviços e Turismo, entidade que representa empresas desses setores."
-          },
-          {
-            "term": "MEI",
-            "meaning": "Microempreendedor Individual, modelo simplificado de registro para trabalhadores autônomos."
-          }
-        ]
-      },
-      {
-        "id": "b0f444affcaa",
-        "categoria": "BRASIL",
-        "titulo": "Governo sanciona lei que cria tributo para big techs e muda regras de investimentos",
-        "subtitulo": "Nova legislação estabelece alíquota de 5% sobre gigantes da tecnologia, eleva tributação de bancos e passa a cobrar Imposto de Renda sobre títulos antes isentos.",
-        "texto": "O governo federal publicou a Lei nº 15.588, que institui a Cide-Digital, uma cobrança de 5% sobre o faturamento mensal no Brasil de grandes empresas de tecnologia a partir de abril de 2027. A regra vale para negócios com receita global mínima de 750 milhões de euros no ano anterior e faturamento de ao menos R$ 100 milhões no país com serviços digitais ou exploração de dados.\n\nA medida faz parte da segunda fase do pacote de ajuste fiscal do governo, que busca aumentar a arrecadação e conter despesas. O texto foi sancionado sem vetos pelo presidente em exercício Geraldo Alckmin, após aprovação na Câmara dos Deputados.\n\nAlém de tributar serviços como publicidade e intermediação digital das gigantes da tecnologia, a lei eleva a cobrança sobre o lucro dos bancos de 20% para 25% a partir de abril de 2027. A nova legislação também mexe nas contas públicas ao duplicar a retenção da Receita Federal sobre repasses ao Sistema S, de 3,5% para 7%.",
-        "afeta": "Pessoas físicas que investem em títulos como LCA, LCI, RCA, RCI e LIG passarão a pagar 5% de Imposto de Renda sobre os rendimentos, com exceção dos papéis emitidos até 31 de dezembro de 2026, que continuarão isentos. Para as empresas: Grandes empresas de tecnologia e bancos terão aumento na carga tributária, enquanto fundos do tipo FII e Fiagro também passarão a ser tributados sobre aplicações que antes eram isentas.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
-        "data_publicacao": "2026-12-16T13:09:00",
-        "glossario": [
-          {
-            "term": "Cide-Digital",
-            "meaning": "Tributo federal voltado a serviços prestados por grandes empresas de tecnologia no país."
-          },
-          {
-            "term": "Big techs",
-            "meaning": "Grandes corporações multinacionais que dominam o mercado de serviços e produtos digitais."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, imposto federal cobrado sobre os ganhos das empresas para financiar a seguridade social."
-          },
-          {
-            "term": "LCI e LCA",
-            "meaning": "Títulos de renda fixa ligados ao setor imobiliário e ao agronegócio que antes não pagavam Imposto de Renda para pessoas físicas."
-          }
-        ]
-      },
-      {
-        "id": "6b7e0886e1b1",
-        "categoria": "BRASIL",
-        "titulo": "Escala 5x2 começa a valer no Brasil com redução da jornada máxima para 42 horas semanais",
-        "subtitulo": "A nova escala de trabalho 5x2 entra em vigor com dois dias de descanso e limite de 42 horas por semana, sem corte salarial. Em 2027, a jornada cairá para 40 horas.",
-        "texto": "A partir desta quarta-feira (16), passa a valer no Brasil a escala de trabalho 5x2. Com a alteração, os profissionais passam a ter direito a dois dias de descanso remunerado na semana, e o limite máximo de trabalho cai de 44 para 42 horas semanais, sem qualquer redução no salário.\n\nA mudança decorre da Emenda Constitucional 141/2026 e teve início confirmado após o Supremo Tribunal Federal (STF) rejeitar pedidos de entidades para adiar a transição. O texto constitucional prevê ainda uma segunda etapa: em 16 de dezembro de 2027, a carga semanal máxima diminuirá para 40 horas.\n\nA alteração encerra a prevalência do antigo modelo de seis dias de trabalho para um de folga e eleva o valor unitário da hora trabalhada. Com a redução da jornada, o divisor usado para calcular o salário-hora cai de 220 para 210, preservando os ganhos mensais e ajustando a base de cálculo para horas extras.",
-        "afeta": "Trabalhadores urbanos, rurais e domésticos passam a ter dois dias semanais de repouso remunerado e jornada máxima de 42 horas sem corte no rendimento mensal. Para as empresas: As empresas devem reorganizar os turnos de trabalho, atualizar dados no eSocial e recalcular a folha de pagamento, com prazo inicial de 90 dias de fiscalização prioritariamente orientadora.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
-        "data_publicacao": "2026-12-16T09:35:00",
-        "glossario": [
-          {
-            "term": "Escala 5x2",
-            "meaning": "Regime de trabalho em que o empregado cumpre expediente em cinco dias da semana e tem direito a dois dias de descanso remunerado."
-          },
-          {
-            "term": "Salário-hora",
-            "meaning": "Valor recebido por cada hora de trabalho, obtido pela divisão da remuneração mensal pelo divisor de horas correspondente à jornada."
-          },
-          {
-            "term": "eSocial",
-            "meaning": "Sistema eletrônico criado pelo governo federal para unificar o envio de dados trabalhistas, fiscais e previdenciários pelas empresas."
+            "term": "Big Techs",
+            "meaning": "Termo em inglês usado para identificar as gigantes multinacionais de tecnologia."
           }
         ]
       }
@@ -157,23 +82,27 @@
     ],
     "mundo": [
       {
-        "id": "edb3f4a89dee",
+        "id": "b1972f5daed4",
         "categoria": "MUNDO",
-        "titulo": "Brasil decide não assinar documento final da Cúpula do G20 divulgado pelos Estados Unidos",
-        "subtitulo": "O governo brasileiro não assinou a Declaração de Doral por discordar da retirada de temas ambientais e da tentativa de validar tarifas dos Estados Unidos.",
-        "texto": "O Brasil se recusou a assinar a declaração final da Cúpula do G20 divulgada pela Casa Branca nesta terça-feira (15). Chamado de Declaração de Doral, o texto foi publicado pelo governo dos Estados Unidos e teve o apoio de todos os outros participantes da reunião, incluindo a União Europeia e a União Africana.\n\nEm comunicado oficial, o Itamaraty afirmou que a presidência do G20, chefiada atualmente pelos Estados Unidos, retirou dos debates assuntos centrais como mudança do clima, transição energética e desenvolvimento sustentável. O ministério também criticou o fato de a África do Sul não ter sido convidada para as atividades do grupo ao longo de 2026.\n\nA decisão brasileira expõe um atrito diplomático e comercial direto, já que o texto divulgado busca legitimar barreiras tarifárias impostas pelos Estados Unidos contra diferentes nações, entre elas o Brasil.",
-        "afeta": "",
+        "titulo": "Lula defende igualdade entre nações e critica tarifas dos EUA após reunião do G20",
+        "subtitulo": "Em entrevista nos Estados Unidos, o presidente Lula afirmou que nenhum país deve buscar supremacia e criticou tarifas aplicadas ao Brasil e a falta de foco do G20 em temas sociais.",
+        "texto": "Em entrevista coletiva concedida em Miami nesta terça-feira (15), o presidente Lula afirmou que nenhum país deve buscar superioridade sobre outros. O presidente defendeu que o Brasil seja respeitado da mesma forma como trata nações ricas, como Estados Unidos e China, logo após participar da Cúpula do G20.\n\nA declaração ocorreu após a reunião de cúpula do G20, o grupo que reúne as maiores economias do mundo. Lula criticou a ausência de discussões sobre a crise climática e rejeitou o documento final apresentado pelo governo norte-americano, que justificava a imposição de tarifas a parceiros comerciais, incluindo o Brasil. O presidente também admitiu que a relação com o líder norte-americano Donald Trump está truncada por causa desse aumento de taxas.\n\nO presidente brasileiro pontuou que o debate global precisa focar em temas com impacto direto na população, como os custos de fertilizantes e de combustíveis provocados por guerras. Além disso, Lula defendeu que o Congresso Nacional aprove regras para fiscalizar as grandes empresas de tecnologia e reforçou o plano de investir no ensino de inteligência artificial no país.",
+        "afeta": "Conforme citado pelo presidente, o aumento nos custos de combustíveis e fertilizantes decorrente de disputas e guerras atinge diretamente o orçamento das pessoas mais pobres. Para as empresas: Empresas brasileiras exportadoras enfrentam dificuldades com as taxas comerciais impostas por Washington, enquanto grandes corporações digitais podem passar por regulação legal no Brasil.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
-        "data_publicacao": "2026-12-15T23:02:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
+        "data_publicacao": "2026-12-16T01:08:00",
         "glossario": [
           {
             "term": "G20",
-            "meaning": "Grupo formado pelas maiores economias do mundo para discutir cooperação global."
+            "meaning": "Grupo formado pelas maiores economias do mundo para debater temas internacionais."
           },
           {
-            "term": "Itamaraty",
-            "meaning": "Ministério das Relações Exteriores do Brasil, responsável pela diplomacia do país."
+            "term": "Tarifas",
+            "meaning": "Impostos cobrados por um país sobre mercadorias vindas do exterior."
+          },
+          {
+            "term": "Big Techs",
+            "meaning": "Termo em inglês usado para identificar as gigantes multinacionais de tecnologia."
           }
         ]
       }

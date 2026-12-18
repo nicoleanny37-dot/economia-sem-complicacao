@@ -1,81 +1,73 @@
 {
-  "atualizado_em_utc": "2026-12-17T17:08:45Z",
+  "atualizado_em_utc": "2026-12-18T17:00:41Z",
   "editorias": {
     "hoje": [
       {
-        "id": "b1972f5daed4",
-        "categoria": "MUNDO",
-        "titulo": "Lula defende igualdade entre nações e critica tarifas dos EUA após reunião do G20",
-        "subtitulo": "Em entrevista nos Estados Unidos, o presidente Lula afirmou que nenhum país deve buscar supremacia e criticou tarifas aplicadas ao Brasil e a falta de foco do G20 em temas sociais.",
-        "texto": "Em entrevista coletiva concedida em Miami nesta terça-feira (15), o presidente Lula afirmou que nenhum país deve buscar superioridade sobre outros. O presidente defendeu que o Brasil seja respeitado da mesma forma como trata nações ricas, como Estados Unidos e China, logo após participar da Cúpula do G20.\n\nA declaração ocorreu após a reunião de cúpula do G20, o grupo que reúne as maiores economias do mundo. Lula criticou a ausência de discussões sobre a crise climática e rejeitou o documento final apresentado pelo governo norte-americano, que justificava a imposição de tarifas a parceiros comerciais, incluindo o Brasil. O presidente também admitiu que a relação com o líder norte-americano Donald Trump está truncada por causa desse aumento de taxas.\n\nO presidente brasileiro pontuou que o debate global precisa focar em temas com impacto direto na população, como os custos de fertilizantes e de combustíveis provocados por guerras. Além disso, Lula defendeu que o Congresso Nacional aprove regras para fiscalizar as grandes empresas de tecnologia e reforçou o plano de investir no ensino de inteligência artificial no país.",
-        "afeta": "Conforme citado pelo presidente, o aumento nos custos de combustíveis e fertilizantes decorrente de disputas e guerras atinge diretamente o orçamento das pessoas mais pobres. Para as empresas: Empresas brasileiras exportadoras enfrentam dificuldades com as taxas comerciais impostas por Washington, enquanto grandes corporações digitais podem passar por regulação legal no Brasil.",
+        "id": "4da28f258078",
+        "categoria": "BRASIL",
+        "titulo": "Salário mínimo pode subir para R$ 1.743 em 2027 pelas regras de reajuste",
+        "subtitulo": "Pelas regras atuais, o piso nacional deve ter uma alta de R$ 122 em 2027. O valor definitivo ainda precisa ser oficializado por decreto presidencial.",
+        "texto": "O salário mínimo do Brasil deve atingir R$ 1.743 em 2027, de acordo com as regras de correção do piso. Atualmente em R$ 1.621, o valor poderá ter um reajuste de 7,5%, o que representa um aumento de R$ 122 caso a projeção seja confirmada.\n\nA conta utiliza a variação do Índice Nacional de Preços ao Consumidor (INPC), que somou 4,89% em 12 meses até novembro segundo o IBGE, mais o crescimento real do Produto Interno Bruto (PIB) de dois anos antes. O Ministério do Planejamento e Orçamento informou que o número ainda não é definitivo.\n\nA definição do piso estabelece o valor legal de remuneração no país, mas a quantia só passa a valer formalmente após publicação de decreto da Presidência da República por meio da Casa Civil, ato previsto para a próxima semana.",
+        "afeta": "Se a estimativa for confirmada por decreto, as pessoas que recebem o salário mínimo terão o valor ampliado de R$ 1.621 para R$ 1.743 em 2027.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
-        "data_publicacao": "2026-12-16T01:08:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+        "data_publicacao": "2026-12-18T15:43:00",
         "glossario": [
           {
-            "term": "G20",
-            "meaning": "Grupo formado pelas maiores economias do mundo para debater temas internacionais."
+            "term": "INPC",
+            "meaning": "Índice Nacional de Preços ao Consumidor, indicador medido pelo IBGE que acompanha a variação do custo de vida."
           },
           {
-            "term": "Tarifas",
-            "meaning": "Impostos cobrados por um país sobre mercadorias vindas do exterior."
+            "term": "PIB",
+            "meaning": "Produto Interno Bruto, a soma de todas as riquezas em bens e serviços produzidas pelo país."
+          }
+        ]
+      },
+      {
+        "id": "74f2d72feb14",
+        "categoria": "BRASIL",
+        "titulo": "Arrecadação federal bate recorde e soma R$ 253,9 bilhões em novembro",
+        "subtitulo": "O governo federal arrecadou R$ 253,923 bilhões em novembro, o maior valor para o mês desde 1995, impulsionado por receitas atípicas e pelo setor de petróleo.",
+        "texto": "A arrecadação do governo federal atingiu R$ 253,923 bilhões em novembro, um avanço real de 6,84% na comparação com o mesmo mês de 2025, já com o desconto da inflação. Segundo a Receita Federal, esse é o maior montante já registrado para meses de novembro desde o início da série histórica, em 1995.\n\nNo acumulado de janeiro a novembro, o recolhimento total alcançou R$ 2,899 trilhões, o que representa um crescimento real de 6,99% em relação ao mesmo período do ano anterior. O resultado mensal teve o reforço de R$ 11,605 bilhões em receitas extraordinárias e alterações legais, incluindo R$ 8 bilhões em pagamentos fora da rotina de impostos sobre o lucro das empresas e R$ 3,605 bilhões da cobrança do imposto de exportação sobre petróleo bruto.\n\nO desempenho mostra o aumento dos recursos que entram nos cofres públicos, puxado principalmente pela extração de petróleo e gás natural, cuja arrecadação cresceu 2.631,91% em novembro e somou R$ 22,798 bilhões no mês.",
+        "afeta": "Para as empresas: Empresas recolheram R$ 44,058 bilhões em tributos sobre o lucro, como IRPJ e CSLL, uma alta real de 31,37% motivada por pagamentos extraordinários e estimativas mensais.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+        "data_publicacao": "2026-12-18T14:52:00",
+        "glossario": [
+          {
+            "term": "Crescimento real",
+            "meaning": "Aumento percentual de um valor após descontar o efeito da inflação no período."
           },
           {
-            "term": "Big Techs",
-            "meaning": "Termo em inglês usado para identificar as gigantes multinacionais de tecnologia."
+            "term": "IRPJ",
+            "meaning": "Imposto de Renda da Pessoa Jurídica, tributo cobrado sobre o ganho das empresas."
+          },
+          {
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, taxa paga pelas empresas para ajudar a financiar a Seguridade Social."
           }
         ]
       }
     ],
     "brasil": [
       {
-        "id": "97d0ecbebf27",
+        "id": "4da28f258078",
         "categoria": "BRASIL",
-        "titulo": "Brasil abriu mais de 5,6 milhões de vagas com carteira assinada desde 2023",
-        "subtitulo": "Dados do Ministério do Trabalho mostram a criação de 5.665.441 postos formais entre janeiro de 2023 e outubro de 2026.",
-        "texto": "O Brasil registrou um saldo positivo de 5.665.441 postos de trabalho com carteira assinada entre janeiro de 2023 e outubro de 2026. O resultado foi apresentado pelo Ministério do Trabalho e Emprego (MTE) em um balanço de quatro anos de gestão.\n\nOs dados têm como fonte o Novo Caged, registro do governo federal que calcula o saldo entre contratações e demissões no país. O levantamento também apontou que o Sistema Nacional de Emprego (Sine) intermediou a colocação de 2,2 milhões de pessoas no mercado durante esse intervalo.\n\nO relatório mostra a evolução do emprego formal e a retomada da política de valorização do salário mínimo, que alcançou R$ 1.621 em 2026 com reajustes acima da inflação. Além disso, o balanço destacou o resgate de 10.428 trabalhadores em condições análogas à escravidão e o afastamento de 15.204 crianças e adolescentes do trabalho infantil.",
-        "afeta": "Os trabalhadores tiveram aumento real na renda com o piso salarial em R$ 1.621 em 2026, além de acesso a 133,2 mil vagas de qualificação profissional pelo programa Manuel Querino.",
+        "titulo": "Salário mínimo pode subir para R$ 1.743 em 2027 pelas regras de reajuste",
+        "subtitulo": "Pelas regras atuais, o piso nacional deve ter uma alta de R$ 122 em 2027. O valor definitivo ainda precisa ser oficializado por decreto presidencial.",
+        "texto": "O salário mínimo do Brasil deve atingir R$ 1.743 em 2027, de acordo com as regras de correção do piso. Atualmente em R$ 1.621, o valor poderá ter um reajuste de 7,5%, o que representa um aumento de R$ 122 caso a projeção seja confirmada.\n\nA conta utiliza a variação do Índice Nacional de Preços ao Consumidor (INPC), que somou 4,89% em 12 meses até novembro segundo o IBGE, mais o crescimento real do Produto Interno Bruto (PIB) de dois anos antes. O Ministério do Planejamento e Orçamento informou que o número ainda não é definitivo.\n\nA definição do piso estabelece o valor legal de remuneração no país, mas a quantia só passa a valer formalmente após publicação de decreto da Presidência da República por meio da Casa Civil, ato previsto para a próxima semana.",
+        "afeta": "Se a estimativa for confirmada por decreto, as pessoas que recebem o salário mínimo terão o valor ampliado de R$ 1.621 para R$ 1.743 em 2027.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-criou-56-milhoes-de-empregos-com-carteira-desde-2023-diz-mte",
-        "data_publicacao": "2026-12-16T18:01:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
+        "data_publicacao": "2026-12-18T15:43:00",
         "glossario": [
           {
-            "term": "Novo Caged",
-            "meaning": "Cadastro Geral de Empregados e Desempregados, sistema oficial que monitora as admissões e demissões de empregos com carteira assinada no país."
+            "term": "INPC",
+            "meaning": "Índice Nacional de Preços ao Consumidor, indicador medido pelo IBGE que acompanha a variação do custo de vida."
           },
           {
-            "term": "Trabalho formal",
-            "meaning": "Atividade profissional exercida com registro em carteira e proteção das leis trabalhistas."
-          }
-        ]
-      },
-      {
-        "id": "b0f444affcaa",
-        "categoria": "BRASIL",
-        "titulo": "Governo sanciona lei que cria tributo para big techs e muda regras de investimentos",
-        "subtitulo": "Nova legislação estabelece alíquota de 5% sobre gigantes da tecnologia, eleva tributação de bancos e passa a cobrar Imposto de Renda sobre títulos antes isentos.",
-        "texto": "O governo federal publicou a Lei nº 15.588, que institui a Cide-Digital, uma cobrança de 5% sobre o faturamento mensal no Brasil de grandes empresas de tecnologia a partir de abril de 2027. A regra vale para negócios com receita global mínima de 750 milhões de euros no ano anterior e faturamento de ao menos R$ 100 milhões no país com serviços digitais ou exploração de dados.\n\nA medida faz parte da segunda fase do pacote de ajuste fiscal do governo, que busca aumentar a arrecadação e conter despesas. O texto foi sancionado sem vetos pelo presidente em exercício Geraldo Alckmin, após aprovação na Câmara dos Deputados.\n\nAlém de tributar serviços como publicidade e intermediação digital das gigantes da tecnologia, a lei eleva a cobrança sobre o lucro dos bancos de 20% para 25% a partir de abril de 2027. A nova legislação também mexe nas contas públicas ao duplicar a retenção da Receita Federal sobre repasses ao Sistema S, de 3,5% para 7%.",
-        "afeta": "Pessoas físicas que investem em títulos como LCA, LCI, RCA, RCI e LIG passarão a pagar 5% de Imposto de Renda sobre os rendimentos, com exceção dos papéis emitidos até 31 de dezembro de 2026, que continuarão isentos. Para as empresas: Grandes empresas de tecnologia e bancos terão aumento na carga tributária, enquanto fundos do tipo FII e Fiagro também passarão a ser tributados sobre aplicações que antes eram isentas.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/publicada-lei-que-institui-imposto-para-big-techs",
-        "data_publicacao": "2026-12-16T13:09:00",
-        "glossario": [
-          {
-            "term": "Cide-Digital",
-            "meaning": "Tributo federal voltado a serviços prestados por grandes empresas de tecnologia no país."
-          },
-          {
-            "term": "Big techs",
-            "meaning": "Grandes corporações multinacionais que dominam o mercado de serviços e produtos digitais."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, imposto federal cobrado sobre os ganhos das empresas para financiar a seguridade social."
-          },
-          {
-            "term": "LCI e LCA",
-            "meaning": "Títulos de renda fixa ligados ao setor imobiliário e ao agronegócio que antes não pagavam Imposto de Renda para pessoas físicas."
+            "term": "PIB",
+            "meaning": "Produto Interno Bruto, a soma de todas as riquezas em bens e serviços produzidas pelo país."
           }
         ]
       }
@@ -162,27 +154,27 @@
     "geopolitica": [],
     "bolsas": [
       {
-        "id": "91de2eb4559b",
+        "id": "74f2d72feb14",
         "categoria": "BRASIL",
-        "titulo": "Luiz Marinho defende nova jornada de 42 horas e rebate críticas do setor empresarial",
-        "subtitulo": "Começou a valer a regra que diminui a jornada semanal para 42 horas na escala de cinco dias de trabalho por dois de descanso, sem redução de salário.",
-        "texto": "O ministro do Trabalho e Emprego, Luiz Marinho, defendeu a entrada em vigor da jornada máxima de 42 horas semanais na escala de cinco dias trabalhados por dois de folga. Em conversa com jornalistas em Brasília, o ministro criticou a resistência de entidades empresariais à mudança e reforçou que a obrigação de cumprir a nova regra é imediata, sem corte de salários.\n\nA jornada de trabalho caiu de 44 para 42 horas por semana e terá nova redução para 40 horas em dezembro de 2027. O Supremo Tribunal Federal (STF) definiu um prazo de 90 dias para patrões e sindicatos renegociarem termos de acordos coletivos anteriores, mas o governo destacou que esse período não suspende o início da nova jornada.\n\nDe acordo com o ministro, a diminuição da jornada pode tornar as vagas de emprego mais atraentes e elevar a produtividade, já que funcionários mais descansados trabalham melhor. O governo também alertou que quem trabalhar além do limite de 42 horas semanais precisará receber pelas horas extras prestadas.",
-        "afeta": "Os trabalhadores ganham o direito a dois dias de descanso semanal e a uma jornada reduzida sem desconto no salário, com garantia de que benefícios como vale-refeição e vale-alimentação não sejam cortados sem negociação sindical. Para as empresas: As empresas precisam reorganizar escalas para o limite de 42 horas semanais ou pagar horas extras, além de ficarem sujeitas a punições por fraude caso demitam contratados para recontratá-los de forma irregular como pessoas jurídicas.",
+        "titulo": "Arrecadação federal bate recorde e soma R$ 253,9 bilhões em novembro",
+        "subtitulo": "O governo federal arrecadou R$ 253,923 bilhões em novembro, o maior valor para o mês desde 1995, impulsionado por receitas atípicas e pelo setor de petróleo.",
+        "texto": "A arrecadação do governo federal atingiu R$ 253,923 bilhões em novembro, um avanço real de 6,84% na comparação com o mesmo mês de 2025, já com o desconto da inflação. Segundo a Receita Federal, esse é o maior montante já registrado para meses de novembro desde o início da série histórica, em 1995.\n\nNo acumulado de janeiro a novembro, o recolhimento total alcançou R$ 2,899 trilhões, o que representa um crescimento real de 6,99% em relação ao mesmo período do ano anterior. O resultado mensal teve o reforço de R$ 11,605 bilhões em receitas extraordinárias e alterações legais, incluindo R$ 8 bilhões em pagamentos fora da rotina de impostos sobre o lucro das empresas e R$ 3,605 bilhões da cobrança do imposto de exportação sobre petróleo bruto.\n\nO desempenho mostra o aumento dos recursos que entram nos cofres públicos, puxado principalmente pela extração de petróleo e gás natural, cuja arrecadação cresceu 2.631,91% em novembro e somou R$ 22,798 bilhões no mês.",
+        "afeta": "Para as empresas: Empresas recolheram R$ 44,058 bilhões em tributos sobre o lucro, como IRPJ e CSLL, uma alta real de 31,37% motivada por pagamentos extraordinários e estimativas mensais.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/luiz-marinho-critica-resistencia-empresarial-reducao-da-jornada",
-        "data_publicacao": "2026-12-16T17:49:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+        "data_publicacao": "2026-12-18T14:52:00",
         "glossario": [
           {
-            "term": "STF",
-            "meaning": "Supremo Tribunal Federal, a corte mais alta da Justiça brasileira."
+            "term": "Crescimento real",
+            "meaning": "Aumento percentual de um valor após descontar o efeito da inflação no período."
           },
           {
-            "term": "CNC",
-            "meaning": "Confederação Nacional do Comércio de Bens, Serviços e Turismo, entidade que representa empresas desses setores."
+            "term": "IRPJ",
+            "meaning": "Imposto de Renda da Pessoa Jurídica, tributo cobrado sobre o ganho das empresas."
           },
           {
-            "term": "MEI",
-            "meaning": "Microempreendedor Individual, modelo simplificado de registro para trabalhadores autônomos."
+            "term": "CSLL",
+            "meaning": "Contribuição Social sobre o Lucro Líquido, taxa paga pelas empresas para ajudar a financiar a Seguridade Social."
           }
         ]
       }

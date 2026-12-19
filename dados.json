@@ -1,156 +1,54 @@
 {
-  "atualizado_em_utc": "2026-12-18T17:00:41Z",
+  "atualizado_em_utc": "2026-12-19T16:16:15Z",
   "editorias": {
     "hoje": [
       {
-        "id": "4da28f258078",
+        "id": "9507dbe8e8a0",
         "categoria": "BRASIL",
-        "titulo": "Salário mínimo pode subir para R$ 1.743 em 2027 pelas regras de reajuste",
-        "subtitulo": "Pelas regras atuais, o piso nacional deve ter uma alta de R$ 122 em 2027. O valor definitivo ainda precisa ser oficializado por decreto presidencial.",
-        "texto": "O salário mínimo do Brasil deve atingir R$ 1.743 em 2027, de acordo com as regras de correção do piso. Atualmente em R$ 1.621, o valor poderá ter um reajuste de 7,5%, o que representa um aumento de R$ 122 caso a projeção seja confirmada.\n\nA conta utiliza a variação do Índice Nacional de Preços ao Consumidor (INPC), que somou 4,89% em 12 meses até novembro segundo o IBGE, mais o crescimento real do Produto Interno Bruto (PIB) de dois anos antes. O Ministério do Planejamento e Orçamento informou que o número ainda não é definitivo.\n\nA definição do piso estabelece o valor legal de remuneração no país, mas a quantia só passa a valer formalmente após publicação de decreto da Presidência da República por meio da Casa Civil, ato previsto para a próxima semana.",
-        "afeta": "Se a estimativa for confirmada por decreto, as pessoas que recebem o salário mínimo terão o valor ampliado de R$ 1.621 para R$ 1.743 em 2027.",
+        "titulo": "Tesouro Nacional publica dados inéditos de diversidade em estatais estaduais",
+        "subtitulo": "Pela primeira vez, a plataforma Raio-X reúne dados sobre gênero, raça e inclusão de pessoas com deficiência nas empresas públicas dos estados.",
+        "texto": "O Tesouro Nacional lançou a oitava edição do Raio-X das Empresas dos Estados Brasileiros, com dados de 2025. Pela primeira vez, a plataforma apresenta informações sobre a divisão dos funcionários por gênero, cor ou raça, presença de pessoas com deficiência e representatividade em cargos de chefia nas estatais dos estados e do Distrito Federal.\n\nO sistema já mostrava dados sobre finanças, governança e estrutura dessas empresas públicas. Agora, o portal conta com gráficos interativos que permitem comparar informações entre setores e estados, embora alguns governos locais não tenham conseguido reunir todos os dados a tempo da publicação.\n\nO levantamento busca dar mais transparência ao funcionamento das companhias mantidas pelos governos estaduais, permitindo acompanhar o perfil das equipes e a ocupação dos postos de liderança.",
+        "afeta": "Cidadãos, pesquisadores e órgãos de controle ganham acesso a ferramentas públicas para consultar a representatividade no quadro de funcionários das estatais. Para as empresas: As empresas controladas pelos estados passam a ter a composição de suas equipes exposta na plataforma, sendo responsabilidade de cada governo estadual manter os dados corretos e atualizados.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-        "data_publicacao": "2026-12-18T15:43:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+        "data_publicacao": "2026-12-19T11:09:00",
         "glossario": [
           {
-            "term": "INPC",
-            "meaning": "Índice Nacional de Preços ao Consumidor, indicador medido pelo IBGE que acompanha a variação do custo de vida."
+            "term": "Tesouro Nacional",
+            "meaning": "Órgão do governo federal responsável por administrar o dinheiro público e a dívida do país."
           },
           {
-            "term": "PIB",
-            "meaning": "Produto Interno Bruto, a soma de todas as riquezas em bens e serviços produzidas pelo país."
-          }
-        ]
-      },
-      {
-        "id": "74f2d72feb14",
-        "categoria": "BRASIL",
-        "titulo": "Arrecadação federal bate recorde e soma R$ 253,9 bilhões em novembro",
-        "subtitulo": "O governo federal arrecadou R$ 253,923 bilhões em novembro, o maior valor para o mês desde 1995, impulsionado por receitas atípicas e pelo setor de petróleo.",
-        "texto": "A arrecadação do governo federal atingiu R$ 253,923 bilhões em novembro, um avanço real de 6,84% na comparação com o mesmo mês de 2025, já com o desconto da inflação. Segundo a Receita Federal, esse é o maior montante já registrado para meses de novembro desde o início da série histórica, em 1995.\n\nNo acumulado de janeiro a novembro, o recolhimento total alcançou R$ 2,899 trilhões, o que representa um crescimento real de 6,99% em relação ao mesmo período do ano anterior. O resultado mensal teve o reforço de R$ 11,605 bilhões em receitas extraordinárias e alterações legais, incluindo R$ 8 bilhões em pagamentos fora da rotina de impostos sobre o lucro das empresas e R$ 3,605 bilhões da cobrança do imposto de exportação sobre petróleo bruto.\n\nO desempenho mostra o aumento dos recursos que entram nos cofres públicos, puxado principalmente pela extração de petróleo e gás natural, cuja arrecadação cresceu 2.631,91% em novembro e somou R$ 22,798 bilhões no mês.",
-        "afeta": "Para as empresas: Empresas recolheram R$ 44,058 bilhões em tributos sobre o lucro, como IRPJ e CSLL, uma alta real de 31,37% motivada por pagamentos extraordinários e estimativas mensais.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-        "data_publicacao": "2026-12-18T14:52:00",
-        "glossario": [
-          {
-            "term": "Crescimento real",
-            "meaning": "Aumento percentual de um valor após descontar o efeito da inflação no período."
-          },
-          {
-            "term": "IRPJ",
-            "meaning": "Imposto de Renda da Pessoa Jurídica, tributo cobrado sobre o ganho das empresas."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, taxa paga pelas empresas para ajudar a financiar a Seguridade Social."
+            "term": "Empresas estatais",
+            "meaning": "Companhias criadas e controladas pelo governo para prestar serviços públicos ou atuar em atividades econômicas."
           }
         ]
       }
     ],
     "brasil": [
       {
-        "id": "4da28f258078",
+        "id": "9507dbe8e8a0",
         "categoria": "BRASIL",
-        "titulo": "Salário mínimo pode subir para R$ 1.743 em 2027 pelas regras de reajuste",
-        "subtitulo": "Pelas regras atuais, o piso nacional deve ter uma alta de R$ 122 em 2027. O valor definitivo ainda precisa ser oficializado por decreto presidencial.",
-        "texto": "O salário mínimo do Brasil deve atingir R$ 1.743 em 2027, de acordo com as regras de correção do piso. Atualmente em R$ 1.621, o valor poderá ter um reajuste de 7,5%, o que representa um aumento de R$ 122 caso a projeção seja confirmada.\n\nA conta utiliza a variação do Índice Nacional de Preços ao Consumidor (INPC), que somou 4,89% em 12 meses até novembro segundo o IBGE, mais o crescimento real do Produto Interno Bruto (PIB) de dois anos antes. O Ministério do Planejamento e Orçamento informou que o número ainda não é definitivo.\n\nA definição do piso estabelece o valor legal de remuneração no país, mas a quantia só passa a valer formalmente após publicação de decreto da Presidência da República por meio da Casa Civil, ato previsto para a próxima semana.",
-        "afeta": "Se a estimativa for confirmada por decreto, as pessoas que recebem o salário mínimo terão o valor ampliado de R$ 1.621 para R$ 1.743 em 2027.",
+        "titulo": "Tesouro Nacional publica dados inéditos de diversidade em estatais estaduais",
+        "subtitulo": "Pela primeira vez, a plataforma Raio-X reúne dados sobre gênero, raça e inclusão de pessoas com deficiência nas empresas públicas dos estados.",
+        "texto": "O Tesouro Nacional lançou a oitava edição do Raio-X das Empresas dos Estados Brasileiros, com dados de 2025. Pela primeira vez, a plataforma apresenta informações sobre a divisão dos funcionários por gênero, cor ou raça, presença de pessoas com deficiência e representatividade em cargos de chefia nas estatais dos estados e do Distrito Federal.\n\nO sistema já mostrava dados sobre finanças, governança e estrutura dessas empresas públicas. Agora, o portal conta com gráficos interativos que permitem comparar informações entre setores e estados, embora alguns governos locais não tenham conseguido reunir todos os dados a tempo da publicação.\n\nO levantamento busca dar mais transparência ao funcionamento das companhias mantidas pelos governos estaduais, permitindo acompanhar o perfil das equipes e a ocupação dos postos de liderança.",
+        "afeta": "Cidadãos, pesquisadores e órgãos de controle ganham acesso a ferramentas públicas para consultar a representatividade no quadro de funcionários das estatais. Para as empresas: As empresas controladas pelos estados passam a ter a composição de suas equipes exposta na plataforma, sendo responsabilidade de cada governo estadual manter os dados corretos e atualizados.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/salario-minimo-deve-chegar-r-1743-em-2027",
-        "data_publicacao": "2026-12-18T15:43:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
+        "data_publicacao": "2026-12-19T11:09:00",
         "glossario": [
           {
-            "term": "INPC",
-            "meaning": "Índice Nacional de Preços ao Consumidor, indicador medido pelo IBGE que acompanha a variação do custo de vida."
+            "term": "Tesouro Nacional",
+            "meaning": "Órgão do governo federal responsável por administrar o dinheiro público e a dívida do país."
           },
           {
-            "term": "PIB",
-            "meaning": "Produto Interno Bruto, a soma de todas as riquezas em bens e serviços produzidas pelo país."
+            "term": "Empresas estatais",
+            "meaning": "Companhias criadas e controladas pelo governo para prestar serviços públicos ou atuar em atividades econômicas."
           }
         ]
       }
     ],
-    "mundo": [
-      {
-        "id": "b1972f5daed4",
-        "categoria": "MUNDO",
-        "titulo": "Lula defende igualdade entre nações e critica tarifas dos EUA após reunião do G20",
-        "subtitulo": "Em entrevista nos Estados Unidos, o presidente Lula afirmou que nenhum país deve buscar supremacia e criticou tarifas aplicadas ao Brasil e a falta de foco do G20 em temas sociais.",
-        "texto": "Em entrevista coletiva concedida em Miami nesta terça-feira (15), o presidente Lula afirmou que nenhum país deve buscar superioridade sobre outros. O presidente defendeu que o Brasil seja respeitado da mesma forma como trata nações ricas, como Estados Unidos e China, logo após participar da Cúpula do G20.\n\nA declaração ocorreu após a reunião de cúpula do G20, o grupo que reúne as maiores economias do mundo. Lula criticou a ausência de discussões sobre a crise climática e rejeitou o documento final apresentado pelo governo norte-americano, que justificava a imposição de tarifas a parceiros comerciais, incluindo o Brasil. O presidente também admitiu que a relação com o líder norte-americano Donald Trump está truncada por causa desse aumento de taxas.\n\nO presidente brasileiro pontuou que o debate global precisa focar em temas com impacto direto na população, como os custos de fertilizantes e de combustíveis provocados por guerras. Além disso, Lula defendeu que o Congresso Nacional aprove regras para fiscalizar as grandes empresas de tecnologia e reforçou o plano de investir no ensino de inteligência artificial no país.",
-        "afeta": "Conforme citado pelo presidente, o aumento nos custos de combustíveis e fertilizantes decorrente de disputas e guerras atinge diretamente o orçamento das pessoas mais pobres. Para as empresas: Empresas brasileiras exportadoras enfrentam dificuldades com as taxas comerciais impostas por Washington, enquanto grandes corporações digitais podem passar por regulação legal no Brasil.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
-        "data_publicacao": "2026-12-16T01:08:00",
-        "glossario": [
-          {
-            "term": "G20",
-            "meaning": "Grupo formado pelas maiores economias do mundo para debater temas internacionais."
-          },
-          {
-            "term": "Tarifas",
-            "meaning": "Impostos cobrados por um país sobre mercadorias vindas do exterior."
-          },
-          {
-            "term": "Big Techs",
-            "meaning": "Termo em inglês usado para identificar as gigantes multinacionais de tecnologia."
-          }
-        ]
-      }
-    ],
-    "mundo_brasil": [
-      {
-        "id": "6b7e0886e1b1",
-        "categoria": "BRASIL",
-        "titulo": "Escala 5x2 começa a valer no Brasil com redução da jornada máxima para 42 horas semanais",
-        "subtitulo": "A nova escala de trabalho 5x2 entra em vigor com dois dias de descanso e limite de 42 horas por semana, sem corte salarial. Em 2027, a jornada cairá para 40 horas.",
-        "texto": "A partir desta quarta-feira (16), passa a valer no Brasil a escala de trabalho 5x2. Com a alteração, os profissionais passam a ter direito a dois dias de descanso remunerado na semana, e o limite máximo de trabalho cai de 44 para 42 horas semanais, sem qualquer redução no salário.\n\nA mudança decorre da Emenda Constitucional 141/2026 e teve início confirmado após o Supremo Tribunal Federal (STF) rejeitar pedidos de entidades para adiar a transição. O texto constitucional prevê ainda uma segunda etapa: em 16 de dezembro de 2027, a carga semanal máxima diminuirá para 40 horas.\n\nA alteração encerra a prevalência do antigo modelo de seis dias de trabalho para um de folga e eleva o valor unitário da hora trabalhada. Com a redução da jornada, o divisor usado para calcular o salário-hora cai de 220 para 210, preservando os ganhos mensais e ajustando a base de cálculo para horas extras.",
-        "afeta": "Trabalhadores urbanos, rurais e domésticos passam a ter dois dias semanais de repouso remunerado e jornada máxima de 42 horas sem corte no rendimento mensal. Para as empresas: As empresas devem reorganizar os turnos de trabalho, atualizar dados no eSocial e recalcular a folha de pagamento, com prazo inicial de 90 dias de fiscalização prioritariamente orientadora.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
-        "data_publicacao": "2026-12-16T09:35:00",
-        "glossario": [
-          {
-            "term": "Escala 5x2",
-            "meaning": "Regime de trabalho em que o empregado cumpre expediente em cinco dias da semana e tem direito a dois dias de descanso remunerado."
-          },
-          {
-            "term": "Salário-hora",
-            "meaning": "Valor recebido por cada hora de trabalho, obtido pela divisão da remuneração mensal pelo divisor de horas correspondente à jornada."
-          },
-          {
-            "term": "eSocial",
-            "meaning": "Sistema eletrônico criado pelo governo federal para unificar o envio de dados trabalhistas, fiscais e previdenciários pelas empresas."
-          }
-        ]
-      },
-      {
-        "id": "660fc611287e",
-        "categoria": "BRASIL",
-        "titulo": "EBC adota medidas para aplicar escala de trabalho 5x2 a todos os funcionários",
-        "subtitulo": "A EBC publicou uma portaria para acabar com a escala 6x1 a partir de 16 de dezembro, cumprindo a Emenda Constitucional nº 141 mantida por maioria no STF.",
-        "texto": "A Diretoria Executiva da Empresa Brasil de Comunicação (EBC) publicou uma portaria nesta terça-feira (15) para organizar o fim da escala de trabalho 6x1 na empresa. Com isso, todos os empregados passam a ter dois dias de folga por semana já a partir do primeiro dia de vigência da Emenda Constitucional nº 141.\n\nA mudança atende à determinação aprovada pelo Congresso Nacional em 16 de outubro, que estabeleceu prazo de 60 dias para a transição em todas as categorias. Ao mesmo tempo, a maioria dos ministros do Supremo Tribunal Federal (STF) votou a favor de manter a data de início da escala 5x2 para quarta-feira, 16 de dezembro, seguindo o voto do relator Flávio Dino.\n\nA portaria da EBC funciona como uma regra temporária para aplicar a nova jornada imediatamente sem prejudicar os funcionários, enquanto a empresa aguarda um acordo coletivo ou uma norma definitiva que traga maior segurança jurídica.",
-        "afeta": "Os trabalhadores da EBC passam a ter dois dias de descanso semanal a partir de 16 de dezembro, com o objetivo de ter mais tempo para descanso, família e estudos. Para as empresas: A EBC precisou criar procedimentos internos provisórios para se adequar à nova exigência constitucional no prazo fixado.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
-        "data_publicacao": "2026-12-16T00:55:00",
-        "glossario": [
-          {
-            "term": "Escala 5x2",
-            "meaning": "Regime de trabalho em que a pessoa trabalha cinco dias na semana e tem dois dias de descanso."
-          },
-          {
-            "term": "Emenda Constitucional",
-            "meaning": "Alteração oficial feita no texto da Constituição do país aprovada pelo Congresso Nacional."
-          },
-          {
-            "term": "STF",
-            "meaning": "Supremo Tribunal Federal, o tribunal mais alto da Justiça brasileira."
-          }
-        ]
-      }
-    ],
+    "mundo": [],
+    "mundo_brasil": [],
     "geopolitica": [],
     "bolsas": [
       {

@@ -1,25 +1,25 @@
 {
-  "atualizado_em_utc": "2026-12-19T16:16:15Z",
+  "atualizado_em_utc": "2026-12-20T16:30:27Z",
   "editorias": {
     "hoje": [
       {
-        "id": "9507dbe8e8a0",
+        "id": "ae6bee95bf92",
         "categoria": "BRASIL",
-        "titulo": "Tesouro Nacional publica dados inéditos de diversidade em estatais estaduais",
-        "subtitulo": "Pela primeira vez, a plataforma Raio-X reúne dados sobre gênero, raça e inclusão de pessoas com deficiência nas empresas públicas dos estados.",
-        "texto": "O Tesouro Nacional lançou a oitava edição do Raio-X das Empresas dos Estados Brasileiros, com dados de 2025. Pela primeira vez, a plataforma apresenta informações sobre a divisão dos funcionários por gênero, cor ou raça, presença de pessoas com deficiência e representatividade em cargos de chefia nas estatais dos estados e do Distrito Federal.\n\nO sistema já mostrava dados sobre finanças, governança e estrutura dessas empresas públicas. Agora, o portal conta com gráficos interativos que permitem comparar informações entre setores e estados, embora alguns governos locais não tenham conseguido reunir todos os dados a tempo da publicação.\n\nO levantamento busca dar mais transparência ao funcionamento das companhias mantidas pelos governos estaduais, permitindo acompanhar o perfil das equipes e a ocupação dos postos de liderança.",
-        "afeta": "Cidadãos, pesquisadores e órgãos de controle ganham acesso a ferramentas públicas para consultar a representatividade no quadro de funcionários das estatais. Para as empresas: As empresas controladas pelos estados passam a ter a composição de suas equipes exposta na plataforma, sendo responsabilidade de cada governo estadual manter os dados corretos e atualizados.",
+        "titulo": "Projeto investe R$ 1 milhão para incluir favelas na criação de serviços públicos digitais",
+        "subtitulo": "Parceria entre governo federal, Cufa e UFC vai capacitar moradores de Fortaleza para ajudar no desenvolvimento de plataformas públicas digitais.",
+        "texto": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI), a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) lançaram o projeto-piloto Favelab Gov em Fortaleza (CE). A iniciativa terá duração de 12 meses e investimento de R$ 1 milhão para incluir a população da periferia no aprimoramento de serviços públicos digitais do governo federal.\n\nAs ações serão realizadas na comunidade do Poço da Draga e no bairro do Barroso. A iniciativa utiliza a estrutura do hub criativo Favelab e segue as diretrizes da Estratégia Federal de Governo Digital, que busca aproximar os serviços públicos das necessidades dos cidadãos.\n\nHistoricamente, sistemas e soluções digitais do Estado são desenhados sem a participação das periferias, o que gera dificuldades de adaptação e acesso para os moradores. O projeto pretende identificar esses problemas por meio de pesquisas e oficinas para gerar recomendações que podem orientar outros territórios do Brasil no futuro.",
+        "afeta": "Cerca de 300 pessoas participarão de oficinas e cursos, e 15 estudantes universitários de comunidades periféricas receberão bolsas de estudo para atuar como multiplicadores.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-        "data_publicacao": "2026-12-19T11:09:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+        "data_publicacao": "2026-12-18T23:23:00",
         "glossario": [
           {
-            "term": "Tesouro Nacional",
-            "meaning": "Órgão do governo federal responsável por administrar o dinheiro público e a dívida do país."
+            "term": "Cufa",
+            "meaning": "Central Única das Favelas, organização não governamental brasileira voltada à valorização e desenvolvimento de territórios periféricos."
           },
           {
-            "term": "Empresas estatais",
-            "meaning": "Companhias criadas e controladas pelo governo para prestar serviços públicos ou atuar em atividades econômicas."
+            "term": "Protótipo",
+            "meaning": "Modelo preliminar de um sistema ou serviço criado para testes antes de sua versão definitiva."
           }
         ]
       }
@@ -52,27 +52,23 @@
     "geopolitica": [],
     "bolsas": [
       {
-        "id": "74f2d72feb14",
+        "id": "ae6bee95bf92",
         "categoria": "BRASIL",
-        "titulo": "Arrecadação federal bate recorde e soma R$ 253,9 bilhões em novembro",
-        "subtitulo": "O governo federal arrecadou R$ 253,923 bilhões em novembro, o maior valor para o mês desde 1995, impulsionado por receitas atípicas e pelo setor de petróleo.",
-        "texto": "A arrecadação do governo federal atingiu R$ 253,923 bilhões em novembro, um avanço real de 6,84% na comparação com o mesmo mês de 2025, já com o desconto da inflação. Segundo a Receita Federal, esse é o maior montante já registrado para meses de novembro desde o início da série histórica, em 1995.\n\nNo acumulado de janeiro a novembro, o recolhimento total alcançou R$ 2,899 trilhões, o que representa um crescimento real de 6,99% em relação ao mesmo período do ano anterior. O resultado mensal teve o reforço de R$ 11,605 bilhões em receitas extraordinárias e alterações legais, incluindo R$ 8 bilhões em pagamentos fora da rotina de impostos sobre o lucro das empresas e R$ 3,605 bilhões da cobrança do imposto de exportação sobre petróleo bruto.\n\nO desempenho mostra o aumento dos recursos que entram nos cofres públicos, puxado principalmente pela extração de petróleo e gás natural, cuja arrecadação cresceu 2.631,91% em novembro e somou R$ 22,798 bilhões no mês.",
-        "afeta": "Para as empresas: Empresas recolheram R$ 44,058 bilhões em tributos sobre o lucro, como IRPJ e CSLL, uma alta real de 31,37% motivada por pagamentos extraordinários e estimativas mensais.",
+        "titulo": "Projeto investe R$ 1 milhão para incluir favelas na criação de serviços públicos digitais",
+        "subtitulo": "Parceria entre governo federal, Cufa e UFC vai capacitar moradores de Fortaleza para ajudar no desenvolvimento de plataformas públicas digitais.",
+        "texto": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI), a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) lançaram o projeto-piloto Favelab Gov em Fortaleza (CE). A iniciativa terá duração de 12 meses e investimento de R$ 1 milhão para incluir a população da periferia no aprimoramento de serviços públicos digitais do governo federal.\n\nAs ações serão realizadas na comunidade do Poço da Draga e no bairro do Barroso. A iniciativa utiliza a estrutura do hub criativo Favelab e segue as diretrizes da Estratégia Federal de Governo Digital, que busca aproximar os serviços públicos das necessidades dos cidadãos.\n\nHistoricamente, sistemas e soluções digitais do Estado são desenhados sem a participação das periferias, o que gera dificuldades de adaptação e acesso para os moradores. O projeto pretende identificar esses problemas por meio de pesquisas e oficinas para gerar recomendações que podem orientar outros territórios do Brasil no futuro.",
+        "afeta": "Cerca de 300 pessoas participarão de oficinas e cursos, e 15 estudantes universitários de comunidades periféricas receberão bolsas de estudo para atuar como multiplicadores.",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
-        "data_publicacao": "2026-12-18T14:52:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+        "data_publicacao": "2026-12-18T23:23:00",
         "glossario": [
           {
-            "term": "Crescimento real",
-            "meaning": "Aumento percentual de um valor após descontar o efeito da inflação no período."
+            "term": "Cufa",
+            "meaning": "Central Única das Favelas, organização não governamental brasileira voltada à valorização e desenvolvimento de territórios periféricos."
           },
           {
-            "term": "IRPJ",
-            "meaning": "Imposto de Renda da Pessoa Jurídica, tributo cobrado sobre o ganho das empresas."
-          },
-          {
-            "term": "CSLL",
-            "meaning": "Contribuição Social sobre o Lucro Líquido, taxa paga pelas empresas para ajudar a financiar a Seguridade Social."
+            "term": "Protótipo",
+            "meaning": "Modelo preliminar de um sistema ou serviço criado para testes antes de sua versão definitiva."
           }
         ]
       }

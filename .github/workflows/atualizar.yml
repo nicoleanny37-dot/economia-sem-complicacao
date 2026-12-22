@@ -1,36 +1,35 @@
-name: Atualizar dados do site
+name: Descompactar
 
 on:
-  schedule:
-    - cron: "0 10 * * *"   # 10:00 UTC = 07:00 em Brasília, todos os dias
-  workflow_dispatch:        # permite rodar na mão pelo botão "Run workflow"
+  push:
+    paths:
+      - 'jornal-atualizado*.zip'
+  workflow_dispatch:
 
 permissions:
-  contents: write           # necessário para o robô salvar o dados.json
+  contents: write
 
 jobs:
-  atualizar:
+  descompactar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      - name: Descompactar zips
+        run: |
+          shopt -s nullglob
+          for z in jornal-atualizado*.zip; do
+            echo "Descompactando $z"
+            unzip -o "$z" -x '.github/*' '__MACOSX/*'
+            rm -f "$z"
+          done
 
-      - name: Instalar dependências
-        run: pip install -r requirements.txt
-
-      - name: Rodar o robô
-        run: python atualizar_dados.py
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-
-      - name: Salvar dados.json no repositório
+      - name: Salvar arquivos
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dados.json
-          [ -d dados ] && git add dados || true
-          git diff --staged --quiet || (git commit -m "Atualização automática dos dados" && git push)
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "Nada mudou" && exit 0
+          git commit -m "Atualiza arquivos do jornal"
+          git pull --rebase
+          git push

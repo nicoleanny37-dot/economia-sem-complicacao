@@ -1,62 +1,87 @@
 {
-  "atualizado_em_utc": "2026-12-21T20:40:20Z",
+  "atualizado_em_utc": "2026-12-22T18:23:35Z",
   "editorias": {
     "hoje": [
       {
+        "id": "9ea6f63bd268",
+        "categoria": "BRASIL",
+        "titulo": "STF aprova súmula vinculante para barrar pautas-bomba em governos e municípios",
+        "subtitulo": "O STF aprovou uma regra obrigatória que proíbe leis com aumento de gastos ou benefícios fiscais sem estimativa de impacto no orçamento público.",
+        "texto": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante que barra as chamadas pautas-bomba. A regra torna inconstitucional qualquer lei ou norma que crie gastos obrigatórios ou conceda benefícios fiscais sem calcular previamente o impacto financeiro e sem indicar compensações.\n\nA proposta foi apresentada pelo ministro Gilmar Mendes e relatada pelo presidente da Corte, Edson Fachin. A medida se apoia em exigências da Constituição e da Lei de Responsabilidade Fiscal (LRF), de 2000, e passa a valer para a União, estados, Distrito Federal e municípios após a publicação oficial.\n\nA decisão padroniza a atuação do Judiciário e da administração pública em todo o país, facilitando o questionamento judicial de propostas irregulares. O objetivo é conter despesas sem planejamento e assegurar o cumprimento das metas fiscais.",
+        "afeta": "",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+        "data_publicacao": "2026-12-21T22:34:00",
+        "glossario": [
+          {
+            "term": "Súmula vinculante",
+            "meaning": "Decisão do STF que deve ser seguida obrigatoriamente por todos os juízes e órgãos da administração pública no país."
+          },
+          {
+            "term": "Pauta-bomba",
+            "meaning": "Projeto legislativo que aumenta os gastos públicos ou reduz a arrecadação de impostos sem indicar de onde sairá o dinheiro para cobrir a conta."
+          },
+          {
+            "term": "Lei de Responsabilidade Fiscal (LRF)",
+            "meaning": "Legislação criada em 2000 para impor limites aos gastos governamentais e exigir equilíbrio nas contas públicas."
+          }
+        ]
+      },
+      {
+        "id": "7207e5b7c8c5",
+        "categoria": "BRASIL",
+        "titulo": "STF homologa acordo que adia início da reforma tributária para março de 2027",
+        "subtitulo": "O ministro Dias Toffoli autorizou adiar por dois meses a cobrança dos novos impostos sobre o consumo após pedido do governo e de empresas.",
+        "texto": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou um acordo entre o governo federal e confederações empresariais que adia de 1º de janeiro para 1º de março de 2027 o começo da cobrança dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato e ainda passará pelo plenário da Corte.\n\nAs entidades do setor produtivo apontaram pendências na regulamentação e relataram que 43% dos contribuintes fora do Simples Nacional não destacavam a Contribuição sobre Bens e Serviços (CBS) em notas fiscais até 17 de dezembro. O próprio governo reconheceu dificuldades operacionais, o que levou à formulação do acordo para estender a fase de testes por dois meses de forma excepcional e improrrogável.\n\nA prorrogação deve gerar um custo líquido de R$ 8,8 bilhões a R$ 11,3 bilhões para a União em 2027, segundo cálculos da Advocacia-Geral da União (AGU). O valor considera uma perda temporária de arrecadação compensada pela redução de R$ 10,2 bilhões em repasses para fundos da reforma. Além disso, até março continuam valendo tributos como PIS, Cofins, IPI, ICMS, ISS e IOF sobre seguros.",
+        "afeta": "Para as empresas: As empresas ganham mais dois meses de testes para adaptar seus sistemas à emissão de notas e ao cálculo dos novos tributos, evitando problemas operacionais e insegurança jurídica na transição.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+        "data_publicacao": "2026-12-21T17:46:00",
+        "glossario": [
+          {
+            "term": "Homologar",
+            "meaning": "Ato em que uma autoridade da Justiça valida e torna oficial um acordo feito entre as partes."
+          },
+          {
+            "term": "CBS",
+            "meaning": "Sigla para Contribuição sobre Bens e Serviços, imposto federal criado pela reforma tributária para substituir o PIS e a Cofins."
+          },
+          {
+            "term": "IBS",
+            "meaning": "Sigla para Imposto sobre Bens e Serviços, tributo de estados e municípios que substituirá o ICMS e o ISS."
+          },
+          {
+            "term": "Imposto Seletivo",
+            "meaning": "Tributo federal voltado a produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente."
+          }
+        ]
+      },
+      {
         "id": "ca0be7a972b8",
         "categoria": "BRASIL",
-        "titulo": "Boletim Focus eleva projeção de inflação para 2027 e reduz expectativa de juros e PIB",
-        "subtitulo": "Analistas do mercado financeiro elevaram as projeções de inflação e dólar para 2027. Ao mesmo tempo, cortaram as estimativas para o crescimento da economia e para a taxa Selic.",
-        "texto": "O relatório Focus, divulgado pelo Banco Central nesta segunda-feira (21), mostrou aumento na projeção da inflação para 2027, que subiu de 5,32% para 5,38%. Por outro lado, a expectativa do mercado financeiro para a taxa básica de juros no fim daquele ano caiu de 13% para 12,75% ao ano, enquanto a estimativa de crescimento do PIB para 2027 recuou de 0,7% para 0,6%.\n\nAs estimativas de inflação tanto para 2026 (5,20%) quanto para 2027 continuam acima do teto da meta oficial de 4,5%. Até novembro, o índice acumulado em 12 meses atingiu 4,82%, registrando o terceiro mês consecutivo além desse limite. Atualmente, a taxa Selic está mantida em 13,75% ao ano.\n\nA taxa básica de juros é a ferramenta usada pelo Banco Central a fim de controlar a alta de preços. Quando a Selic permanece em níveis elevados, o crédito encarece, o que desestimula as compras e os investimentos, esfriando a atividade econômica com o objetivo de frear a inflação.",
-        "afeta": "Juros elevados deixam o crédito mais caro para a população, o que reduz o poder de compra e desestimula o consumo. Para as empresas: O crédito mais caro atinge o setor produtivo, o que diminui a disposição e a capacidade das empresas de realizarem novos investimentos.",
+        "titulo": "Mercado financeiro eleva projeção de inflação e reduz estimativa de juros para 2027",
+        "subtitulo": "O Boletim Focus mostrou aumento na expectativa de inflação para 5,38% e queda na projeção dos juros básicos para 12,75% em 2027, além de menor previsão para o PIB.",
+        "texto": "O Banco Central divulgou o penúltimo boletim Focus de 2026 nesta segunda-feira (21). A pesquisa com agentes do mercado financeiro elevou a previsão da inflação oficial para 2027 de 5,32% para 5,38% e reduziu a estimativa da taxa básica de juros de 13% para 12,75% ao ano.\n\nA inflação oficial acumulou 4,82% em 12 meses até novembro, superando pelo terceiro mês consecutivo o teto da meta estipulada pelo governo, que é de 4,5%. Para conter os preços, o Comitê de Política Monetária (Copom) do Banco Central manteve a taxa de juros recente em 13,75% ao ano.\n\nO relatório aponta que a inflação deve ficar acima do teto da meta em 2026 e 2027. Além disso, as projeções para o crescimento econômico recuaram de 1,70% para 1,69% em 2026 e de 0,7% para 0,6% em 2027, sinalizando desaceleração na atividade do país.",
+        "afeta": "Juros em patamares altos encarecem os financiamentos e o crédito, reduzindo o poder de compra e o consumo das famílias. Para as empresas: O setor produtivo lida com crédito mais custoso e menor disposição para novos investimentos, cenário que tende a esfriar os negócios.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
         "data_publicacao": "2026-12-21T13:45:00",
         "glossario": [
           {
             "term": "Boletim Focus",
-            "meaning": "Levantamento semanal feito pelo Banco Central com analistas do mercado financeiro sobre as projeções para a economia."
+            "meaning": "Levantamento semanal feito pelo Banco Central com analistas de bancos e corretoras sobre indicadores econômicos."
           },
           {
             "term": "IPCA",
-            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, o medidor oficial da inflação no país."
+            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, o indicador oficial utilizado para medir a inflação no Brasil."
           },
           {
             "term": "Selic",
-            "meaning": "Taxa básica de juros da economia brasileira, que orienta as demais taxas cobradas no mercado."
-          },
-          {
-            "term": "Copom",
-            "meaning": "Comitê de Política Monetária, órgão do Banco Central que decide o nível da taxa Selic."
+            "meaning": "Taxa básica de juros da economia, principal ferramenta do Banco Central para tentar controlar a alta de preços."
           },
           {
             "term": "PIB",
-            "meaning": "Produto Interno Bruto, a soma de todas as riquezas em bens e serviços que o país produz."
-          }
-        ]
-      },
-      {
-        "id": "4f02e69ac514",
-        "categoria": "BRASIL",
-        "titulo": "CNJ cria câmara que pode suspender pagamento de precatórios",
-        "subtitulo": "O ministro Edson Fachin instituiu a Câmara de Conformidade de Precatórios, que pode paralisar pagamentos de dívidas públicas sob suspeita de irregularidades.",
-        "texto": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), criou a Câmara de Conformidade de Precatórios. O novo colegiado tem o poder de suspender a inclusão no orçamento ou o desembolso de precatórios se houver suspeita de fraudes, erros ou irregularidades, retirando o pagamento da fila de espera até a conclusão da análise.\n\nA medida cumpre uma regra da Emenda Constitucional 143/2026, promulgada recentemente como parte do ajuste fiscal. Atualmente, a fila de espera reúne 1,15 milhão de precatórios, com um saldo devedor de R$ 319 bilhões em cobranças que chegam a datar da década de 1970.\n\nO governo federal calcula que a fiscalização ampliada sobre essas dívidas pode gerar uma economia de pelo menos R$ 15 bilhões no próximo ano. Por outro lado, a Ordem dos Advogados do Brasil (OAB) contestou o órgão no STF, afirmando que criar uma revisão administrativa após a decisão final da Justiça atrasa pagamentos devidos e fere a Constituição.",
-        "afeta": "Cidadãos que têm valores a receber do poder público podem ter a liberação do dinheiro paralisada temporariamente caso o precatório vire alvo de apuração. Para as empresas: Empresas com créditos judiciais contra governos também podem ter os desembolsos suspensos caso haja suspeitas levantadas pelos órgãos devedores.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-        "data_publicacao": "2026-12-19T20:54:00",
-        "glossario": [
-          {
-            "term": "Precatórios",
-            "meaning": "Dívidas de órgãos públicos reconhecidas pela Justiça em processos definitivos, sem mais possibilidade de recurso."
-          },
-          {
-            "term": "CNJ",
-            "meaning": "Conselho Nacional de Justiça, órgão que fiscaliza e estabelece normas administrativas para o Judiciário brasileiro."
-          },
-          {
-            "term": "ADI",
-            "meaning": "Ação Direta de Inconstitucionalidade, processo usado no STF para questionar se uma norma contraria a Constituição."
+            "meaning": "Produto Interno Bruto, a soma de todos os bens e serviços produzidos no país durante determinado período."
           }
         ]
       }
@@ -65,33 +90,29 @@
       {
         "id": "ca0be7a972b8",
         "categoria": "BRASIL",
-        "titulo": "Boletim Focus eleva projeção de inflação para 2027 e reduz expectativa de juros e PIB",
-        "subtitulo": "Analistas do mercado financeiro elevaram as projeções de inflação e dólar para 2027. Ao mesmo tempo, cortaram as estimativas para o crescimento da economia e para a taxa Selic.",
-        "texto": "O relatório Focus, divulgado pelo Banco Central nesta segunda-feira (21), mostrou aumento na projeção da inflação para 2027, que subiu de 5,32% para 5,38%. Por outro lado, a expectativa do mercado financeiro para a taxa básica de juros no fim daquele ano caiu de 13% para 12,75% ao ano, enquanto a estimativa de crescimento do PIB para 2027 recuou de 0,7% para 0,6%.\n\nAs estimativas de inflação tanto para 2026 (5,20%) quanto para 2027 continuam acima do teto da meta oficial de 4,5%. Até novembro, o índice acumulado em 12 meses atingiu 4,82%, registrando o terceiro mês consecutivo além desse limite. Atualmente, a taxa Selic está mantida em 13,75% ao ano.\n\nA taxa básica de juros é a ferramenta usada pelo Banco Central a fim de controlar a alta de preços. Quando a Selic permanece em níveis elevados, o crédito encarece, o que desestimula as compras e os investimentos, esfriando a atividade econômica com o objetivo de frear a inflação.",
-        "afeta": "Juros elevados deixam o crédito mais caro para a população, o que reduz o poder de compra e desestimula o consumo. Para as empresas: O crédito mais caro atinge o setor produtivo, o que diminui a disposição e a capacidade das empresas de realizarem novos investimentos.",
+        "titulo": "Mercado financeiro eleva projeção de inflação e reduz estimativa de juros para 2027",
+        "subtitulo": "O Boletim Focus mostrou aumento na expectativa de inflação para 5,38% e queda na projeção dos juros básicos para 12,75% em 2027, além de menor previsão para o PIB.",
+        "texto": "O Banco Central divulgou o penúltimo boletim Focus de 2026 nesta segunda-feira (21). A pesquisa com agentes do mercado financeiro elevou a previsão da inflação oficial para 2027 de 5,32% para 5,38% e reduziu a estimativa da taxa básica de juros de 13% para 12,75% ao ano.\n\nA inflação oficial acumulou 4,82% em 12 meses até novembro, superando pelo terceiro mês consecutivo o teto da meta estipulada pelo governo, que é de 4,5%. Para conter os preços, o Comitê de Política Monetária (Copom) do Banco Central manteve a taxa de juros recente em 13,75% ao ano.\n\nO relatório aponta que a inflação deve ficar acima do teto da meta em 2026 e 2027. Além disso, as projeções para o crescimento econômico recuaram de 1,70% para 1,69% em 2026 e de 0,7% para 0,6% em 2027, sinalizando desaceleração na atividade do país.",
+        "afeta": "Juros em patamares altos encarecem os financiamentos e o crédito, reduzindo o poder de compra e o consumo das famílias. Para as empresas: O setor produtivo lida com crédito mais custoso e menor disposição para novos investimentos, cenário que tende a esfriar os negócios.",
         "fonte_nome": "Agência Brasil",
         "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
         "data_publicacao": "2026-12-21T13:45:00",
         "glossario": [
           {
             "term": "Boletim Focus",
-            "meaning": "Levantamento semanal feito pelo Banco Central com analistas do mercado financeiro sobre as projeções para a economia."
+            "meaning": "Levantamento semanal feito pelo Banco Central com analistas de bancos e corretoras sobre indicadores econômicos."
           },
           {
             "term": "IPCA",
-            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, o medidor oficial da inflação no país."
+            "meaning": "Índice Nacional de Preços ao Consumidor Amplo, o indicador oficial utilizado para medir a inflação no Brasil."
           },
           {
             "term": "Selic",
-            "meaning": "Taxa básica de juros da economia brasileira, que orienta as demais taxas cobradas no mercado."
-          },
-          {
-            "term": "Copom",
-            "meaning": "Comitê de Política Monetária, órgão do Banco Central que decide o nível da taxa Selic."
+            "meaning": "Taxa básica de juros da economia, principal ferramenta do Banco Central para tentar controlar a alta de preços."
           },
           {
             "term": "PIB",
-            "meaning": "Produto Interno Bruto, a soma de todas as riquezas em bens e serviços que o país produz."
+            "meaning": "Produto Interno Bruto, a soma de todos os bens e serviços produzidos no país durante determinado período."
           }
         ]
       }
@@ -99,55 +120,62 @@
     "mundo": [],
     "mundo_brasil": [
       {
-        "id": "4f02e69ac514",
+        "id": "9ea6f63bd268",
         "categoria": "BRASIL",
-        "titulo": "CNJ cria câmara que pode suspender pagamento de precatórios",
-        "subtitulo": "O ministro Edson Fachin instituiu a Câmara de Conformidade de Precatórios, que pode paralisar pagamentos de dívidas públicas sob suspeita de irregularidades.",
-        "texto": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF) e do Conselho Nacional de Justiça (CNJ), criou a Câmara de Conformidade de Precatórios. O novo colegiado tem o poder de suspender a inclusão no orçamento ou o desembolso de precatórios se houver suspeita de fraudes, erros ou irregularidades, retirando o pagamento da fila de espera até a conclusão da análise.\n\nA medida cumpre uma regra da Emenda Constitucional 143/2026, promulgada recentemente como parte do ajuste fiscal. Atualmente, a fila de espera reúne 1,15 milhão de precatórios, com um saldo devedor de R$ 319 bilhões em cobranças que chegam a datar da década de 1970.\n\nO governo federal calcula que a fiscalização ampliada sobre essas dívidas pode gerar uma economia de pelo menos R$ 15 bilhões no próximo ano. Por outro lado, a Ordem dos Advogados do Brasil (OAB) contestou o órgão no STF, afirmando que criar uma revisão administrativa após a decisão final da Justiça atrasa pagamentos devidos e fere a Constituição.",
-        "afeta": "Cidadãos que têm valores a receber do poder público podem ter a liberação do dinheiro paralisada temporariamente caso o precatório vire alvo de apuração. Para as empresas: Empresas com créditos judiciais contra governos também podem ter os desembolsos suspensos caso haja suspeitas levantadas pelos órgãos devedores.",
+        "titulo": "STF aprova súmula vinculante para barrar pautas-bomba em governos e municípios",
+        "subtitulo": "O STF aprovou uma regra obrigatória que proíbe leis com aumento de gastos ou benefícios fiscais sem estimativa de impacto no orçamento público.",
+        "texto": "Por unanimidade, o Supremo Tribunal Federal (STF) aprovou uma súmula vinculante que barra as chamadas pautas-bomba. A regra torna inconstitucional qualquer lei ou norma que crie gastos obrigatórios ou conceda benefícios fiscais sem calcular previamente o impacto financeiro e sem indicar compensações.\n\nA proposta foi apresentada pelo ministro Gilmar Mendes e relatada pelo presidente da Corte, Edson Fachin. A medida se apoia em exigências da Constituição e da Lei de Responsabilidade Fiscal (LRF), de 2000, e passa a valer para a União, estados, Distrito Federal e municípios após a publicação oficial.\n\nA decisão padroniza a atuação do Judiciário e da administração pública em todo o país, facilitando o questionamento judicial de propostas irregulares. O objetivo é conter despesas sem planejamento e assegurar o cumprimento das metas fiscais.",
+        "afeta": "",
         "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-        "data_publicacao": "2026-12-19T20:54:00",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+        "data_publicacao": "2026-12-21T22:34:00",
         "glossario": [
           {
-            "term": "Precatórios",
-            "meaning": "Dívidas de órgãos públicos reconhecidas pela Justiça em processos definitivos, sem mais possibilidade de recurso."
+            "term": "Súmula vinculante",
+            "meaning": "Decisão do STF que deve ser seguida obrigatoriamente por todos os juízes e órgãos da administração pública no país."
           },
           {
-            "term": "CNJ",
-            "meaning": "Conselho Nacional de Justiça, órgão que fiscaliza e estabelece normas administrativas para o Judiciário brasileiro."
+            "term": "Pauta-bomba",
+            "meaning": "Projeto legislativo que aumenta os gastos públicos ou reduz a arrecadação de impostos sem indicar de onde sairá o dinheiro para cobrir a conta."
           },
           {
-            "term": "ADI",
-            "meaning": "Ação Direta de Inconstitucionalidade, processo usado no STF para questionar se uma norma contraria a Constituição."
+            "term": "Lei de Responsabilidade Fiscal (LRF)",
+            "meaning": "Legislação criada em 2000 para impor limites aos gastos governamentais e exigir equilíbrio nas contas públicas."
+          }
+        ]
+      },
+      {
+        "id": "7207e5b7c8c5",
+        "categoria": "BRASIL",
+        "titulo": "STF homologa acordo que adia início da reforma tributária para março de 2027",
+        "subtitulo": "O ministro Dias Toffoli autorizou adiar por dois meses a cobrança dos novos impostos sobre o consumo após pedido do governo e de empresas.",
+        "texto": "O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), homologou um acordo entre o governo federal e confederações empresariais que adia de 1º de janeiro para 1º de março de 2027 o começo da cobrança dos novos tributos da reforma tributária sobre o consumo. A decisão tem efeito imediato e ainda passará pelo plenário da Corte.\n\nAs entidades do setor produtivo apontaram pendências na regulamentação e relataram que 43% dos contribuintes fora do Simples Nacional não destacavam a Contribuição sobre Bens e Serviços (CBS) em notas fiscais até 17 de dezembro. O próprio governo reconheceu dificuldades operacionais, o que levou à formulação do acordo para estender a fase de testes por dois meses de forma excepcional e improrrogável.\n\nA prorrogação deve gerar um custo líquido de R$ 8,8 bilhões a R$ 11,3 bilhões para a União em 2027, segundo cálculos da Advocacia-Geral da União (AGU). O valor considera uma perda temporária de arrecadação compensada pela redução de R$ 10,2 bilhões em repasses para fundos da reforma. Além disso, até março continuam valendo tributos como PIS, Cofins, IPI, ICMS, ISS e IOF sobre seguros.",
+        "afeta": "Para as empresas: As empresas ganham mais dois meses de testes para adaptar seus sistemas à emissão de notas e ao cálculo dos novos tributos, evitando problemas operacionais e insegurança jurídica na transição.",
+        "fonte_nome": "Agência Brasil",
+        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+        "data_publicacao": "2026-12-21T17:46:00",
+        "glossario": [
+          {
+            "term": "Homologar",
+            "meaning": "Ato em que uma autoridade da Justiça valida e torna oficial um acordo feito entre as partes."
+          },
+          {
+            "term": "CBS",
+            "meaning": "Sigla para Contribuição sobre Bens e Serviços, imposto federal criado pela reforma tributária para substituir o PIS e a Cofins."
+          },
+          {
+            "term": "IBS",
+            "meaning": "Sigla para Imposto sobre Bens e Serviços, tributo de estados e municípios que substituirá o ICMS e o ISS."
+          },
+          {
+            "term": "Imposto Seletivo",
+            "meaning": "Tributo federal voltado a produtos e serviços considerados prejudiciais à saúde ou ao meio ambiente."
           }
         ]
       }
     ],
     "geopolitica": [],
-    "bolsas": [
-      {
-        "id": "ae6bee95bf92",
-        "categoria": "BRASIL",
-        "titulo": "Projeto investe R$ 1 milhão para incluir favelas na criação de serviços públicos digitais",
-        "subtitulo": "Parceria entre governo federal, Cufa e UFC vai capacitar moradores de Fortaleza para ajudar no desenvolvimento de plataformas públicas digitais.",
-        "texto": "O Ministério da Gestão e da Inovação em Serviços Públicos (MGI), a Universidade Federal do Ceará (UFC) e a Central Única das Favelas (Cufa) lançaram o projeto-piloto Favelab Gov em Fortaleza (CE). A iniciativa terá duração de 12 meses e investimento de R$ 1 milhão para incluir a população da periferia no aprimoramento de serviços públicos digitais do governo federal.\n\nAs ações serão realizadas na comunidade do Poço da Draga e no bairro do Barroso. A iniciativa utiliza a estrutura do hub criativo Favelab e segue as diretrizes da Estratégia Federal de Governo Digital, que busca aproximar os serviços públicos das necessidades dos cidadãos.\n\nHistoricamente, sistemas e soluções digitais do Estado são desenhados sem a participação das periferias, o que gera dificuldades de adaptação e acesso para os moradores. O projeto pretende identificar esses problemas por meio de pesquisas e oficinas para gerar recomendações que podem orientar outros territórios do Brasil no futuro.",
-        "afeta": "Cerca de 300 pessoas participarão de oficinas e cursos, e 15 estudantes universitários de comunidades periféricas receberão bolsas de estudo para atuar como multiplicadores.",
-        "fonte_nome": "Agência Brasil",
-        "fonte_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
-        "data_publicacao": "2026-12-18T23:23:00",
-        "glossario": [
-          {
-            "term": "Cufa",
-            "meaning": "Central Única das Favelas, organização não governamental brasileira voltada à valorização e desenvolvimento de territórios periféricos."
-          },
-          {
-            "term": "Protótipo",
-            "meaning": "Modelo preliminar de um sistema ou serviço criado para testes antes de sua versão definitiva."
-          }
-        ]
-      }
-    ],
+    "bolsas": [],
     "cambio": [],
     "onu": []
   },
